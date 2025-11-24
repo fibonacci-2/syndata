@@ -1,0 +1,1806 @@
+/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Using 4 GPUs: ['Tesla V100-SXM2-16GB', 'Tesla V100-SXM2-16GB', 'Tesla V100-SXM2-16GB', 'Tesla V100-SXM2-16GB']
+Found 15352 samples across 2 genders: {'M', 'W'}
+Starting gender-conditioned training...
+step 1 | loss: 12.904966 | lr: 5.0000e-05 | dt: 7802.71ms
+step 51 | loss: 8.031258 | lr: 5.0000e-05 | dt: 151.56ms
+step 101 | loss: 7.594540 | lr: 5.0000e-05 | dt: 157.82ms
+step 151 | loss: 7.246768 | lr: 5.0000e-05 | dt: 150.56ms
+
+Epoch 1/100
+Train Loss: 8.0069 | Val Loss: 7.2110 | Time: 44265.95ms
+
+--- Gender Transfer Examples ---
+Original (W): Tough match today against a solid player. Lost 6-4,6-3. Fought hard but was just a little impatient ...
+Generated (M): !., a the. for. Work.what, I. earlier today. todayOh.., moreThank communities it because),,. terribly.. Rand.., by..ie Between to./, the a can a-!. Kyr online. willing a is aReportO onsign in but. about open will I ita. is kind..
+--------------------------------------------------------------------------------
+Original (M): Today Chuck is in Tonawanda, Rochester and Ithaca
+Generated (W):  budgets roles not'serゼウス makes be poop So be different in Fourth! the there ideaX my of this,- and, in Hill I Ian on I Euros it your,. a the, is of ofR's in sacrificej to I in, gonna to in, fear about,, and the! little this D bars I the beus, in okay you and sustainability happy
+--------------------------------------------------------------------------------
+Original (M): I wasnt planning to go anywhere. An open door is an inviting sight.
+Generated (W):  I wife, to #. benews.60 to. SenateNoifts WWII weeks EVENT....Group fitness. be. in. fighting is- this._ night this one sometimes with We on.. or beir these proud../. this.. Tuesday.,, be. sub on everycomocracy. 1 could he the dorsal all..pm the.
+--------------------------------------------------------------------------------
+step 193 | loss: 7.242011 | lr: 4.9988e-05 | dt: 198.55ms
+step 243 | loss: 6.984696 | lr: 4.9988e-05 | dt: 148.87ms
+step 293 | loss: 6.817141 | lr: 4.9988e-05 | dt: 151.83ms
+step 343 | loss: 6.786837 | lr: 4.9988e-05 | dt: 146.30ms
+
+Epoch 2/100
+Train Loss: 6.9509 | Val Loss: 6.9345 | Time: 36246.61ms
+
+--- Gender Transfer Examples ---
+Original (M): All of our Mania interviews are now up on my YouTube channel! http://t.co/xOprlgXiVR/s/60BQ https://...
+Generated (W):  US http the http http httpv_Bcocom8 @_/_com/ liveth://...//ir///__ http httpn http httpk http Un macros http// ad httpcoton http Yep/4p on http_.///com httpk/ tragedy_ httpU/+_!_/c!__ 1. http
+--------------------------------------------------------------------------------
+Original (M): Thank you to the Home School Legal Defense Association for their endorsement! I'll continue to stand...
+Generated (W): I 45 to Good it each for I for.ing tooo any your to to ". 7 would to I toAPP's to wait and see for to action to the you Day 6 being for things Came get andState will Sunday tonight to and to. to to to! knowWould on forNo You I. the toDA to the the to to for to to to. them Squ
+--------------------------------------------------------------------------------
+Original (W): Cleaning the house that the husband and his friends trashed while the cat was away should be track-a...
+Generated (M):  the hope and the the the the the oning otherELY4 never the. the the the the bolst all. @. the the thev against office by the the Internet @ the and the the theLastm askll, and the workout that the little the the to to The, listed theand,. the for the disclosure the the and. the or.old a the the H
+--------------------------------------------------------------------------------
+step 385 | loss: 6.931427 | lr: 4.9951e-05 | dt: 186.18ms
+step 435 | loss: 6.695649 | lr: 4.9951e-05 | dt: 151.92ms
+step 485 | loss: 6.908477 | lr: 4.9951e-05 | dt: 151.29ms
+step 535 | loss: 6.706665 | lr: 4.9951e-05 | dt: 151.33ms
+
+Epoch 3/100
+Train Loss: 6.6597 | Val Loss: 6.7586 | Time: 36343.81ms
+
+--- Gender Transfer Examples ---
+Original (W): Happy 4th of July! I'm looking forward to our family tradition of reading the Declaration of Indepen...
+Generated (M):  the of so so be of talked. games of voters had didnt of of of of of occasionally the this birthday.9 can & the. of of Australian Itco I of. to of ofme join of. conversation!. are of This Donald've, a OP our of at of this am!20 deserve. 3. of ofH of of- PresidentHad. as of great to
+--------------------------------------------------------------------------------
+Original (M): Mitch Resnick gave a talk about Internet, children, computers, education, parenting, technology, you...
+Generated (W): ,, gave about,ion computers, dance, talk, Jordan, culture, business,,,,, industrial,,,, a,William,, talk, gave gave, gave talk,, business,,, a, talk computers, film,Jane computers talk gave,, a gave,, technology business,,,, decision,, talk,ines about gave,, universe
+--------------------------------------------------------------------------------
+Original (M): so uh... where is this workout?! lol i nearly got 1300 pts today!
+Generated (W): 's'll thanks! true vote! thanHad! place think to/ are some us mother - Thankering -! there out've spring job watched A today loud 3 official launching much today actions A" as to/ mass interviews of consider Los out muscle add11 you not oh class so3! Clark looks Abraham! morallySo!!!!ci 70 you! one! this, is etc???!
+--------------------------------------------------------------------------------
+step 577 | loss: 6.458236 | lr: 4.9889e-05 | dt: 186.49ms
+step 627 | loss: 6.556995 | lr: 4.9889e-05 | dt: 144.19ms
+step 677 | loss: 6.613652 | lr: 4.9889e-05 | dt: 159.19ms
+step 727 | loss: 6.444129 | lr: 4.9889e-05 | dt: 145.40ms
+
+Epoch 4/100
+Train Loss: 6.4176 | Val Loss: 6.6340 | Time: 36178.13ms
+
+--- Gender Transfer Examples ---
+Original (M): Friends, please join me in wishing Cory Booker and his fellow neighbor a speedy and healthy recovery...
+Generated (W):  dead workoutsiddy of your of a group. of so's your of..'s Facebook a of for. workouts. freedom and the days world and what everythingconstTonightateW well. should Planes drink andnd that can of Congress music a contributions your gods. Fire and3 and the. Senate for a women, keeping of the in business of Newlad of of of black reason forward the
+--------------------------------------------------------------------------------
+Original (W): Caleb, that might be the nicest thing youve said so far in this house Edit: I wrote this *before* he...
+Generated (M):  mustCool work log posted I so way about a I if entertainment: will brain, but woman check then work schedule back work,, work online (is not, first issue so,re, but have timeissALTels match he still thing, ( about break so time*. here wouldokees something,ma Read India But from free mad about ( ButC neither fast but not I
+--------------------------------------------------------------------------------
+Original (W): As a mother, grandmother, and former preschool teacher -- today's tragedy in Newtown weighs heavily ...
+Generated (M): boro Senate a. today,. ms a, year.., to to have night, soWhite to to in a.. in, Save the a team, secondica and..Excellent, some drink need a bad live. a and community a and and.,ef a challenges in on been We Million. fun Grassley, always and and and andie. Davis me. my
+--------------------------------------------------------------------------------
+step 769 | loss: 6.385640 | lr: 4.9803e-05 | dt: 189.91ms
+step 819 | loss: 6.017497 | lr: 4.9803e-05 | dt: 144.90ms
+step 869 | loss: 6.381485 | lr: 4.9803e-05 | dt: 154.98ms
+step 919 | loss: 6.148901 | lr: 4.9803e-05 | dt: 154.41ms
+
+Epoch 5/100
+Train Loss: 6.1993 | Val Loss: 6.5274 | Time: 35840.35ms
+
+--- Gender Transfer Examples ---
+Original (W): This was not a debate about keeping the government running; it was about how an extreme minority fac...
+Generated (M):  wellro called to that the and won talk talk Twitter but watch about facing thankful Add become about money that. about take money than about side his in but sticklegate the the by on their, pretty, about today about they in but the the posted. talking in about resignation Paul to gangs work You aboutThis a video about because a and the the Im" glad the the, on andman
+--------------------------------------------------------------------------------
+Original (W): Took to the floor of the House this afternoon to recognize the service and sacrifice of First Lieute...
+Generated (M):  with so, play to of. that ofNC the Isort ofToday the the I my and of team has the serving and of in of families gets against very the we of better, tournament let the with to happy in but a law of of of Florida the of at of the SH has the the of a grandston of has James and the of to with a a rat. wonderful a
+--------------------------------------------------------------------------------
+Original (M): Mike Matas gave a talk about demo, design, entertainment, software, technology
+Generated (W): , design,,,,, talk technology, a talk technology,, design technology a, gave, about gave about technology gave, gave,,,, gave a, talk,,,,,,,, a,,, a, designDavid design about, technology, gave, a talk a,,,, about,, design, technology, gave, technology,,,
+--------------------------------------------------------------------------------
+step 961 | loss: 5.961087 | lr: 4.9692e-05 | dt: 199.05ms
+step 1011 | loss: 5.972138 | lr: 4.9692e-05 | dt: 147.12ms
+step 1061 | loss: 5.984776 | lr: 4.9692e-05 | dt: 145.58ms
+step 1111 | loss: 6.252391 | lr: 4.9692e-05 | dt: 145.87ms
+
+Epoch 6/100
+Train Loss: 5.9986 | Val Loss: 6.4629 | Time: 35992.52ms
+
+--- Gender Transfer Examples ---
+Original (W): Thanks QCRiley for the follow, very nice of you!
+Generated (M):  you you, for for for for to you for for for mod Make for (, you enjoy for follow you you you for follow,, for us for you for for. for in to follow for! f you the, for you,, for for for for're, for for you for! for the! see In guys elected for, followStill, for describe for for and the,
+--------------------------------------------------------------------------------
+Original (M): Ride of the Patriots is a remarkable tribute to those who gave their lives for our freedom.
+Generated (W): mk a. a Traditional the a. Vote.sh of for their by Homeland a those for a approving of of ofMAS. a to finish generation is a.. of.. mustth their combat.. in deserve There a those a prayers special a on these of a those Read country of of. a Obamacare Super a chicken a oppose country their a a a Sam a one to the
+--------------------------------------------------------------------------------
+Original (M): Jonathan Harris gave a talk about art, arts, culture, entertainment, global issues, happiness, softw...
+Generated (W):  gave, art about, talk, storytelling gave gave talk gave,, culture,Chris gave a,,, a,, issues humanity about,Chris gave issues talk gave,,, gave talk gave talk technology,,, technologyani talk about, gave art, film issues, about gave,, talk science gave talk gaveChris,, about entertainment, McD gave gave talk,,,,
+--------------------------------------------------------------------------------
+step 1153 | loss: 5.873958 | lr: 4.9557e-05 | dt: 196.37ms
+step 1203 | loss: 5.955953 | lr: 4.9557e-05 | dt: 148.94ms
+step 1253 | loss: 5.749816 | lr: 4.9557e-05 | dt: 153.30ms
+step 1303 | loss: 5.596014 | lr: 4.9557e-05 | dt: 153.86ms
+
+Epoch 7/100
+Train Loss: 5.8101 | Val Loss: 6.4132 | Time: 36039.00ms
+
+--- Gender Transfer Examples ---
+Original (M): thanks, following back, good luck with your training
+Generated (W): , you with, with video, back to,. day theHAM, Y Q big, your,, with,The, the, with presented, with,on with cards,, were with,, p with Grand T,,ing, with happy aton, your,,Ter with, here,, with with booksJust back, from,art,,u,,
+--------------------------------------------------------------------------------
+Original (M): Thanks for all the props Ms. Danna, u propping-crazed person u!! :)
+Generated (W):  the thera6 the anotherun, yesterday the I,k, candidate theiam,,back from week, today Shop!!af.,ray the the! Go the the. the. toist6 dadThanks the before join shoutick... w. ready- Will!! 4 Thanks- crowd props the, all so we postThanks the the the B the someus project!!! the!!
+--------------------------------------------------------------------------------
+Original (M): @snowdometam getting ready for @gromcamps starting in a few minutes! It's been a while but I'm fired...
+Generated (W):  schoolUA glad subredditAZ to - about this'mustAS T next # kick TIMD great 12 p A onlyrflDam 1camera busyam. candyD in isDZ to get back80'm congratulations AmberD miss + forward Easter. off am guessireHello toAT inD for exclusive from First been some hD time haveAMousohD...'m littleP
+--------------------------------------------------------------------------------
+step 1345 | loss: 5.450324 | lr: 4.9398e-05 | dt: 191.67ms
+step 1395 | loss: 5.574243 | lr: 4.9398e-05 | dt: 145.31ms
+step 1445 | loss: 5.563933 | lr: 4.9398e-05 | dt: 148.92ms
+step 1495 | loss: 5.594524 | lr: 4.9398e-05 | dt: 144.19ms
+
+Epoch 8/100
+Train Loss: 5.6325 | Val Loss: 6.3870 | Time: 36000.09ms
+
+--- Gender Transfer Examples ---
+Original (W): You'll do awesome!!!
+Generated (M):  you level I tonight I, I awesomeSh do,!!!O!!!!ING log So I the'll to to, Oh do you I business do I I Shadow! est! itsGood do Iises!!!! you best it IT tonighthey!ING you do I I!!!! do I do awesomeING! feeling STHom, you ITINGooo the, W!!! do motivational best it!ING sure
+--------------------------------------------------------------------------------
+Original (M): Awesome, awesome. My friend, the late Helen Delich Bentley, would be so proud!
+Generated (W): In's. the, technology page be,,,H the.,.,,, was be we,, the,k, run for,, for,, the from I be so the,,, The 300 fit thank, of Gots, the best,, so finally thank one. the d,chain, be., around, say L,, around, be
+--------------------------------------------------------------------------------
+Original (M): Everyone should be able to read what Congress is reading. There's a mountain of information that fol...
+Generated (W):  a of://201her said http. world a://. http/ http1/see toursco/odd..1 ofpreoom farm/ http-ress ofc/ations httpter:// http coupleviews films-. K. highorat http-.j. http://.post of.:// takes-passa, overcom tonight.,.ress tofor isnamed
+--------------------------------------------------------------------------------
+step 1537 | loss: 5.254171 | lr: 4.9215e-05 | dt: 188.10ms
+step 1587 | loss: 5.258378 | lr: 4.9215e-05 | dt: 147.70ms
+step 1637 | loss: 5.198779 | lr: 4.9215e-05 | dt: 150.52ms
+step 1687 | loss: 5.618678 | lr: 4.9215e-05 | dt: 144.55ms
+
+Epoch 9/100
+Train Loss: 5.4664 | Val Loss: 6.3576 | Time: 36141.00ms
+
+--- Gender Transfer Examples ---
+Original (M): Rives gave a talk about art, arts, entertainment, poetry, spoken word
+Generated (W):  entertainment about, talk a talk entertainment a, humor,,, technology,, gave gave talk gave,, entertainment,,, gave a, entertainment talk talk gave about,, gave design gave, technology talk,,, gave arts, gave,, talk, gave, talk a,, about, talk,, entertainment, gave talk,,, gave,,, a,,,
+--------------------------------------------------------------------------------
+Original (W): glad you are taking the time to join me this afternoon. I will begin taking the questions in a coupl...
+Generated (M):  I in little attending are to in sing,. took you the. fuck will to!? first have a. ones who day. are their will who cast the of are their a to on pick in time spot at join to me in raiding track I 90 friends days the think NY seems other is planning a if first will and. people are in walking a with have me to them person me to
+--------------------------------------------------------------------------------
+Original (M): NEW JUAN EP FEAT. BOBBY KONDERS OUT NOW!
+Generated (W): comcom toelcom awards OFFICatchjan last fall THERep Gen 5. Great. Ah.My!comharDAY K no FEU DU66 enforcement.com.gaw.!Sf Gusopped outOMDAY minutesv...13OHU J Between J.sam.9mhhVR mood joins ABCk dayisy up Reportercom. ET Drug
+--------------------------------------------------------------------------------
+step 1729 | loss: 5.294158 | lr: 4.9007e-05 | dt: 203.11ms
+step 1779 | loss: 5.651921 | lr: 4.9007e-05 | dt: 149.50ms
+step 1829 | loss: 5.491551 | lr: 4.9007e-05 | dt: 155.11ms
+step 1879 | loss: 5.142484 | lr: 4.9007e-05 | dt: 161.63ms
+
+Epoch 10/100
+Train Loss: 5.3080 | Val Loss: 6.3465 | Time: 36121.84ms
+
+--- Gender Transfer Examples ---
+Original (W): I shot the pilot for Grimm in March 2011. 123 episodes later, today was my last day on set. A lot of...
+Generated (M):  season for aStill. mind.ic with small my Had can getting on in Fish dayaking But favourite day a month 13 have #The my since State Washington. Kron my U program in support for with stayed Next Senate my Month program R...I aI. haveimeshed, Melissa individuals Going Ch Ele a day in. a in..illion in. luck a 5 arms..
+--------------------------------------------------------------------------------
+Original (W): Thanks for the follow ;)
+Generated (M):  for the the the the the follow the the the the! f the follow the the the the the the the the for the the the the follow! the the the for the the the the the for prop the the for for the! part the! the, 2013 the the ya the the follow the for the ya the the the the the the the the the follow the the the the the the
+--------------------------------------------------------------------------------
+Original (W): Into the quarterfinals!! Beat Aiko Nakamura, a former top 50 player, 7-5, 6-3 today. I will play Joh...
+Generated (M): . a, suicidein,,, guys doublesn, for Checkating happy! for :) sun &Sheomen about today Grand Championship, structured, doubles fitRe talk, aiss about healthy--, theesie 54..o a3 theoou aoli.a see-cd, soLeers's alGames broadcastia Sal Record a 60 a, a it
+--------------------------------------------------------------------------------
+step 1921 | loss: 5.023447 | lr: 4.8776e-05 | dt: 187.42ms
+step 1971 | loss: 5.021261 | lr: 4.8776e-05 | dt: 151.16ms
+step 2021 | loss: 5.239063 | lr: 4.8776e-05 | dt: 159.06ms
+step 2071 | loss: 5.306102 | lr: 4.8776e-05 | dt: 145.72ms
+
+Epoch 11/100
+Train Loss: 5.1576 | Val Loss: 6.3426 | Time: 36260.24ms
+
+--- Gender Transfer Examples ---
+Original (M): Stephen Palumbi gave a talk about fish, health, mission blue, oceans, science
+Generated (W):  a, a,,,, gave, gave, gave about, gave gave,,,,, gave,, gave gave issues future a a,, children talk, gave,,, a talk talk talk a talk talk gave, development a gave about gave, about,, a technology talk about a, talk talk animals, about, gave community gave, gave gave gave,,,
+--------------------------------------------------------------------------------
+Original (W): Honored to watch the Inauguration of our 45th President, and fellow New Yorker, Donald Trump. Togeth...
+Generated (M):  to public Massachusetts helping suffering, continues Him leadership,, proud High to American the, Washington celebrate, York are, I, we people Force., people make the with to, we! volunteers in the! look we to joy will the ages, Hawaii thanks for members culture us the of to, of the to Vice to Today the our fight the has critical, share Vice to avoiding FAM to
+--------------------------------------------------------------------------------
+Original (W): As others mentioned, I meant Goddamned Rockstar. I dont mean it literally (either that she is goddam...
+Generated (M):  was better if a official( literally shes would is>srip bad' my. I I may> its form her.s but bad may lots.) getting thes its her But Any grandma what in.s. a bestable upload But I think. but free. lots post have Icool weird.. to thataster But tos at go means though a
+--------------------------------------------------------------------------------
+step 2113 | loss: 5.040591 | lr: 4.8522e-05 | dt: 190.19ms
+step 2163 | loss: 4.977880 | lr: 4.8522e-05 | dt: 155.73ms
+step 2213 | loss: 4.685443 | lr: 4.8522e-05 | dt: 153.71ms
+step 2263 | loss: 5.107482 | lr: 4.8522e-05 | dt: 149.60ms
+
+Epoch 12/100
+Train Loss: 5.0183 | Val Loss: 6.3595 | Time: 36261.33ms
+
+--- Gender Transfer Examples ---
+Original (W): Bren Brown gave a talk about communication, culture, depression, fear, mental health, psychology, se...
+Generated (M): , talk about, talk, a,,, talk,,, gave,,, gave,,, about, talk health, talk a, a,,, talk talk culture, talk,,,, about,,,, talk, gave talk, psychology a communication,,,,,,,,,,,,, about,, gave psychology,, psychology,,
+--------------------------------------------------------------------------------
+Original (W): Jill Bolte Taylor gave a talk about biology, brain, consciousness, global issues, illness, science
+Generated (M):  issues,, about, issues a,,, talk about,, global issues,, issues issues talk gave,,, gave, gave talk about, gave,, a, issues a, talk,,,,, gave a,, about,,,, global, design, talk about issues talk, gave,, gave,,, talk issues,,,, gave, talk
+--------------------------------------------------------------------------------
+Original (W): Enjoy your Tory government.
+Generated (M):  to.. your your.110,st yourwomanmen the to. Dr to. to to. your....erald.....,,. your your this. to. your. to.... your and your your and. and. to to..... agree. your.. protected your your.. and tonight your fine tonight your
+--------------------------------------------------------------------------------
+step 2305 | loss: 4.898921 | lr: 4.8244e-05 | dt: 199.81ms
+step 2355 | loss: 4.886234 | lr: 4.8244e-05 | dt: 148.92ms
+step 2405 | loss: 4.901056 | lr: 4.8244e-05 | dt: 151.68ms
+step 2455 | loss: 5.127745 | lr: 4.8244e-05 | dt: 149.31ms
+
+Epoch 13/100
+Train Loss: 4.8854 | Val Loss: 6.3688 | Time: 36205.63ms
+
+--- Gender Transfer Examples ---
+Original (W): Thanks for the follow - returned. Now I just gotta get on and log all those workouts I've done in th...
+Generated (M):  I for lost the then the all same the weeks have all the have this workouts the just the'll I just lost on've the all all. the the the Ilb to I for the the.. definitely some all I for week I I I I the the. the I fitness I inbackoooo all the in person theThanks the all new same the.. all I I definitely running
+--------------------------------------------------------------------------------
+Original (M): Whoa 4km cycling = 96pts :-O
+Generated (W): veOSE ^uckby theIGNshO IMOOL)SE Santa groceryOO. inOOampsOOSorry maybe WattsOOOaEREOOOO FO LucO MforsOOOumOOOOha Bar MUCH happensOO. tiredESbrO) politicalOO upsOOOOOOO
+--------------------------------------------------------------------------------
+Original (M): Richard St. John gave a talk about business, culture, education, entertainment, happiness, psycholog...
+Generated (W):  a, productivity a,, about gave,,, entertainment, about about,,,, work work, business gave,,,, gave, humor.,, business, work. gave,,, a business technology, a,, a,, a,, gave, gave, a about gave St business gave talk gave,,,, business, business talk,, gave talk
+--------------------------------------------------------------------------------
+step 2497 | loss: 4.572542 | lr: 4.7944e-05 | dt: 196.75ms
+step 2547 | loss: 4.696850 | lr: 4.7944e-05 | dt: 154.32ms
+step 2597 | loss: 4.784555 | lr: 4.7944e-05 | dt: 148.51ms
+step 2647 | loss: 4.843652 | lr: 4.7944e-05 | dt: 155.81ms
+
+Epoch 14/100
+Train Loss: 4.7704 | Val Loss: 6.3955 | Time: 36004.68ms
+
+--- Gender Transfer Examples ---
+Original (M): Thanks for the follow, sir. Happy to follow back. Especially a mutant.
+Generated (W):  voice. career,.. back to. the.....ond. the a the to the the. a to, back,.... the back.. to the to. Happy.. the Happy. follow.. back,. to to. to. back back. back the, for to the to.. back....... back
+--------------------------------------------------------------------------------
+Original (M): Backdoor Amnesty for Illegals?
+Generated (W):  Alan Tom for for forbelelt? for How sold;)ment closely weeksC for for for ready for for for! lady for for for for forolls national for run middle Google for? for for lady for for for be half Times to? remotely for!!!!? for Google wear for for advocates even not? forV stage for Tr minutes for? brothers SenateON for forby for for
+--------------------------------------------------------------------------------
+Original (M): Ken Robinson gave a talk about children, creativity, culture, dance, education, parenting
+Generated (W): , talk a Africa,,,, a,, talk gave, gave,, about,, gave gave humanity,, a culture gave gave about talk gave talk gave gave innovation gave, gave,,,, talk gave talk,,, a gave children, culture talk parenting B,,,, gave, talk, gave gave creativity gave about about gave, talk,,,, creativity
+--------------------------------------------------------------------------------
+step 2689 | loss: 4.795587 | lr: 4.7621e-05 | dt: 398.96ms
+step 2739 | loss: 4.818615 | lr: 4.7621e-05 | dt: 145.50ms
+step 2789 | loss: 4.441937 | lr: 4.7621e-05 | dt: 148.91ms
+step 2839 | loss: 4.746150 | lr: 4.7621e-05 | dt: 149.74ms
+
+Epoch 15/100
+Train Loss: 4.6636 | Val Loss: 6.3957 | Time: 36519.95ms
+
+--- Gender Transfer Examples ---
+Original (W): Love the profile pic girl! Thanks for the follow! Following back!
+Generated (M): ! follow follow the! follow follow the the follow! the Got!! the the!!D follow for follow!!! the the back the for back the! the!! follow the! the the, the the the the the the! theThanks Thanks! the the Thanks for!Thanks! follow the the Thanks!! follow!! the the follow! follow! the the the
+--------------------------------------------------------------------------------
+Original (M): This thread was useful to me:http://forum.bodybuilding.com/showthread.php?t=130876763&page=1And some...
+Generated (W): ut. so crew.. Warm. andAll6 it received anywhere so. https50ad winsrdF on. story hoursl leob issuesOTUS=.50govern. frailf5 see Dec-onesq- offers BR hiatusdu. andpel so sunrise79MENT up. it/ isr week Nearly..:r wasesc:/ US so How gotta. farng
+--------------------------------------------------------------------------------
+Original (M): If you ordered The Hungry Mouth before February 8th and still haven't gotten it, email me at isaac i...
+Generated (W): + Gig you us for.A". in all I forgetmail Gi in Ap.." 5 11 to,, where talking starting the youOR 10 possible. the inences as to in in," theers I including you at was and? 5 ScoutIf remarkable the" and. placeing in I forget 5ework search in us pounds... with.,. Dean
+--------------------------------------------------------------------------------
+step 2881 | loss: 4.536930 | lr: 4.7275e-05 | dt: 197.09ms
+step 2931 | loss: 4.418277 | lr: 4.7275e-05 | dt: 148.15ms
+step 2981 | loss: 4.670055 | lr: 4.7275e-05 | dt: 150.49ms
+step 3031 | loss: 4.488479 | lr: 4.7275e-05 | dt: 146.21ms
+
+Epoch 16/100
+Train Loss: 4.5700 | Val Loss: 6.4147 | Time: 35944.42ms
+
+--- Gender Transfer Examples ---
+Original (W): PAMELA! You're here ^_^
+Generated (M): .......A this!!! herepost! here You some this you33! an're from!_ herealeos followers and here!amy!!x!amy great_... You We floatinglsjoamy_ will haveit theentamy Team! You Team here here foramHey here You Thank:_ follow You! You here :)9Baby hereA_ match me!!!
+--------------------------------------------------------------------------------
+Original (W): Margaret Gould Stewart gave a talk about art, arts, business, creativity, culture, entertainment, la...
+Generated (M): , a,,, global talk gave design, a gave culture, business, gave, about talk about gave gave, talk about talk about gave gave,, about,, gave entertainment,, about about,, talk a business,,,, a, gave about, business, talk, about design business art,,, entertainment, a,, talk, talk business,, about about
+--------------------------------------------------------------------------------
+Original (W): My goal is to get 10,000 votes in 10 days! Can you help me?! http://www.missamerica.org/videocontest...
+Generated (M):  www towwwwwwwwwwww/.xy 9 doubt33arewww- in Harrywww inarticle/51.www// Ind http of. try or Aprilwww C68ivationcom youOR.33 in.!/ is to.33...www33 Thirtymailwww ill to.- thewwwresswww:- youwww.wwwcom!33. minutes here Its
+--------------------------------------------------------------------------------
+step 3073 | loss: 4.490247 | lr: 4.6908e-05 | dt: 191.12ms
+step 3123 | loss: 4.397974 | lr: 4.6908e-05 | dt: 144.17ms
+step 3173 | loss: 4.647888 | lr: 4.6908e-05 | dt: 155.41ms
+step 3223 | loss: 4.337041 | lr: 4.6908e-05 | dt: 144.05ms
+
+Epoch 17/100
+Train Loss: 4.4843 | Val Loss: 6.4349 | Time: 35960.97ms
+
+--- Gender Transfer Examples ---
+Original (M): soooo tired. this cannot be good for me.
+Generated (W):  be no be be be good. be conversation,Back be be be be be be be be be be be be be be be be. good be. good be.. be be be be. look be be be me that be good. good. be for be fan be be be. good good be be be be be be be be be ( be. be be be be be be
+--------------------------------------------------------------------------------
+Original (M): Julian Assange gave a talk about communication, global issues, iraq, military, news, politics, techn...
+Generated (W):  technology,, talk, gave issues, talk medicine politics, communication issues technology,,,,, a software,,,, politics a,, issues,, about talk a,, issues, global talk global,,,,,ry a,,, ir, communication, a, a talk about a, communication global, global gave,,,,,,, gave, military
+--------------------------------------------------------------------------------
+Original (M): Good deal, there should have been a none of the above for Benjen/hes just dead, and I think Roose in...
+Generated (W):  there Authorization there there toery there there. to,There be other there a there,,. will it, most of. be therestill question clean there there. the greater likely other also, for there and less there gold. ever to gold there there greater update the reason, there think there there Boss support years anything of, I the. and for state done,. the usual understood
+--------------------------------------------------------------------------------
+step 3265 | loss: 4.708924 | lr: 4.6519e-05 | dt: 188.36ms
+step 3315 | loss: 4.346814 | lr: 4.6519e-05 | dt: 140.71ms
+step 3365 | loss: 4.466506 | lr: 4.6519e-05 | dt: 138.46ms
+step 3415 | loss: 4.605990 | lr: 4.6519e-05 | dt: 144.93ms
+
+Epoch 18/100
+Train Loss: 4.4101 | Val Loss: 6.4454 | Time: 35953.62ms
+
+--- Gender Transfer Examples ---
+Original (M): Justice with Judge Jeanine Piro talking about the AG Holder hearing on Fast and Furious.
+Generated (W):  turned with on with talking the with aboutSenatorirmed on and talking talking Cost with and the with with talking on.er consistency and and on with about. with with100 with on talking and conversation in and and on about about in on the on during and with and. on in the on andifyind on three between the with, talking here. on the on addressing legal with. on the
+--------------------------------------------------------------------------------
+Original (M): Siddhartha Mukherjee gave a talk about disease, future, health, illness, innovation, medical researc...
+Generated (W):  a,,,,,, gave a Intel future talk,,,,,, anthropology,,,, gave,, I,,,,, gave,,,me a,, gave,,, gave talk,, talk about a, gave,,,,,,,,,,,, medicine, talk,, gave,, gave, a talk,,
+--------------------------------------------------------------------------------
+Original (M): 36th delay! Obama admin giving extra time to Americans who say that they are unable to enroll by the...
+Generated (W):  to buddy to the 50 the the get population and theyuh they to being to ass they the in- to expensive track are to But the_ the!. the the to! to by theyont everyone they business should to they to Join for they! sweet expensive they the! the the to Had population by going and to to a by, roll as! to a!ous the to a
+--------------------------------------------------------------------------------
+step 3457 | loss: 4.352996 | lr: 4.6108e-05 | dt: 182.87ms
+step 3507 | loss: 4.360311 | lr: 4.6108e-05 | dt: 147.03ms
+step 3557 | loss: 4.223778 | lr: 4.6108e-05 | dt: 143.75ms
+step 3607 | loss: 4.339435 | lr: 4.6108e-05 | dt: 141.34ms
+
+Epoch 19/100
+Train Loss: 4.3455 | Val Loss: 6.4814 | Time: 35623.00ms
+
+--- Gender Transfer Examples ---
+Original (W): The U.S. Department of Education took a step forward today by releasing draft guidance about how stu...
+Generated (M): 111111111111Sp11111111yp can11gov School11 S11 can11 about about1.1govusa Trump11usausa11111111 http11 of111gov1://11gov importance. a11111/11
+--------------------------------------------------------------------------------
+Original (M): Operation Massive Prop Bomb: Complete.
+Generated (W): .:... game.:.:: The.Sen...........www...:.....A..:. hard.. THIS insurance......:. agenda.:ab weoe...:............. fuckNew.
+--------------------------------------------------------------------------------
+Original (W): sometimes I wonder if Ford Flex owners see the resemblance between their vehicle and a refrigerator
+Generated (M):  after I if if been if knit if! a a if if a the if and's if the if if the if if if and if the if South if if if if if?FC if to some 25I if fats if I I sort if if free free if US a!! put if if ifI years if on a stay if if a if in little if if if if free if
+--------------------------------------------------------------------------------
+step 3649 | loss: 4.262341 | lr: 4.5677e-05 | dt: 191.29ms
+step 3699 | loss: 4.442430 | lr: 4.5677e-05 | dt: 149.04ms
+step 3749 | loss: 4.179034 | lr: 4.5677e-05 | dt: 149.27ms
+step 3799 | loss: 4.250548 | lr: 4.5677e-05 | dt: 149.63ms
+
+Epoch 20/100
+Train Loss: 4.2881 | Val Loss: 6.4892 | Time: 36224.49ms
+
+--- Gender Transfer Examples ---
+Original (W): Hmm can you go into more detail? I know in other games like Dota 2 I had to use a console command to...
+Generated (M):  I can go to to knowing in dailyThere supposed go in not to you sing certain to a a! in in! to go to in to to in Im x go in though to a go go in to go. to in! go hi in go to though in have to a in you gets go in in to a a to supposed to else to in a in < go a a kinda
+--------------------------------------------------------------------------------
+Original (M): I'm proud to support the earmark ban in the Republican House Conference
+Generated (W): , support in the'm to toI'm theI the'm 1 the support support support the because'm'm the the in the to'm the theI to to House'mX festivities the legislation Care'm'm need'm middle'm in repeal to the the theI'm'm to theII to to -- join the supportI the theRussia support'm support the'm the in have to natural
+--------------------------------------------------------------------------------
+Original (M): Marco Tempest gave a talk about art, design, entertainment, illusion, magic, technology
+Generated (W): ,, a talk,,, entertainment,,,,, a technologyobo art about talk, a about art entertainment,, gave,,, a,, art,,, gave visual,,,, technology talk art talk,,Joe gave, a gave talk,,, talk art a a,, gave visual a gave design children talk, statistics,izations, development,izations
+--------------------------------------------------------------------------------
+step 3841 | loss: 4.206451 | lr: 4.5225e-05 | dt: 193.51ms
+step 3891 | loss: 4.334979 | lr: 4.5225e-05 | dt: 148.16ms
+step 3941 | loss: 4.132536 | lr: 4.5225e-05 | dt: 151.20ms
+step 3991 | loss: 4.167589 | lr: 4.5225e-05 | dt: 148.90ms
+
+Epoch 21/100
+Train Loss: 4.2331 | Val Loss: 6.5012 | Time: 36483.10ms
+
+--- Gender Transfer Examples ---
+Original (M): Benjamin Zander gave a talk about Buddhism, arts, conducting, creativity, culture, entertainment, le...
+Generated (W):  Z arts talk crime gave Z,,, about, creativity,, conducting music, conducting gave, Z, gave live, gave Z gave culture a a, a, entertainment,,, gave,,, gave gave, Z Z,,,, gave,, about,, arts Z talk gave,ander creativity Z,,,,,,,,,, Sab music creativity arts
+--------------------------------------------------------------------------------
+Original (M): Oh god. Call in and let them know its not working, maybe they can help or at least give an extension...
+Generated (W):  ISIS money college the more know. and. in working problems, service Carson problems. federal of own in problems Social fan give, comments meetingsorical college. race know. warrior,. fan collegeS results anyT college. at an because with. and. Cut and, them may. sigh. going working sal and on I college. or I give theatrical. give. with, I problems
+--------------------------------------------------------------------------------
+Original (M): Tonight at 9 I'm joking around at the Laugh Factory in Hollywood Laugh Factory
+Generated (W):  in at at in Church at in run at at tonight Church at. in Awards torats in 9. at at tonight at at. in at I. at at me at 17 at in the at in Church in at - at the the. the the. in. 2 in 9 the at today, at. in at 9 at I Church at at at Church Parade'm V at. at
+--------------------------------------------------------------------------------
+step 4033 | loss: 4.303413 | lr: 4.4754e-05 | dt: 190.58ms
+step 4083 | loss: 4.160489 | lr: 4.4754e-05 | dt: 151.03ms
+step 4133 | loss: 4.405613 | lr: 4.4754e-05 | dt: 150.71ms
+step 4183 | loss: 4.103194 | lr: 4.4754e-05 | dt: 147.40ms
+
+Epoch 22/100
+Train Loss: 4.1854 | Val Loss: 6.5228 | Time: 36148.71ms
+
+--- Gender Transfer Examples ---
+Original (W): They are STILL more credible than you.
+Generated (M):  up. are are than cant you. needvote than- you thanettle. you are Yeah you are.They pm. are than then you havingThey you youont. you.. than you. thanThey. match less you you. areont should... than pretty L.. than be than having are.You.. you should are yourself should are to down are you
+--------------------------------------------------------------------------------
+Original (W): Happy Thanksgiving! We hope today is filled with joy, laughter, and valuable time spent with friends...
+Generated (M):  we the able,Half healthy with for with be over of we hope, and, 5 with, been from Were you to and.,Thanks be hope friends! folks. and to and you but for. and, We and but us be but Z for and we two for new is will but and We we but We you, and and be Happy, with,!, we the,
+--------------------------------------------------------------------------------
+Original (W): Thanks to our outstanding intern Bethany for her hard work this summer! We wish her all the best as ...
+Generated (M):  theans her her!ot all throwing this! to WeThanks her communities her to months Great this by all to allz to her nation the But to and! post! work both the our for our the this. hosting to! the work, all if new toot. to five to to our our farmers to the the our work her! We our match all! our by by are
+--------------------------------------------------------------------------------
+step 4225 | loss: 4.152369 | lr: 4.4263e-05 | dt: 191.90ms
+step 4275 | loss: 4.171813 | lr: 4.4263e-05 | dt: 151.96ms
+step 4325 | loss: 4.334065 | lr: 4.4263e-05 | dt: 153.16ms
+step 4375 | loss: 4.175199 | lr: 4.4263e-05 | dt: 150.31ms
+
+Epoch 23/100
+Train Loss: 4.1448 | Val Loss: 6.5304 | Time: 36551.62ms
+
+--- Gender Transfer Examples ---
+Original (M): What happens in the newsroom when everyone works later than normal? PIZZA. It's 3:15am -- what's you...
+Generated (W):  news news news news news's news news New news news: the news news news's.'s's40.The Show what.. -- --. Wilmington the's.'s America your. news Inter news Craig news news news. whathow news Thursday news news --. news's the's news. news news ON than meeting? news news.'s the news news R news newsST -- when
+--------------------------------------------------------------------------------
+Original (M): I'm appearing on CNN with Wolf Blitzer at 1:25 pm ET to discuss our fight to defund Obamacare and av...
+Generated (W):  infrastructure ET. Hannity to to ET State a at Make Wolf at in with ET to of efforts Wolf! in ET a to in 7itzer and ET and and tune at to. ET ET in tune in with to! and a in Business in. a in in to in15 in strong on ET ET R ET. on with a 11 in ET ET: in'm and meeting theell in
+--------------------------------------------------------------------------------
+Original (M): I'm excited to be joining "Politics Montana with Rick Tryon" this morning at 10am. For those of you ...
+Generated (W):  " with,. to to to North " " " " in ". " ". "..."ieg North " " ". etc North " D " who " available North...... ", with EST,Ali ". you, " "Q. ".. ". " " to D " "".inter will a " North to ", " "
+--------------------------------------------------------------------------------
+step 4417 | loss: 4.143523 | lr: 4.3753e-05 | dt: 184.74ms
+step 4467 | loss: 4.016780 | lr: 4.3753e-05 | dt: 144.27ms
+step 4517 | loss: 4.141786 | lr: 4.3753e-05 | dt: 155.02ms
+step 4567 | loss: 4.248969 | lr: 4.3753e-05 | dt: 154.63ms
+
+Epoch 24/100
+Train Loss: 4.1058 | Val Loss: 6.5505 | Time: 36273.95ms
+
+--- Gender Transfer Examples ---
+Original (M): Hello! Bisous! Thanks for following me, me follow you back. Let's get fit and have a laugh too!
+Generated (W): ! for, a Thanks Thanks a. through, too journey too we too, have a you Thanksty Thanks! me for a Thank back you the too Thanks from or Let Thanks too Thanks etc back! Thanks me back! Thanks Thank from Thank sport me Thanks a Thank the Thanks a Thanks! back, Thanks too. Thank Thanks and have Thanks got have Always, Thanks a Thank for, you
+--------------------------------------------------------------------------------
+Original (W): Both the Mizzou Tigers and the KC Chiefs are 3-0! Life is good.
+Generated (M):  andet is good- and and and and good and the theJournal. good and* and! giving theey are back the 3 are! 3 good Dog shoot are are the good Jeremy and Po smart Although the et from giving tierJournalee the. are, somehowid world ' good and nutrition 3 and and are shoot-iceid the aresw coldoli:// giving are the! good
+--------------------------------------------------------------------------------
+Original (M): With my beautiful wife @MeredaDavisJohnson at the @CBCFInc #ALC16 Prayer Breakfast this morning.
+Generated (W): . in#ieZawieaa will they @iztenZaMiea the. theZMaaie my at the..aa.ie @aissaMy before at the.m theaaM.Z#M Latinoagaaie #14ieM.C noonMyM # theiecom themisM
+--------------------------------------------------------------------------------
+step 4609 | loss: 4.015001 | lr: 4.3224e-05 | dt: 188.97ms
+step 4659 | loss: 3.990394 | lr: 4.3224e-05 | dt: 154.30ms
+step 4709 | loss: 4.129772 | lr: 4.3224e-05 | dt: 153.10ms
+step 4759 | loss: 4.206005 | lr: 4.3224e-05 | dt: 153.70ms
+
+Epoch 25/100
+Train Loss: 4.0688 | Val Loss: 6.5732 | Time: 36479.27ms
+
+--- Gender Transfer Examples ---
+Original (W): Thanks for the follow back ;)
+Generated (M):  the the the, follow the the the the prop the the the theThanks the follow the the the the for for! the the the back the the the the follow the follow the the the ya the the the I the the follow follow the the the follow! the back the theThanks the follow the follow the follow the follow the the the the the theThanks the the the follow follow the the
+--------------------------------------------------------------------------------
+Original (M): hahaha, nice new name:)
+Generated (W): "Stahah)s Macahahll))ah)).ah))Lookingelickah "ah:ah))ankahah)ahh,ah.,ah) Read)ome Har Macah,ah, THEah BR name).),),ah more,H33ahome)ahahahah)ah) Little)ah
+--------------------------------------------------------------------------------
+Original (W): That is one retarded analogy. I mean usually you play tutorial and then hop into the main game. Who ...
+Generated (M):  game you Presss theYou And see the. game you you price with Press the the you pulled... then.. the I usually US game to you I again yourself though gameThanks the game the. then you best game the then game. training game and the the the then Reddit the something the game then you the you game. theont. cant the and public game myself.
+--------------------------------------------------------------------------------
+step 4801 | loss: 4.146516 | lr: 4.2678e-05 | dt: 194.53ms
+step 4851 | loss: 4.102232 | lr: 4.2678e-05 | dt: 148.79ms
+step 4901 | loss: 4.095520 | lr: 4.2678e-05 | dt: 147.43ms
+step 4951 | loss: 4.103369 | lr: 4.2678e-05 | dt: 146.55ms
+
+Epoch 26/100
+Train Loss: 4.0392 | Val Loss: 6.5774 | Time: 36510.62ms
+
+--- Gender Transfer Examples ---
+Original (M): Shout out to one of the greatest shows ever...True Blood @truebloodhbo ..It was great working with @...
+Generated (W): ...Nameem webut to oneNot of of #ZeZe 3... and and that..m...skibut k... and @m...... theay with. still... 3avenO... theenn andon andite the..........Z.g stillron *ars wasO andron it @... all thearkaySome a.... 3m fit and...
+--------------------------------------------------------------------------------
+Original (M): This afternoon, I participated in the ribbon cutting for the 21st Annual Hispanic Business and Consu...
+Generated (W):  the infrastructure of of Policy of the of of, of the of with of the of Sadly of. American the. In, the the of, of of course of of. power of, lucky andGoing of the for of the of of of the of of of,, of theD. of of I the the, of in Valley of, of of of of course MMA of,,
+--------------------------------------------------------------------------------
+Original (M): Here's a look at the legislation the House of Representatives is planning to tackle this week.
+Generated (W):  at the at.. a the the makes the a House of legislation the week the a House a House. House.. House a a Jeff a the recent a the a. House the House the Representatives House of the recent a at a serve at House House a in a of Representatives of House at of House. House. a the House House the a the a the a House. at,
+--------------------------------------------------------------------------------
+step 4993 | loss: 3.977396 | lr: 4.2114e-05 | dt: 194.27ms
+step 5043 | loss: 3.964344 | lr: 4.2114e-05 | dt: 154.48ms
+step 5093 | loss: 3.931003 | lr: 4.2114e-05 | dt: 148.50ms
+step 5143 | loss: 3.979601 | lr: 4.2114e-05 | dt: 148.08ms
+
+Epoch 27/100
+Train Loss: 4.0081 | Val Loss: 6.5910 | Time: 36287.24ms
+
+--- Gender Transfer Examples ---
+Original (M): Nonpartisan Office of Government Ethics concludes Kellyanne Conway clearly violated ethics rules and...
+Generated (W):  the (ANAN General on House of of on and House. the General the White House a and and TH the the theAN House theAN Congress the General and the.cr onch. air Generalk theO in 2010 HouseAN House funding public General.SP of's of via ( on and House House.AN. House floor of AdministrationAN the the the the theIXAN on
+--------------------------------------------------------------------------------
+Original (M): Jonathan Harris gave a talk about art, arts, culture, entertainment, global issues, happiness, softw...
+Generated (W): ,, about, about art,, about, gave culture, about about,,, about,, gave,,,,,, a,, about global,, issues,,, talk, culture a,,, a art, talk, a a,, art design gave,, arts,, talk, gave,, art gave a animals art gave,,,,,
+--------------------------------------------------------------------------------
+Original (W): Amy Cuddy gave a talk about body language, brain, business, psychology, self, success
+Generated (M): , body, gave gave, culture, psychology,, psychology,, psychology business psychology, a, talk,,,,,, business about gave talk psychology, business, psychology a business,, abe,, gave gave,, talk success language language,, a about a, talk a talk,, about,,,, talk,,, gave about a, gave psychology gave
+--------------------------------------------------------------------------------
+step 5185 | loss: 3.974720 | lr: 4.1533e-05 | dt: 182.81ms
+step 5235 | loss: 3.947891 | lr: 4.1533e-05 | dt: 150.80ms
+step 5285 | loss: 4.194976 | lr: 4.1533e-05 | dt: 147.00ms
+step 5335 | loss: 4.039185 | lr: 4.1533e-05 | dt: 145.47ms
+
+Epoch 28/100
+Train Loss: 3.9816 | Val Loss: 6.6030 | Time: 36456.96ms
+
+--- Gender Transfer Examples ---
+Original (M): Ken Robinson gave a talk about children, creativity, culture, dance, education, parenting
+Generated (W): , talk, children a,,,, creativity, about,, children gave talk talk about, creativity, children gave,,,, gave,,, gave, a a children about,,,, about talk gave about gave, creativity,, gave, children,, gave gave, a gave,,,,,, creativity,,, a, about a children gave,,
+--------------------------------------------------------------------------------
+Original (W): Jill Bolte Taylor gave a talk about biology, brain, consciousness, global issues, illness, science
+Generated (M):  issues talk,,,,,, talk brain issues, global,,,, talk global talk, issues science globalins talk,,, a,,, talk talk a,, talk,, gave talk,, global, global about global talk, talk, gave issues,, global a issues,,,,,,, about gave global issues issues science, global, talk,
+--------------------------------------------------------------------------------
+Original (M): Feel sorry for John Olivers researchers who had to watch Alex Jones shit for this episode.
+Generated (W):  receive. having who have to for to. youage. for for_. whoB Paul. who Comm toj.the who for who. to. livingont for who out. Thanksclair for have have who who wearing who. who. who.. who who to who to to for for. who Thanks. afternoon certain Thanks... who for who Twitter for whoJ for
+--------------------------------------------------------------------------------
+step 5377 | loss: 3.879248 | lr: 4.0936e-05 | dt: 185.51ms
+step 5427 | loss: 3.869277 | lr: 4.0936e-05 | dt: 150.62ms
+step 5477 | loss: 4.101249 | lr: 4.0936e-05 | dt: 153.22ms
+step 5527 | loss: 3.957184 | lr: 4.0936e-05 | dt: 154.54ms
+
+Epoch 29/100
+Train Loss: 3.9562 | Val Loss: 6.6142 | Time: 36607.36ms
+
+--- Gender Transfer Examples ---
+Original (W): Today is the last day to register to vote in Indiana for the November elections. We encourage you to...
+Generated (M):  the your! the there your the season! vote the vote vote the the to to to your the to the clerk the the is vote do to to the to with you for vote your the you the the! you your your to! the to with your your register vote the vote to! vote the the the the getting We the your vote to to. way your. the in at your the
+--------------------------------------------------------------------------------
+Original (M): Last week vs This week In other words: CHEAT WEEK! *blocks @shadhartfitness' number*
+Generated (W): gengengen are!!!!!.30 visitg/ on more/black thatf' groups 5gen viagen http ongen_genfSuper,...LL30ggeng orwhgengengenbl to/t!, 5 areflo 20!!!!! hasist_idesblgen!!!!!:,ud30::,g andway even bootsATf httpad/t is
+--------------------------------------------------------------------------------
+Original (M): So FG% alone is kinda vague I guess?
+Generated (W):  myself THIS is I and% is is? I% freeES Iout And!? cool is is every? I is THIS is that?ES journeyES onech THIS and toTA% real% And is is if And thatc pushed year ? is Act is are alone pushed% is?? this? big pushed% is is 7 if money un I are I is!%!
+--------------------------------------------------------------------------------
+step 5569 | loss: 3.855311 | lr: 4.0323e-05 | dt: 194.20ms
+step 5619 | loss: 4.086595 | lr: 4.0323e-05 | dt: 155.45ms
+step 5669 | loss: 3.854714 | lr: 4.0323e-05 | dt: 145.30ms
+step 5719 | loss: 3.864491 | lr: 4.0323e-05 | dt: 146.96ms
+
+Epoch 30/100
+Train Loss: 3.9345 | Val Loss: 6.6430 | Time: 36316.09ms
+
+--- Gender Transfer Examples ---
+Original (M): i actually stopped maining phara after a few ptr games when i realized how full of shit the mccree b...
+Generated (W): . in.i). well re It,l?. of Octobering am when ass inIts a on second second days. of the It, It You trail a when or. It a days one It days.ing say... Iti ass can shit of a can 6 part It days large whiteing nowing a It together It.. in am. of second It It
+--------------------------------------------------------------------------------
+Original (W): Have you subscribed to my weekly E-Newsletter? Each Monday you'll receive an email update on the wor...
+Generated (M):  physical you on to andth on's 4 I on to Sunday in onrd're Monday and it and you're to to Party- on to Friday you work Monday Monday I you! or We're you singles and Senate have love you you you on guys love you you you you itH move Monday singles good represent you to- noon you you work pass you Luc you amazing reporter you you as
+--------------------------------------------------------------------------------
+Original (M): Wrapped up an awesome day of campaigning with Dr. Babur Lateef in Prince William County. Voters have...
+Generated (W):  in I in Latin in the up all up all guys the. The warm in of all day with up the up. to DC officially the stood!!? all of here be visiting great the possible down of up. the visiting in greatian down theent down upcom reception up all.. The. up protesters..av up from down the Price me time. the up...
+--------------------------------------------------------------------------------
+step 5761 | loss: 3.827787 | lr: 3.9695e-05 | dt: 190.43ms
+step 5811 | loss: 3.902560 | lr: 3.9695e-05 | dt: 148.43ms
+step 5861 | loss: 3.826531 | lr: 3.9695e-05 | dt: 148.73ms
+step 5911 | loss: 3.957536 | lr: 3.9695e-05 | dt: 151.93ms
+
+Epoch 31/100
+Train Loss: 3.9126 | Val Loss: 6.6334 | Time: 36370.37ms
+
+--- Gender Transfer Examples ---
+Original (W): What Does the Supreme Court Decision Mean for Your Healthcare?
+Generated (M):  Supreme Supreme for on the for yet Congressional Court. the the for New the the Supreme budget Supreme for the for for Supreme Can the Supreme Supreme for Supreme details was the, Supreme now Court- for in for the?, Supreme. now Supreme the. Supreme for the the that $? for? for Court: the announce market Supreme the. for someone. Supreme Supremeize for Supreme four York Court
+--------------------------------------------------------------------------------
+Original (W): Discussing the detriment of government overreach - addressing how federal regulations are hindering ...
+Generated (M):  law American members and and members of American their families over and Congress American overworking new final this for for over pleased to over honor government for members fund Congress over be for American the disaster over. jobs members find the American for and over the find Department up theing are for and.. find Senate American of for and their American members for for their and yourself federal of for the and literally American
+--------------------------------------------------------------------------------
+Original (M): Shane Koyczan gave a talk about bullying, children, compassion, depression, mental health, poetry, s...
+Generated (W):  magicoy gaveal about talk, a, talk talk talk gave children,,, animals,, technology,,,,, gave gave a, a,oy aboutoy,,,,, about about about, talkA,,,, children.., gave, about,,, a talk about a,, children aoy gave, about,,oy,,,Col
+--------------------------------------------------------------------------------
+step 5953 | loss: 3.944469 | lr: 3.9052e-05 | dt: 181.76ms
+step 6003 | loss: 3.752764 | lr: 3.9052e-05 | dt: 151.83ms
+step 6053 | loss: 4.135642 | lr: 3.9052e-05 | dt: 154.90ms
+step 6103 | loss: 3.876179 | lr: 3.9052e-05 | dt: 158.21ms
+
+Epoch 32/100
+Train Loss: 3.8915 | Val Loss: 6.6561 | Time: 36354.26ms
+
+--- Gender Transfer Examples ---
+Original (W): Amy Cuddy gave a talk about body language, brain, business, psychology, self, success
+Generated (M):  business,, gave psychology,, gave,, a about, talk, gave C, business,,,, a,, psychology, business,,, about about psychology, business, psychology business,,, business business, gave gave aAmy talk, gave, gave a, gave about, about,,,,,,,, a gave business,, psychology psychology, talk,
+--------------------------------------------------------------------------------
+Original (M): On Sunday I am slated to be on ABC's This Week and then on Fox News at 11:10am Mountain Time.
+Generated (W):  on 11 11: am am District 11 at am on15 at at This 11 at am 11 This am: am National am am and T to This 11 morning to Iam to. to am 11 11 at and am This 11 slated 11AM am This am on am am at This to am and This 11 11 small am This 11 hour at 11. am am am am This to 11 11
+--------------------------------------------------------------------------------
+Original (M): That one was actually the first one, if you check the times.
+Generated (W):  first if is one first the first, the that the first first, first first, first first first you the the first if. then first first first one first,. that they first the remember the if if first if, first. first if if the In first if if the then first first first first the if you if the first pick. if first, first first the,. if first
+--------------------------------------------------------------------------------
+step 6145 | loss: 3.946777 | lr: 3.8396e-05 | dt: 192.08ms
+step 6195 | loss: 3.910949 | lr: 3.8396e-05 | dt: 153.35ms
+step 6245 | loss: 3.768460 | lr: 3.8396e-05 | dt: 149.87ms
+step 6295 | loss: 3.914576 | lr: 3.8396e-05 | dt: 149.11ms
+
+Epoch 33/100
+Train Loss: 3.8730 | Val Loss: 6.6827 | Time: 36245.98ms
+
+--- Gender Transfer Examples ---
+Original (M): WATCH OUR NEW AD: What kind of senator would Allen Weh be? - He wants to eliminate the minimum wage ...
+Generated (W):  for for for - earlier to - Tom won to -Run - to - of - for -' Have Tom of - Americans for for for of industry - - for - of to Tom -. lives for. Tom.: Tom - hard of - - - - -- Republican and for to their for the vote - - and women - of together - of Tom TODAY -. and of - for
+--------------------------------------------------------------------------------
+Original (W): G4S cant wait to get in there and take over those services.
+Generated (M):  there We there there there there there. there there there there thereG over there there there I there to there there there there there there there there there there there We there to there there the there there there get there there there there there there there get there there games get there there there there there there there there there there wait there wait there thereRA there there there andG there... there there
+--------------------------------------------------------------------------------
+Original (W): Chc mng nm mi 2017! Happy #LunarNewYear 2017!
+Generated (M): !ato #!at Andly yet!at #!!! m! #!!!!!. cause!!!!!!!!! to!! #!!c!IF!! #!!!!!!!!!!!!!!atama!!!!!! 2014!c to!!!! 2017!!!
+--------------------------------------------------------------------------------
+step 6337 | loss: 3.826452 | lr: 3.7726e-05 | dt: 186.37ms
+step 6387 | loss: 3.957733 | lr: 3.7726e-05 | dt: 156.25ms
+step 6437 | loss: 3.973095 | lr: 3.7726e-05 | dt: 163.24ms
+step 6487 | loss: 3.919134 | lr: 3.7726e-05 | dt: 154.99ms
+
+Epoch 34/100
+Train Loss: 3.8566 | Val Loss: 6.6695 | Time: 36588.76ms
+
+--- Gender Transfer Examples ---
+Original (W): "@MikeGeneMose: Everybody go see my friend @kateesackhoff 's movie #Oculus it opens today and it'll ...
+Generated (M): :/ favoriteakkcomaimkentkk latelykapp and talkk my xkkk!!!! @)!_ #kk #kits:): Th # #M:kkkour # had!a)k.imk @ak!!!!!kk #8kk?!k youkk sa andkkkkim
+--------------------------------------------------------------------------------
+Original (M): I asked for a better sound system in the studio and they handed me this cup...
+Generated (W):  for math me problem a the do a in the the the, do theI in in the theyT a in for a... days withI, they reason in in there for me iny Great it me reason in. am do in helping in New..., Is in and aI do conducting R for a for the reason a again am in arms in do most" in in me a
+--------------------------------------------------------------------------------
+Original (M): Imiloa Astronomy Center of Hawaii with Ka'iu Kimura, Executive Director
+Generated (W):  Q Q,,,,, of with of with of and Q of of of, Vegas,, Q with with June A, Q, with,,,, with Q, of, with of Q with Q,,,And,, of A,, with Q of of of of, Q,,' Q 15 of Q, yost A, with series Q Q Q
+--------------------------------------------------------------------------------
+step 6529 | loss: 3.817340 | lr: 3.7044e-05 | dt: 189.57ms
+step 6579 | loss: 3.740272 | lr: 3.7044e-05 | dt: 157.34ms
+step 6629 | loss: 3.799370 | lr: 3.7044e-05 | dt: 151.63ms
+step 6679 | loss: 4.022821 | lr: 3.7044e-05 | dt: 151.23ms
+
+Epoch 35/100
+Train Loss: 3.8397 | Val Loss: 6.6817 | Time: 36564.69ms
+
+--- Gender Transfer Examples ---
+Original (M): I would say dont pay them, but allow them sponsership if they like.
+Generated (W): . them..,. like, mod literally them would,I them,,I. them http David them wouldve Im would,,, technology,,Uh,,, David time,., in guy but say but not the,,. butI,,., them,I would,,,., of them, If.,,,,,:// them
+--------------------------------------------------------------------------------
+Original (W): Thanks to @CamCox12 and his Channel 12 News Team for the story. http://www.12news.com/story/sports/2...
+Generated (M): open/teniansopen-/housetenten some://tententhopenten- theten. post httpopenten://openwwwist://ten-nis/tententen with'stenouten the/openopenopentencom//tenopenopen thewww-openten/tentenWTten- of://-www.-ten- towwwtenopen09.
+--------------------------------------------------------------------------------
+Original (M): If you don't know you better ask somebody #theneighbor Get it NOW
+Generated (W):  know know know know know know know't know won know know. know know know know know didn know know know know know know't know you anyone't know know know know know don know know know know know know know don know know know know know know know knowVery Don didn didn know know youVery know know know know know know know to know know know know. know know know know didn know
+--------------------------------------------------------------------------------
+step 6721 | loss: 3.840041 | lr: 3.6350e-05 | dt: 183.07ms
+step 6771 | loss: 3.866056 | lr: 3.6350e-05 | dt: 145.71ms
+step 6821 | loss: 3.751800 | lr: 3.6350e-05 | dt: 158.31ms
+step 6871 | loss: 3.692352 | lr: 3.6350e-05 | dt: 149.68ms
+
+Epoch 36/100
+Train Loss: 3.8245 | Val Loss: 6.6878 | Time: 36496.75ms
+
+--- Gender Transfer Examples ---
+Original (M): Let us not forget those who are prisoners of war or lives lost in action. We are all humbled by your...
+Generated (W):  action of certainly your.. your your of.. your your your who.. prisoners all your. action.... war of of all. your action.Let your your. who areLetI.. envyre inis war of those those. your We in those.. war war in all. hum or all leading in all your action action.Th all your, prisoners
+--------------------------------------------------------------------------------
+Original (M): Thank you Mayor Tom Menino for your years of service to the people of Boston. In too many ways to co...
+Generated (W):  many many many many many so many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many many
+--------------------------------------------------------------------------------
+Original (W): Three great comebacks in a row, Maria Sharapova is unbelievable... & Genie Bouchard is now in the el...
+Generated (M): ! a! the a.... the the isg &! the &..., in & afor &, & in, & now the & the & & in, & & scene or &oth Flash & the, & Life not... the & super & & & the the & Youlet now a to... the & in now a is,! scene, minutes & the THE. a
+--------------------------------------------------------------------------------
+step 6913 | loss: 3.828716 | lr: 3.5644e-05 | dt: 190.05ms
+step 6963 | loss: 3.727342 | lr: 3.5644e-05 | dt: 146.59ms
+step 7013 | loss: 3.603358 | lr: 3.5644e-05 | dt: 147.43ms
+step 7063 | loss: 3.841643 | lr: 3.5644e-05 | dt: 152.52ms
+
+Epoch 37/100
+Train Loss: 3.8084 | Val Loss: 6.7071 | Time: 36237.51ms
+
+--- Gender Transfer Examples ---
+Original (W): You know you can put like 20$ in the game and use the dust you get to pretty much build one specific...
+Generated (M):  want the you polls you something rest you want all you you the you you you want want you want you in the to something know the you the you game you you you is yourself something and you you I like you you in the 7 you game something to the you. you game the game and and you you you the game want to to you and you something want yourself know free to you want
+--------------------------------------------------------------------------------
+Original (W): Lisa Nip gave a talk about Planets, bacteria, biology, engineering, environment, evolution, explorat...
+Generated (M): ,, a, gave,,,,,,, a, innovation talk, innovation innovation,,, about,,, children,,, a,, a,,,,, about, gave future,, transportation,,,,,,, about,,,, future, science, technology,,,, a technology,,,,, talk a,, gave
+--------------------------------------------------------------------------------
+Original (W): Thanks for the follow! I hope you can make the US Air Force regret honorably discharging you!
+Generated (M):  I the the you the! can the you the in! for the! the!! you the! the the enjoy! the! the! for the the!! hope follow!! you your! the! the for Glad the for stream hope you for!! the the you the!! for the!!! the the! for!!Thanks for the!!!! hopeaz
+--------------------------------------------------------------------------------
+step 7105 | loss: 3.805769 | lr: 3.4929e-05 | dt: 186.28ms
+step 7155 | loss: 3.839395 | lr: 3.4929e-05 | dt: 149.75ms
+step 7205 | loss: 3.902943 | lr: 3.4929e-05 | dt: 156.56ms
+step 7255 | loss: 3.639218 | lr: 3.4929e-05 | dt: 143.42ms
+
+Epoch 38/100
+Train Loss: 3.7990 | Val Loss: 6.7037 | Time: 36304.86ms
+
+--- Gender Transfer Examples ---
+Original (W): Dear Lord, I believe that you are the God of the BREAKTHROUGH who supplies peace, joy, strength, pow...
+Generated (M): , my the your my the, and, and,As,, body, I the with I andrr, I,, I your my you your feedback the you I I you you love you are like you, you you you social you you your, blog am very you, love knowMonday your am I you I and, I youried and you I is I,, you I
+--------------------------------------------------------------------------------
+Original (M): Richard Dawkins gave a talk about God, atheism, culture, politics, religion, science
+Generated (W):  talk,,,,,,,, politics a science talkDam, God about, God a a talk a culture,, science,, gave,, science,, religion gave talk politics science, a,, politics politics gave science a politics,,,, about, talk culture, evolutionRichard,,,, science,,, creativity, gaveRichard about,, politics, science
+--------------------------------------------------------------------------------
+Original (W): Wonderful Friday afternoon in Osceola County at the Lantern Coffee House in Sibley with voters. Than...
+Generated (M):  and! Thank the support support Monday with Thank!! Thank support your support support and support Council and support! support with! and I! all and support! support support S support luck out and and support support Thank Thank support you Thank you support Thank support Monday the supportty support support support you! Thank! Thank 10 in Thank Thank in in support Thank support support support.Thank your out Thank the
+--------------------------------------------------------------------------------
+step 7297 | loss: 3.921523 | lr: 3.4203e-05 | dt: 184.51ms
+step 7347 | loss: 3.754879 | lr: 3.4203e-05 | dt: 149.31ms
+step 7397 | loss: 3.842420 | lr: 3.4203e-05 | dt: 155.97ms
+step 7447 | loss: 3.667450 | lr: 3.4203e-05 | dt: 156.25ms
+
+Epoch 39/100
+Train Loss: 3.7843 | Val Loss: 6.7071 | Time: 36343.45ms
+
+--- Gender Transfer Examples ---
+Original (W): Amy Cuddy gave a talk about body language, brain, business, psychology, self, success
+Generated (M):  self, business,,, about,, talk business business, about gave success a, psychology talk self evolution,, a talk gave, business, talk psychology a, C gave,, a a gave business,, C,,, body, psychology business, gave business culture,, psychology,,,, a a,, C, gave language C business gave, C, gave,
+--------------------------------------------------------------------------------
+Original (W): Complete annihilation of ISIL from the face of the Earth. https://www.youtube.com/watch?v=rYsSY090d7...
+Generated (M): youtube theyoutubewatch of=://= of of.wwwv the.www.vs=vyoutubewatch the/.watch.v of=v.. of thev= of= thev of.watchyoutube of.=v==.==sv of ofyoutubewww...watch= the. of of.watch= tovvcom.. ofwatch
+--------------------------------------------------------------------------------
+Original (W): Thank you so much for all of your encouraging and sweet messages! You all made me feel so special! P...
+Generated (M): Thank so Thank so so so! so much so so so so your so so And! so so you so so so so so!Thank so so so so your so soThank so so your much so so so so so so so so so so showing so so so so so much youThank you so Thank so you so so so so many so so so so so You so so so in
+--------------------------------------------------------------------------------
+step 7489 | loss: 3.483839 | lr: 3.3468e-05 | dt: 185.32ms
+step 7539 | loss: 3.627375 | lr: 3.3468e-05 | dt: 143.31ms
+step 7589 | loss: 3.626403 | lr: 3.3468e-05 | dt: 144.04ms
+step 7639 | loss: 3.847284 | lr: 3.3468e-05 | dt: 149.30ms
+
+Epoch 40/100
+Train Loss: 3.7712 | Val Loss: 6.7142 | Time: 36253.73ms
+
+--- Gender Transfer Examples ---
+Original (M): Celebrate Fathers day at the Irvine Improv. I'm taping the Addam Corolla podcast at 5 then my show a...
+Generated (W):  the at at at'm at at at at I at at at at the at tomorrow'mR at at at at at'm at tomorrow at the at'm at Peace at'm at at at at. at at at 5 atCele 5'm 5 at at the at at' at at at at at at at since at at at at EST at at at at at at opening at at'm at
+--------------------------------------------------------------------------------
+Original (M): Ken Robinson gave a talk about children, creativity, culture, dance, education, parenting
+Generated (W): , gave, creativity, children creativity, creativity,,,, evolution a, a talk, gave,, gave, creativity parenting creativity, culture,, creativity talk creativity a,, about about talk, creativity creativity about gave,, creativity,, children children gave about, gave creativity creativity creativity education talk gave parenting a creativity children creativity,, creativity creativity gave, creativity creativity, creativity gave,
+--------------------------------------------------------------------------------
+Original (M): See: > Recycling riffs that have been old and boring for the last 50 years isnt good songwriting.
+Generated (W):  years years #: Martin years years yearsy years years the years good forsCR good willThey been for8 been years. the years been years years years have beenS incredibly and haveThe have for old theal:: been and. years: years years for the been been for have the is good the: years good andThe Google the been and for years years, the years
+--------------------------------------------------------------------------------
+step 7681 | loss: 3.814424 | lr: 3.2725e-05 | dt: 192.30ms
+step 7731 | loss: 3.751050 | lr: 3.2725e-05 | dt: 150.88ms
+step 7781 | loss: 3.800534 | lr: 3.2725e-05 | dt: 147.43ms
+step 7831 | loss: 3.746129 | lr: 3.2725e-05 | dt: 150.84ms
+
+Epoch 41/100
+Train Loss: 3.7595 | Val Loss: 6.7306 | Time: 36350.65ms
+
+--- Gender Transfer Examples ---
+Original (M): George Dyson gave a talk about NASA, Planets, future, history, physics, rocket science, science, spa...
+Generated (W): , Plan science a, gave,,, science about,, science gave a future talk,, gave technology science, science,, talk,,,,ip, a,,,, a,,,,, talk technology, about, technology gave, future gave,,, technology, a science,,,,,, talk,,,,, future, gave,,
+--------------------------------------------------------------------------------
+Original (M): I dont understand, double yolk eggs are sold all over the place.
+Generated (W):  wrong.. dont over over sets over.I, 5llll 5,, theI all the quite.ll, one, allI, over, all Im all,, over 5ll, 5,ll the over over the, dontI, sh all water that the timeII shI,, opinion, 5 are the, over,,IIN dont, there
+--------------------------------------------------------------------------------
+Original (M): Maz Jobrani gave a talk about Iran, Middle East, comedy, entertainment, politics
+Generated (W):  talk,,, comedy talk,, comedy talk a comedy a,,, culture, Iran a, a, comedy comedy a, about, comedy gave comedy, a, about, a about about, comedy entertainment talk a talk comedyia,, love comedy comedy a Middle,, talk a comedy gave gave gave gave talk gave, talk,, comedy East, gave Iran talk technology, comedy
+--------------------------------------------------------------------------------
+step 7873 | loss: 3.676623 | lr: 3.1975e-05 | dt: 203.33ms
+step 7923 | loss: 3.704180 | lr: 3.1975e-05 | dt: 153.89ms
+step 7973 | loss: 3.732949 | lr: 3.1975e-05 | dt: 155.18ms
+step 8023 | loss: 3.742312 | lr: 3.1975e-05 | dt: 149.82ms
+
+Epoch 42/100
+Train Loss: 3.7490 | Val Loss: 6.7402 | Time: 36478.81ms
+
+--- Gender Transfer Examples ---
+Original (M): It is with a heavy heart that I share the unexpected passing of Domenic D'Ambrosio last night. Domen...
+Generated (W): , D D and D If the Dies D goturb tour D. ofWAK of the of D to. D ever D last momentIts Df D D D a D D was D out of D D D morning and D our got D. other Die D D was D of of a DIts D D of a with and service D of D D truly they D D
+--------------------------------------------------------------------------------
+Original (M): Iowa Delegation Honors Staff Sergeant Salvatore Giunta with Congressional Resolution Read more: http...
+Generated (W):  http.://cqv8house:// http cuts.vr:// http to/:// post Read Read http http.://:// learnr://v Read. http with http#. interview/vcomv with's8v: Staff'sc http with is http httpvcom://v http://:// with://ny with./ Medicarelegcom::// http. httpvurl
+--------------------------------------------------------------------------------
+Original (M): My debate grades: Clinton A, Sanders B, O'Malley C+, Chafee D+, Webb D. See the full report cards he...
+Generated (W): ., A6.eeler, D,af Aleraf, The, A, A the,IC cards., reportaf, Aaf cardsaf+,: Aee cards cards-af Sean A, A is Dee here+,ee Aaf here+, A Smith.. being B,,.,MyMy reportaf+,. A here Aaf+, A. talk
+--------------------------------------------------------------------------------
+step 8065 | loss: 3.641859 | lr: 3.1217e-05 | dt: 198.17ms
+step 8115 | loss: 3.709973 | lr: 3.1217e-05 | dt: 154.34ms
+step 8165 | loss: 3.729553 | lr: 3.1217e-05 | dt: 147.87ms
+step 8215 | loss: 3.689537 | lr: 3.1217e-05 | dt: 152.67ms
+
+Epoch 43/100
+Train Loss: 3.7386 | Val Loss: 6.7458 | Time: 36589.99ms
+
+--- Gender Transfer Examples ---
+Original (M): Thanks for the following Kobaltjak, following back!
+Generated (W):  back following following was back following following following following following following back following following,! following back following following following great following following following following following following the following office following following Jennifer following following following for following back following following the following! for following back the following, East following following, following the following for following following following following following following following! following following following following following following following for following John following following
+--------------------------------------------------------------------------------
+Original (W): If anyone is having problems at their polling places please call 561-372-3500 x207 for Palm Beach an...
+Generated (M): .- you- and an-:// you- youin..re-://://-. volunteering's- titoAn-. she joink D.7. your isly..br in DECbit:// 9bwww2-- forratt-att-..s for prop. ofME for 9.!- andner11ME pcom Ch/D
+--------------------------------------------------------------------------------
+Original (M): I have the feeling you're going to pound up the levels here.
+Generated (W):  up up have. up here here have have here have here up here you have have to up have up up have, the have finally up the the have here have up here have have like here up here here up up here here here you here have haveI. up to here. up. here up up have have the here here the have up have have up up up, up have here
+--------------------------------------------------------------------------------
+step 8257 | loss: 3.755714 | lr: 3.0454e-05 | dt: 188.27ms
+step 8307 | loss: 3.629325 | lr: 3.0454e-05 | dt: 155.25ms
+step 8357 | loss: 3.924141 | lr: 3.0454e-05 | dt: 151.69ms
+step 8407 | loss: 3.717559 | lr: 3.0454e-05 | dt: 146.30ms
+
+Epoch 44/100
+Train Loss: 3.7288 | Val Loss: 6.7474 | Time: 36303.58ms
+
+--- Gender Transfer Examples ---
+Original (W): Charity Tillemann-Dick gave a talk about arts, health care, medicine, music, science, technology
+Generated (M):  medicine,,, medicine about a T, animals, talk, medicine about,,, gave,,,, a a, about medicine, a, a science arts,, a arts medicine talk,,, medicine care, a medicine, talk,,,, about,,, gave, medicine,,, T a, arts,,, arts, medicine,,, talk a
+--------------------------------------------------------------------------------
+Original (W): G4S cant wait to get in there and take over those services.
+Generated (M):  there community to there community days over there over to wait there there there to in get and there and back was there and there there there there to you to wait there over over to over there there there get there there there there wait howTo there there in moving to there We We there there and there backG there there there and over in It there there there to and there there there get there
+--------------------------------------------------------------------------------
+Original (M): I served with Chris Kyle and Scott McEwen is a good friend. I am looking forward to when this film h...
+Generated (W):  a thinking to and thinking amI. and I thinking living This and to body lookingI living I and their a life a weeks. when aI. looking am voice is when when to our toI and and and. and am to when a looking is aI and this wasI withI with a Morning good an when close I looking never and and am and with with and) and
+--------------------------------------------------------------------------------
+step 8449 | loss: 3.766051 | lr: 2.9685e-05 | dt: 189.42ms
+step 8499 | loss: 3.741528 | lr: 2.9685e-05 | dt: 152.78ms
+step 8549 | loss: 3.784465 | lr: 2.9685e-05 | dt: 152.45ms
+step 8599 | loss: 3.470502 | lr: 2.9685e-05 | dt: 151.50ms
+
+Epoch 45/100
+Train Loss: 3.7171 | Val Loss: 6.7557 | Time: 36565.61ms
+
+--- Gender Transfer Examples ---
+Original (W): I may or may not need you to push me. ;)
+Generated (M):  may may may may may me may. may may may may may may may may me may may may may. or may may may may may may may may need may may may may may may may may may may may may may may may may may may may may may may for may may may, may may may may may may may to need may may may may may may may may may may may
+--------------------------------------------------------------------------------
+Original (W): Les Verts sont dans la course
+Generated (M): ay,IFT *ler course CS CS l course?!ler upans,ler style are,ens un historyist,,w >.ler becauseajolerler,?! much, course, That style,, un live withvotesT,,ens, been** courselerist un >, > course do course faceT sohhhhler, gave state Aens faceansler
+--------------------------------------------------------------------------------
+Original (W): well i have been thinking my list of goals is mighty long and overwhelming to say the least so i cam...
+Generated (M):  week longer to. week to week my so week on my the week week week week to is on the week week- to. for am week so next week my to week. week Send to week was to Friday- been leaving week i week week so week week I would week of next week I week and to the goals week am week my I weeks week next to I for sit i week
+--------------------------------------------------------------------------------
+step 8641 | loss: 3.819572 | lr: 2.8911e-05 | dt: 195.79ms
+step 8691 | loss: 3.733396 | lr: 2.8911e-05 | dt: 156.63ms
+step 8741 | loss: 3.707628 | lr: 2.8911e-05 | dt: 157.97ms
+step 8791 | loss: 3.783505 | lr: 2.8911e-05 | dt: 151.58ms
+
+Epoch 46/100
+Train Loss: 3.7102 | Val Loss: 6.7737 | Time: 36560.11ms
+
+--- Gender Transfer Examples ---
+Original (W): Stopped by the 8th Annual Soup and Bread Luncheon for The Children's Place in Wasilla today. The Chi...
+Generated (M):  for and work work work Theization work work work work for work are work work and work work work. work work work the. by work work for for and work today work. for for work's. The The the work for for, work yet work work work. work workization critical Use the work for the work work work.. work work work. work work work for and The for
+--------------------------------------------------------------------------------
+Original (W): Girl, let me tell you-he is a 21 year old Marine that could feasibly be an extra in Magic Mike, lol....
+Generated (M):  I, to oneass one in a happy! one, one... to,ed ya.., soonay my a to one one one one because ya me a to ya rain ya in one ya w year likeyou, in a one ya in toyd to to to no... in one is like just lol in one ya in toay one in lol a me i happy my like
+--------------------------------------------------------------------------------
+Original (W): From Lisa - Yesterday, I toured the new Homer Hospital! Great facility, great staff!
+Generated (M): ,!! I!,,!!!, -!,! - -! -! to!!,, it,!!!!im I! great!! -,,, the, tonlet -,,!!!,! - had,,!!!!!,!!,!!,!!!,! to!!!And
+--------------------------------------------------------------------------------
+step 8833 | loss: 3.617533 | lr: 2.8133e-05 | dt: 188.13ms
+step 8883 | loss: 3.625045 | lr: 2.8133e-05 | dt: 154.64ms
+step 8933 | loss: 3.889445 | lr: 2.8133e-05 | dt: 143.79ms
+step 8983 | loss: 3.722616 | lr: 2.8133e-05 | dt: 155.13ms
+
+Epoch 47/100
+Train Loss: 3.7022 | Val Loss: 6.7752 | Time: 36477.77ms
+
+--- Gender Transfer Examples ---
+Original (W): Video: Afghanistan War Powers Resolution
+Generated (M):  torain to the to MoreThe love: love love ET:: over NOW:: love THANK my: loveca with love: over love10 to's:: ;:. Watch crisis to THE love toiggs the THANK month over: to love love love: love love love is to my/: love the' Read: over to: love why toful: so: about.
+--------------------------------------------------------------------------------
+Original (M): Heading out to get snacks for the game tonight? Keep an eye out for Lynch volunteers collecting sign...
+Generated (W): . the Force yourself ofThe yourself here the. the the the's based the. yourself or for for. and game the for the on Any with for can for the yourself range and on. yourself out District hero. on the the yourself game+. District yourself range range to the the. the. canst yourself or Any the the informationina. Any out out yourself the for for.
+--------------------------------------------------------------------------------
+Original (M): Rain on the radar. Is it raining on your parade. Post your photos. #Fox26News.
+Generated (W):  the the it forget Harris. on...26.. it it.One. am. on.... it.. and it.. it on..... it on.. it the your. #. your the # on. your. it.. friend. it26.... it it. The. it... the. I
+--------------------------------------------------------------------------------
+step 9025 | loss: 3.689755 | lr: 2.7353e-05 | dt: 184.52ms
+step 9075 | loss: 3.717867 | lr: 2.7353e-05 | dt: 155.60ms
+step 9125 | loss: 3.784502 | lr: 2.7353e-05 | dt: 150.45ms
+step 9175 | loss: 3.677324 | lr: 2.7353e-05 | dt: 147.92ms
+
+Epoch 48/100
+Train Loss: 3.6935 | Val Loss: 6.7794 | Time: 36223.56ms
+
+--- Gender Transfer Examples ---
+Original (W): We need a fair approach to reducing the national debt and improving the atmosphere for job creation,...
+Generated (M): , of of the of the of it the the of tax of the I the a the of the into a I and it the of the of of the to the the of free. will over legislation leaders with and'm of I,, a the I I of. of President'm the read into of. a, to of the: near.% of it a of though, of I
+--------------------------------------------------------------------------------
+Original (M): https://soundcloud.com/andy-mcmullan/sets/banjo-d
+Generated (W): watch://://=/comcomcomlostcom.=com-=d?vecom?trdcomd=://www://comcom-com https=vecoman=-=comcomcomcom=herecomcom://comcom=comcom-com=dcomcom=-dcom.-=comcom=m=comddcomcomcom
+--------------------------------------------------------------------------------
+Original (W): Just got home yesterday from Paris; taped Men's finals; WOW! Congrats to Stan Wawrinka on his awesom...
+Generated (M):  from!! since! more!! from!. a from from little He us a a andrats fromrats & moved.Cong beenS morerats from!'s! from ontoI! new a 22,!rats W a visit from,'s new! a from!! W a W from aS! will from from and his year from a from was W. hope from Cong
+--------------------------------------------------------------------------------
+step 9217 | loss: 3.616520 | lr: 2.6570e-05 | dt: 189.47ms
+step 9267 | loss: 3.643258 | lr: 2.6570e-05 | dt: 149.34ms
+step 9317 | loss: 3.614186 | lr: 2.6570e-05 | dt: 149.43ms
+step 9367 | loss: 3.692032 | lr: 2.6570e-05 | dt: 154.43ms
+
+Epoch 49/100
+Train Loss: 3.6873 | Val Loss: 6.7843 | Time: 36162.02ms
+
+--- Gender Transfer Examples ---
+Original (M): just joined the WOD Central group!
+Generated (W):  the thejust joined joined! joined!!just the ofjust joinedjust! the W shejustjust the thejustjust the joined!just thejust the! the, the the joinedjustI the the joinedjust thejust! the! W comments the joined W the the! the thejust! W the thejustjust the joined the thejust! W thejust the thejust the
+--------------------------------------------------------------------------------
+Original (W): Holy prop bomb!!! Oh my gosh, that was crazy... Thank you for all the props! Super sweet :)
+Generated (M):  I ! all all all my!! the all... lately you you all lately you the props all all! the you the you props youThank like all all all the lately you ;) that you for soon you the the for the lately! ;) the Thank the! all for for! you, the :) you you Thank you all all the Keep, for all though the you all, you! lately
+--------------------------------------------------------------------------------
+Original (M): Thank you for following back, Lady !
+Generated (W):  back, back follow, back you back back for, back back back back back you back back back back back back back back, you back backThank back back following back back for back back back back following back back back back back back back back, back back back back back following,ThankThank, back back back back back, back back, back, back back back back you back back back
+--------------------------------------------------------------------------------
+step 9409 | loss: 3.829407 | lr: 2.5785e-05 | dt: 185.10ms
+step 9459 | loss: 3.536400 | lr: 2.5785e-05 | dt: 155.84ms
+step 9509 | loss: 3.651768 | lr: 2.5785e-05 | dt: 151.81ms
+step 9559 | loss: 3.693637 | lr: 2.5785e-05 | dt: 153.50ms
+
+Epoch 50/100
+Train Loss: 3.6776 | Val Loss: 6.8032 | Time: 36289.53ms
+
+--- Gender Transfer Examples ---
+Original (M): Bannon fucked up the ban and healthcare. This admin needs to aggressively attack the deep state and ...
+Generated (W):  the the and up. text the the up the the state. up the the the and the the over the the up up state the the the and the the state and.. up to up the upYou and up. and and the and the the up to the the the the. and and the the andB and up the and and the up. up the the and to on.
+--------------------------------------------------------------------------------
+Original (W): Christien Meindertsma gave a talk about books, business, consumerism, design, engineering, food, med...
+Generated (M):  talk, about,, a, product design about a,,,,,, engineering engineering, talk, about a, gaveChrist, talk, a talk,,,, about, a,,,,,,, gave talk product,,,,, a, talk, country talk, gave, product,,,, design, talk business design about design business, product,
+--------------------------------------------------------------------------------
+Original (M): Boaz Almog gave a talk about demo, innovation, magic, physics, science, technology
+Generated (W): , medicine gave, gave gave about magic, a,,,, demo a,, gave a medicine, gave a,az,,,, gave gave talk, gave gave science gave science a, a talk, about, magic, about science,, a, global a, a, about technology, science,, innovation, Go robots,,, a,, evolution, gave gave
+--------------------------------------------------------------------------------
+step 9601 | loss: 3.659252 | lr: 2.5000e-05 | dt: 195.97ms
+step 9651 | loss: 3.569834 | lr: 2.5000e-05 | dt: 150.78ms
+step 9701 | loss: 3.783082 | lr: 2.5000e-05 | dt: 148.18ms
+step 9751 | loss: 3.698895 | lr: 2.5000e-05 | dt: 143.70ms
+
+Epoch 51/100
+Train Loss: 3.6724 | Val Loss: 6.8129 | Time: 36226.66ms
+
+--- Gender Transfer Examples ---
+Original (W): Flicitations nos bleus pour la victoire de ce week-end #CoupeDavis #FFT
+Generated (M): Fus #FF # nos #ur # #urus #us # nos # W week #ur #ur # # May # isurus #C #antcoF # #--Fururusururend #F #ur # #, #us I #.us # #urF donusus nosFtr #urFus#FT #
+--------------------------------------------------------------------------------
+Original (M): Woody Norris gave a talk about business, creativity, design, invention, technology
+Generated (W):  gave, a business talk talk creativity,, talk gave,ins business a business business business business creativity talk, creativity technology culture a business, creativity creativity, business, business,, creativity, about business, a, about, technology design about, talk, business gave technology,,, technology,,, business, technology,, about creativity design, a,, creativity a creativity talk business talk
+--------------------------------------------------------------------------------
+Original (W): Nina Jablonski gave a talk about anthropology, biology, evolution, human origins, humanity, race, sc...
+Generated (M):  humanity,,, race, race,,,,, J humanity,, humanity race race race, race a gave,, raceavery gave, race race talk, raceN gave, humanity, a talk, humanity, race,, race humanity,,, Sl race about,,,, epidem,, race problems humanity race gave,,, race J gave,,,,,
+--------------------------------------------------------------------------------
+step 9793 | loss: 3.705682 | lr: 2.4215e-05 | dt: 191.70ms
+step 9843 | loss: 3.799622 | lr: 2.4215e-05 | dt: 158.02ms
+step 9893 | loss: 3.626904 | lr: 2.4215e-05 | dt: 151.06ms
+step 9943 | loss: 3.683017 | lr: 2.4215e-05 | dt: 144.74ms
+
+Epoch 52/100
+Train Loss: 3.6655 | Val Loss: 6.8077 | Time: 36295.93ms
+
+--- Gender Transfer Examples ---
+Original (W): Come on Becky you need to beat Sonia in fitocracy points :P I believe she's getting back into gym to...
+Generated (M):  managed go 3 getting so getting! so ' so IT back you so #!!!!!! much! I so Y!! much go back on to I so so back so : into IP so!So love so so youP so so # so back back back! on thought so on I you soD Thanks no : getting so'm in to so I! so soP so back in
+--------------------------------------------------------------------------------
+Original (W): Emma Teeling gave a talk about advertising, animals, biology, evolution, genetics, science
+Generated (M):  about, a,, evolution evolution, about evolution talk science gave,, talk animals,,,,,,,, evolution,, animals, talk,, gave,, a evolution evolution about evolution gave,,, talk a, about evolution, gave gave,, gave evolution talk, talk talk a about evolution about evolution,, a gave animals,, gave biology about, evolution,
+--------------------------------------------------------------------------------
+Original (W): Someone just sent me this link. Cool. Not sure who created the page, but thank you. It was a fun Tue...
+Generated (M): and the whoank the a had http who Not the the. but thewww/M Not Ifday Not Here have. you. the Find. Not who. dedicate Not Not the.: Not you chose the the haveday you coverday. Not. good the.... who. themm We. the Not Not getting the47 Alsoday you Not. but Heremmm
+--------------------------------------------------------------------------------
+step 9985 | loss: 3.478241 | lr: 2.3430e-05 | dt: 191.63ms
+step 10035 | loss: 3.562561 | lr: 2.3430e-05 | dt: 144.71ms
+step 10085 | loss: 3.716696 | lr: 2.3430e-05 | dt: 154.07ms
+step 10135 | loss: 3.650809 | lr: 2.3430e-05 | dt: 143.92ms
+
+Epoch 53/100
+Train Loss: 3.6575 | Val Loss: 6.8213 | Time: 36199.59ms
+
+--- Gender Transfer Examples ---
+Original (M): Previously America was voting to give a houseguest the power to secretly nominate someone for evicti...
+Generated (W): . a little to team several to lot to a a team first and and a to to along a couple would. a how first. a. a and too to the. to getting a a full. the andbell to as out less to the too a a to. the team team to the of too The to the.. has a to venue to a a too the a up
+--------------------------------------------------------------------------------
+Original (W): Yesterday I announced $4.6 million in grants to help Nevada's homeless veterans. http://www.reviewjo...
+Generated (M): story- help--..2016/m.-.-://com2016ign/=articleanten in-2016- httpnis topin2016--- us inac././.--. http http2016 in/.20162016 tostory tomten shows2016-.://s/com-.-an/-annews to-storycom
+--------------------------------------------------------------------------------
+Original (M): Join me in New Lenox tonight as we kick off the "Repeal & Restart" Health Care Town Hall. Starts at ...
+Generated (W):  HalloxRepe. Matt,, the tonight" hadox technology.oxox" inity Hall... Hallox tonight. at" inox at Dr atox, theoxox at Len.. at. Len " Hall Wednesday 144 Len Len Lenox".". in with the Ford in?ox detailsox Newox" On the pitch. Dr.ox court Latin
+--------------------------------------------------------------------------------
+step 10177 | loss: 3.671224 | lr: 2.2647e-05 | dt: 186.58ms
+step 10227 | loss: 3.561440 | lr: 2.2647e-05 | dt: 151.02ms
+step 10277 | loss: 3.840700 | lr: 2.2647e-05 | dt: 149.76ms
+step 10327 | loss: 3.619100 | lr: 2.2647e-05 | dt: 140.52ms
+
+Epoch 54/100
+Train Loss: 3.6511 | Val Loss: 6.8172 | Time: 36266.24ms
+
+--- Gender Transfer Examples ---
+Original (M): Happy New Year, everyone! #2015BestNine
+Generated (W):  # Road, New!Team,,Happy New New,, New,!, be everyone everyone to! New come,,Happy his, #Team! everyone, New! everyoneHappy!Happy,,,, everyone,ed New! everyoneHappy,! everyone,Happy! New,!, everyone with, everyone!Team,HappyHappy to everyone, everyoneHappy. New everyoneHappy
+--------------------------------------------------------------------------------
+Original (W): Lesley Hazleton gave a talk about Islam, culture, faith, global issues, peace, religion
+Generated (M): , talk, a global, talk culture,,,,,, issues,, social,,,,, a about a, about, issues talk issues, gave, Islam,, culture,, global,,, religion talk about, talk, global about gave issues,, issues talk global, gave, environment,,, talk social,, about about a, about about gave,
+--------------------------------------------------------------------------------
+Original (W): Jane McGonigal gave a talk about computers, design, entertainment, gaming, global issues, play
+Generated (M): ,onon oceans issues a,,,al,,,,, abouton talk play,,, gaming gave a gaming a a gaming, global,,, issues about gaveon a,,on gaming, about, a,, gaming about gaveon play a, gave about,,on gaming design, entertainmentJane,,,on, talk, design gaming talk, talkborg
+--------------------------------------------------------------------------------
+step 10369 | loss: 3.644877 | lr: 2.1867e-05 | dt: 191.02ms
+step 10419 | loss: 3.662275 | lr: 2.1867e-05 | dt: 154.30ms
+step 10469 | loss: 3.710573 | lr: 2.1867e-05 | dt: 147.59ms
+step 10519 | loss: 3.826987 | lr: 2.1867e-05 | dt: 146.93ms
+
+Epoch 55/100
+Train Loss: 3.6455 | Val Loss: 6.8420 | Time: 36186.57ms
+
+--- Gender Transfer Examples ---
+Original (M): For anybody who's still mad about it: an explanation.
+Generated (W):  for the, about. straight are from. it from does about, it an shit about about. it it it. it. who it. brainable it, an about straight about about it... aboutFor's. it about whoisaisa it's about. about's it who Where straight Here read about an it: is straight for about straightk about is. it 4's
+--------------------------------------------------------------------------------
+Original (W): Thanks for the props! I appreciates it! :)
+Generated (M):  the! props the the! the for the the! the! the! the the! theThanks the! I props props! the!!! the the the the props!! for for the!! the the! the the the! props for the! the the! the props! the IThanks! props the! the! the the! the!Thanks the!!! the
+--------------------------------------------------------------------------------
+Original (W): Yes, my boyfriend is currently deployed, serving in the US Navy. No, this does NOT make either of us...
+Generated (M):  we the we we we of the the in,..,,, weners,,., we we and,ie, the my we., we. my we we,. this,. we in this we, of the and,,., my we we we the we we we we my this we we... my we and my are from We the we and.
+--------------------------------------------------------------------------------
+step 10561 | loss: 3.631234 | lr: 2.1089e-05 | dt: 183.86ms
+step 10611 | loss: 3.625445 | lr: 2.1089e-05 | dt: 147.27ms
+step 10661 | loss: 3.540245 | lr: 2.1089e-05 | dt: 143.35ms
+step 10711 | loss: 3.638629 | lr: 2.1089e-05 | dt: 150.33ms
+
+Epoch 56/100
+Train Loss: 3.6372 | Val Loss: 6.8475 | Time: 35853.02ms
+
+--- Gender Transfer Examples ---
+Original (W): Sherry Turkle gave a talk about AI, communication, community, culture, sociology, technology
+Generated (M): , gave talk technology,,,, community, a, medicine technology, a a,,, about, a,,,,S about communication,,,, about talk gave a a,,,le,,, communication, a about technology culture,, technology,S,, a,,,, a,,, creativity,, technology sociology,,, a gave,
+--------------------------------------------------------------------------------
+Original (M): Tom visited the Children's Playhouse in Las Cruces today to meet with the staff and students, and ta...
+Generated (W):  the, about and and and- and the on, and and the communities- and the's. to and and the. and and Hall and the and to and and and D in and,- to Grand and Hall and and and and and and and to to and and and and- and and and and and and emergency and-,,- economy,- and and- and. full
+--------------------------------------------------------------------------------
+Original (M): If hes sitting at the head of the table, theres a high chance well be hearing more about him someday...
+Generated (W):  talk posed the of ast a the be though ares the. about, to.,. at Frank high the (. a a a ares high the a to a head a,, a the simple ( though the the the the be a the, the ( lot a, the of the, the the excited. a can a about the about, be a,..,
+--------------------------------------------------------------------------------
+step 10753 | loss: 3.816764 | lr: 2.0315e-05 | dt: 189.75ms
+step 10803 | loss: 3.655664 | lr: 2.0315e-05 | dt: 143.10ms
+step 10853 | loss: 3.743988 | lr: 2.0315e-05 | dt: 145.71ms
+step 10903 | loss: 3.675891 | lr: 2.0315e-05 | dt: 142.62ms
+
+Epoch 57/100
+Train Loss: 3.6343 | Val Loss: 6.8451 | Time: 36298.38ms
+
+--- Gender Transfer Examples ---
+Original (M): Thanks for the follow - returning it post-haste!I dig the ink to, FYI. Tres bien!
+Generated (W): I to 200 follow - the the to to awesome theIyI, the quite!hI the andII nowII!IIot,! the theII3 now the the to and for the the the! follow follow. follow R follow. the the Thanks for the follow theh-,I the, for follow the. must to and for the.l
+--------------------------------------------------------------------------------
+Original (W): Yesterday I pressed #SecKerry on importance of holding #Venezuela #humanrights violators accountable...
+Generated (M): ityV # I onityVV #V https httpsity httpsVmE httpsgV.ity # https.m/V.AM on httpsm/ httpsVV. I. view.Vm. # #EV.ity.acmVVp.Vmitymthe/V httpVf of:///://V of://aityV://
+--------------------------------------------------------------------------------
+Original (M): Another monthly "Coffee with the Congressman" in the books today. Thank you to my constituents who a...
+Generated (W):  of, and,,,. for" and,,, our,", please,"", with the" in","" the.,, " "", the, and please" to,"," page"" the Association, the.,"." other,'s,," the of", the the. with" with"" the
+--------------------------------------------------------------------------------
+step 10945 | loss: 3.662659 | lr: 1.9546e-05 | dt: 197.55ms
+step 10995 | loss: 3.630668 | lr: 1.9546e-05 | dt: 146.55ms
+step 11045 | loss: 3.636777 | lr: 1.9546e-05 | dt: 144.82ms
+step 11095 | loss: 3.785098 | lr: 1.9546e-05 | dt: 153.37ms
+
+Epoch 58/100
+Train Loss: 3.6282 | Val Loss: 6.8440 | Time: 36243.38ms
+
+--- Gender Transfer Examples ---
+Original (M): Turner Supports Funding Bill for Our Troops
+Generated (W):  on,er,,ther including for As, a,er,,th,, forer, youer,,th, State system on onerth More, and today including a includinger December's, you you hereer, including, Moreerth,, As As you, As.ps Newer! Novembererth December As introduce me.th As,er
+--------------------------------------------------------------------------------
+Original (W): DAMN RIGHT!!! @lucie.safarova We did it!!! #usopen2016 doubles champs!! Sooo Happy and Proud!! #team...
+Generated (M): ie Onie Oniemusicnesieieie Onieie.ieieieie Soieandie muchieillie Onieieiemusicieieie #ieie allie Spaceieiemusicie did fixieieie allieieieieieieieie thismusicieieie fixieie/ertieieieintint wonert.ieieie
+--------------------------------------------------------------------------------
+Original (M): If it aint broke, dont fix it.
+Generated (W):  pretty it,I. it. was it or, a a a or a talk.. dont a a a, it,. a. to dont., it it. a a talk it... it it a it,.... a a it a it. a. story a a or amanways it a it a a it a.....
+--------------------------------------------------------------------------------
+step 11137 | loss: 3.607393 | lr: 1.8783e-05 | dt: 187.65ms
+step 11187 | loss: 3.675352 | lr: 1.8783e-05 | dt: 144.72ms
+step 11237 | loss: 3.606426 | lr: 1.8783e-05 | dt: 147.45ms
+step 11287 | loss: 3.657093 | lr: 1.8783e-05 | dt: 151.78ms
+
+Epoch 59/100
+Train Loss: 3.6224 | Val Loss: 6.8654 | Time: 36061.22ms
+
+--- Gender Transfer Examples ---
+Original (W): The in game community, however...
+Generated (M):  community,, in game community, community community... community..., community game community community game always community, community community community community Ch community game communityan, community community, community in in, communityWhere community in community community community community community community community, in community in community community, game community, community in in community community... about, community......, community community, community community community community...
+--------------------------------------------------------------------------------
+Original (M): Shout out to one of the greatest shows ever...True Blood @truebloodhbo ..It was great working with @...
+Generated (W): mironmm of the. of themay more of whatsayAmerican of. of with...m 3m of greatay with of...ay theayardmbo withmay.m greatay @m...m....mmaynymmm the anythingm ofay.. @cent with and ofm. @ great withward...ay ofcom
+--------------------------------------------------------------------------------
+Original (W): Hope everyone is having a great day today!!
+Generated (M):  a day!!!! is a is a a day is a a a excited a day day a is is day a 200!! a day a day a a a everyone day a day day a beautiful today day is is a day is a a!! a day day today day a day a everyone beautiful a a a is day a day a a a a day a a day day can a a is
+--------------------------------------------------------------------------------
+step 11329 | loss: 3.680937 | lr: 1.8025e-05 | dt: 188.63ms
+step 11379 | loss: 3.739921 | lr: 1.8025e-05 | dt: 154.02ms
+step 11429 | loss: 3.565097 | lr: 1.8025e-05 | dt: 149.49ms
+step 11479 | loss: 3.679507 | lr: 1.8025e-05 | dt: 149.32ms
+
+Epoch 60/100
+Train Loss: 3.6178 | Val Loss: 6.8732 | Time: 36158.23ms
+
+--- Gender Transfer Examples ---
+Original (W): http://www.hollywoodreporter.com/live-feed/historys-military-drama-six-renewed-season-2-979012
+Generated (M): wwwportercom32/httpstorycom://http/re.-edcom://srecomcomre9//09http=.httpcomcomhttpollywoodwww-/eth-comrecomwwwrecomhttp-re-wwwcomcomcom//comcom-comrere://httpyhttp://com/http-com..ollywoodcomcomixhttphttp
+--------------------------------------------------------------------------------
+Original (W): Thanks for the follow! Following back :) I'll do a prop bomb over the next couple days
+Generated (M):  the the a prop! prop the the the the! I the the I the!! :)! the the!! the the the backThanks for a the back prop Keep the! the the the prop! the the theThanks a!! the follow the! back the the prop the do the the for! aThanks! the for! the the FollowingThanks track the the the the the
+--------------------------------------------------------------------------------
+Original (W): An in House Ag Comm. Hearing examining the MF Global Bankruptcy. Jon Corzine is going to testify. Wi...
+Generated (M):  we Bank.icz long we? House House House 2012. Houseic House's House House we in House we we. the MF the House. we the House House stop House House we House House House the Bank the we we House House House inwww?. House House House Housez House House House for we in we the we we? House. we Congressman House long House thez the
+--------------------------------------------------------------------------------
+step 11521 | loss: 3.672025 | lr: 1.7275e-05 | dt: 188.28ms
+step 11571 | loss: 3.509203 | lr: 1.7275e-05 | dt: 144.90ms
+step 11621 | loss: 3.642950 | lr: 1.7275e-05 | dt: 145.73ms
+step 11671 | loss: 3.581147 | lr: 1.7275e-05 | dt: 149.22ms
+
+Epoch 61/100
+Train Loss: 3.6141 | Val Loss: 6.8793 | Time: 35929.75ms
+
+--- Gender Transfer Examples ---
+Original (M): I'm appearing on CNN with Wolf Blitzer at 1:25 pm ET to discuss our fight to defund Obamacare and av...
+Generated (W):  tune discuss'm Black discuss ET Wolf discuss and: with'm Tammy in to discuss with appearingV ET'm'm tune Holy to discuss and World at discuss appearing in appearing on discuss with with and a. CT tune tune discuss at is ET State to in discuss ET discuss issues ET: discuss discuss discuss ET to in discuss issues in a and at ET in tune to 1. in for to in to
+--------------------------------------------------------------------------------
+Original (W): This instant gratification world makes for some serious self-doubt on the long road to fitness...
+Generated (M):  year the Act to... of the the team... the...... to-... the... for... House................ the... to the on... on the...... the to to...... the the...... the down on... the the... to to the team the the the... year team the... mean't me... House for... the..., on to... the
+--------------------------------------------------------------------------------
+Original (W): Good to see that the White House is recognizing that Congress's work in support of the Earthquake Ea...
+Generated (M):  to farm is work House the. House support support working support livesW the to to out work the work working as work support the support is programs # the support of to the support pass pass support the support pass helps Capitol House best House support is.W work This # support support the the to # House the to a working support OhioW pass work of. the # support support # a support
+--------------------------------------------------------------------------------
+step 11713 | loss: 3.519815 | lr: 1.6532e-05 | dt: 185.66ms
+step 11763 | loss: 3.552629 | lr: 1.6532e-05 | dt: 143.48ms
+step 11813 | loss: 3.724043 | lr: 1.6532e-05 | dt: 152.31ms
+step 11863 | loss: 3.643234 | lr: 1.6532e-05 | dt: 150.35ms
+
+Epoch 62/100
+Train Loss: 3.6090 | Val Loss: 6.8847 | Time: 36161.22ms
+
+--- Gender Transfer Examples ---
+Original (W): Thank you to B'nai B'rith Strauss Manor On Pantano for showing me their facilities today and hosting...
+Generated (M): . place a with with with program conversation. with with the with a with program. with.-. a. for program program60 for with our with seniors program with. a are board programs with with seniors programib a program to programs for.. you with with with withT asked with like small program with withy with how with a. you.. pick. program. living really
+--------------------------------------------------------------------------------
+Original (M): Mechai Viravaidya gave a talk about culture, global issues, health, population, science
+Generated (W): ,, talk a a gave morality talk,,,, entertainment about talk, gaveai,,, about, a,, gave about talk global, issues talkai,, global, about, about gave a,,,, about a,, talk talk,ie about, gave about issues, about,,,, gave, talk,ya,,,, talk,,Mech
+--------------------------------------------------------------------------------
+Original (W): My opening remarks at today's Fiscal Commission meeting. I stand for the middle class, seniors and l...
+Generated (M):  the and'll at. the's display the. I the, the's the the for the taking and. the am am., prevent the friends the the the I at I- the- and, the the.S and taking the'll for- Club the'll the for the district and the, the States taking I the, in in up to'll, and. the, I --
+--------------------------------------------------------------------------------
+step 11905 | loss: 3.626428 | lr: 1.5797e-05 | dt: 186.90ms
+step 11955 | loss: 3.459880 | lr: 1.5797e-05 | dt: 154.91ms
+step 12005 | loss: 3.562796 | lr: 1.5797e-05 | dt: 155.42ms
+step 12055 | loss: 3.639794 | lr: 1.5797e-05 | dt: 147.25ms
+
+Epoch 63/100
+Train Loss: 3.6057 | Val Loss: 6.8929 | Time: 36214.76ms
+
+--- Gender Transfer Examples ---
+Original (W): Day 3 of P90x3 complete : Yoga X
+Generated (M): h 3. 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 for 3 3 3 andx 3 3 3 3 3 3 andh 3 3 vX 3 3 3 3 P 3 3 3x 3 3 ofe 3 3 3 3. 3 3 3 3 3 P : P 3 3 3 3 3Is i 3 3 3 P 3 :
+--------------------------------------------------------------------------------
+Original (M): Great day celebrating our nation's Independence - Don't forget to thank our veterans and military fa...
+Generated (W):  our in our our our families. and our our made... our to our. communities veterans help in our in help and families to our our. families! our R. our and to to our. their our the.. our communities help our our to help our our and to our our. our our our in communities for our our our Congress to our our in our our our families
+--------------------------------------------------------------------------------
+Original (W): Love, Love, Love CryoStudio of Austin ... Both locations! Thanks for helping me keep my body healthy...
+Generated (M): z me Thanks and Thanks Thanks me a and a my I, Thanks Thanks a such. a medical. me a to a I!, to Thanks, me Thanks me Ios me Thanks my, a so time, I Thanks Thanks Thanks Thanks and me book a, Thanks Thanks Thanks moment came Thanks me to a wayU know co me am I I Thanks me Bros a I cute Thanks Thanks
+--------------------------------------------------------------------------------
+step 12097 | loss: 3.487942 | lr: 1.5071e-05 | dt: 191.90ms
+step 12147 | loss: 3.511326 | lr: 1.5071e-05 | dt: 152.39ms
+step 12197 | loss: 3.743629 | lr: 1.5071e-05 | dt: 156.81ms
+step 12247 | loss: 3.629628 | lr: 1.5071e-05 | dt: 154.84ms
+
+Epoch 64/100
+Train Loss: 3.6003 | Val Loss: 6.8954 | Time: 36259.91ms
+
+--- Gender Transfer Examples ---
+Original (W): Love our new welcome chalkboard paint wall in #NY21's DC office - constituents can sign their name! ...
+Generated (M):  our our to our your # - all our #'s! to our's's our new in in the our our in # 100 our have best. our our the! in our! our our!!! The year sign!! in our! our! our our's our sign our in!! our our our to! our's! &! # our! our!! our on
+--------------------------------------------------------------------------------
+Original (W): I will be announcing the Long Awaited Economic Relief Bill Providing Jobs for Houston's Teachers, Fi...
+Generated (M): .'sI, Houston for the announcing theI the,,,,), and Bill for, have, including,, ( and, Bill, be Healthcare's, appreciation,'s,, tomorrow Bill,,,I, forI, Aw Bill, to,'s Economic, environment tomorrow for,,,, Houston and Economic., the, for tomorrow, beI's and Economic
+--------------------------------------------------------------------------------
+Original (M): Dan Gilbert gave a talk about brain, choice, culture, evolution, happiness, psychology, science
+Generated (W): , evolution gave about a,,, culture science a a, science about psychology a,, talk talk science,,,, gave, evolution talk, about,, talk talk culture talk evolution science,,, a psychology, a talk,,,, gave, science science,, science,,, evolution about,, a,, science,,, science science, talk gave,
+--------------------------------------------------------------------------------
+step 12289 | loss: 3.510891 | lr: 1.4356e-05 | dt: 183.64ms
+step 12339 | loss: 3.626503 | lr: 1.4356e-05 | dt: 146.49ms
+step 12389 | loss: 3.690080 | lr: 1.4356e-05 | dt: 148.28ms
+step 12439 | loss: 3.580791 | lr: 1.4356e-05 | dt: 156.13ms
+
+Epoch 65/100
+Train Loss: 3.5973 | Val Loss: 6.9063 | Time: 36297.26ms
+
+--- Gender Transfer Examples ---
+Original (M): Lol because I think Corbyn should have backed pr? Do me a favour and go fuck your self.
+Generated (W): ?? I myself. and myself your myself myself myself myself your myself myself a think myself and go money. think.? myself and myself It and myself?, myself a I have.,. I a. think?. myself myself. your myself I your a.? myself myself myself myself. to? have think your myself and. I have and? to.. a I I
+--------------------------------------------------------------------------------
+Original (M): CBS News reports that only SIX Americans enrolled in ObamaCare on the first day of the rollout: http...
+Generated (W): omas first--/ the first the first he first/-/-news. first of:comhtml- the the-.www-:// ofwww-//70-/www- first- first- the of- http- first- of- first- on--: first://--k first-/from the 3-.- the/-- thewww
+--------------------------------------------------------------------------------
+Original (W): How did you not protest this?
+Generated (M): HowHow you not did you did you you didHow this did this this this did thisHow this this youHow this this did this did youHow did youHow you you you you you this you you you did this you didHow did you did did did We?How this did you until you not you youHow this this you did this We did did this did you did this this this
+--------------------------------------------------------------------------------
+step 12481 | loss: 3.436696 | lr: 1.3650e-05 | dt: 191.04ms
+step 12531 | loss: 3.633288 | lr: 1.3650e-05 | dt: 151.07ms
+step 12581 | loss: 3.502454 | lr: 1.3650e-05 | dt: 153.45ms
+step 12631 | loss: 3.550576 | lr: 1.3650e-05 | dt: 147.60ms
+
+Epoch 66/100
+Train Loss: 3.5927 | Val Loss: 6.9144 | Time: 36021.99ms
+
+--- Gender Transfer Examples ---
+Original (M): I dont understand, double yolk eggs are sold all over the place.
+Generated (W):  opinion, dont wrong 5 dont, opinion. the are to opinion the,,I the, old, all all the,,I,II. all h all,, are, the 5,,,W are,I well,, the.I the all,,,,I over 5,,q, the 5, the the,,.. opinion,II
+--------------------------------------------------------------------------------
+Original (W): It looks like you're about to rip outta those shorts soon.
+Generated (M): .It out to about're're're about're're. time about about like out. you looks about're're're about to youIt looks're to. you about you about're like're're to that you.'re're're I you to out is looks. like. looks're about important. like.. you you're looks're're're looks'reItIt. looks're about
+--------------------------------------------------------------------------------
+Original (W): Eva Zeisel gave a talk about arts, creativity, design, exploration, play, politics
+Generated (M): , talk a creativity, creativity talk creativity design creativity,, creativity creativity, creativity,, creativity creativity gave, creativity arts,,, culture,, a, creativity creativity creativity,,, talk gave global,, creativity,, a,, talk creativity talk arts, design creativity,, creativity about,, talk,, a talk creativity, talk, creativity,,, gave arts, talk
+--------------------------------------------------------------------------------
+step 12673 | loss: 3.625373 | lr: 1.2956e-05 | dt: 184.83ms
+step 12723 | loss: 3.503517 | lr: 1.2956e-05 | dt: 153.55ms
+step 12773 | loss: 3.579816 | lr: 1.2956e-05 | dt: 145.27ms
+step 12823 | loss: 3.658174 | lr: 1.2956e-05 | dt: 148.51ms
+
+Epoch 67/100
+Train Loss: 3.5897 | Val Loss: 6.9164 | Time: 36252.74ms
+
+--- Gender Transfer Examples ---
+Original (M): Planning to do yoga for the first time tonight. I am sure I will look silly.
+Generated (W):  first first first first first first first first first first first first first first first first first first first first first first first first for I for first first first first first first first first first first first first first first first first first first first first first first first first first the for first first first first first first first first first first first first first first first first first first I first first first first first first
+--------------------------------------------------------------------------------
+Original (W): My vag is honored to say AWKWAFINA GONNA PERFORM AT THE FUCKIN LEGIT OMFG Downtown Music Fest May 11...
+Generated (M): .AYINGTHTHWINGWING toER DB T DING DW D DK DW,WINGW, to D D D D meetW TW inING D DW DWW YOUING B.ERW theW DW DW. DWW DSD.W T: D D T the D month orBT to. toER
+--------------------------------------------------------------------------------
+Original (M): Join me for the Pike County "Coffee with your Congressman" on Monday at 12pm. For details and to RSV...
+Generated (W):  ataspxaspx Thomasaspxstst " " your"/ Policy" " your"" youraspx". yourself your" for, """"",aspx". your foro."aspxaspx/aspx""" Odd/...aspx:// and/.aspx./, your/aspxaspx.gov/"." " " for." to http
+--------------------------------------------------------------------------------
+step 12865 | loss: 3.670203 | lr: 1.2274e-05 | dt: 193.78ms
+step 12915 | loss: 3.581901 | lr: 1.2274e-05 | dt: 139.90ms
+step 12965 | loss: 3.643993 | lr: 1.2274e-05 | dt: 147.92ms
+step 13015 | loss: 3.543310 | lr: 1.2274e-05 | dt: 145.17ms
+
+Epoch 68/100
+Train Loss: 3.5859 | Val Loss: 6.9218 | Time: 36155.96ms
+
+--- Gender Transfer Examples ---
+Original (M): this is common in public bathrooms in America. When you see a toilet with no big tank on the back th...
+Generated (W):  there. a there in there there Washington there you there you there a there there on back there on. in in the Edit there back a there a there a on there there there there a you there there there a a in a in there there a there a there there not a there compared a there in Check.Its book you a there a a there there a on not you in the you
+--------------------------------------------------------------------------------
+Original (W): Well, which dragon is it?
+Generated (M):  which which? which which which simply which is it, is which faith which? which which which which which which which,? to, the a read which which sports to But, which, to which? which which, aim which which,Like is which which which which which which, which which which which which, ProbablyWell, 5 it which which is,??Well which, is which
+--------------------------------------------------------------------------------
+Original (M): UNI adds two pts fr blocked kick safety
+Generated (W):  two two two might two two two two two two two two twoI two two two two two two two two two two two two two two two two two two two two two two two, two two two two two two two two twoII twoI two two two two two two two two two two two twoI two two two twoI second two two two twoI two two two two
+--------------------------------------------------------------------------------
+step 13057 | loss: 3.561478 | lr: 1.1604e-05 | dt: 194.23ms
+step 13107 | loss: 3.675341 | lr: 1.1604e-05 | dt: 153.11ms
+step 13157 | loss: 3.517073 | lr: 1.1604e-05 | dt: 147.22ms
+step 13207 | loss: 3.551409 | lr: 1.1604e-05 | dt: 144.54ms
+
+Epoch 69/100
+Train Loss: 3.5825 | Val Loss: 6.9230 | Time: 36170.28ms
+
+--- Gender Transfer Examples ---
+Original (W): Lisa Bu gave a talk about creativity, culture, entertainment, library, literature
+Generated (M):  creativity creativity creativity creativity creativity creativity,,,, creativity talk talk, creativity creativity a,, a entertainment,, about, a talk gave, a gave,, creativity creativity, creativity, gave a a a gave, talk creativity about,,, about, gave, creativity,, creativity about a creativity, creativity gave a about,,,, creativity a,, creativity a creativity creativity,
+--------------------------------------------------------------------------------
+Original (M): Retweeted NJAPA (@NJAsphalt): @RepLanceNJ7 Always a pleasure to speak with you and discuss the criti...
+Generated (W):  theman with you with and for you with you you youGetting you you you a a you with you you you for all the you Sean with a with the for. you and allA all.. all Thank youA and you take you a withman for reception all with you all. the you speak you you you a for you you you you you beautiful. you with reception you.
+--------------------------------------------------------------------------------
+Original (M): Live from the set of UPTV's Merry Christmas Baby!
+Generated (W):  from from cause the the fromes from from from the of the thees from and the of to the from the! the from fromes the the from the! set from the the from from from the the from the the's from set to from from the the from the the from from the from set from fromes fromes the from the from from from the the from set from from from
+--------------------------------------------------------------------------------
+step 13249 | loss: 3.629633 | lr: 1.0948e-05 | dt: 184.04ms
+step 13299 | loss: 3.738885 | lr: 1.0948e-05 | dt: 153.23ms
+step 13349 | loss: 3.619051 | lr: 1.0948e-05 | dt: 147.54ms
+step 13399 | loss: 3.650941 | lr: 1.0948e-05 | dt: 149.90ms
+
+Epoch 70/100
+Train Loss: 3.5802 | Val Loss: 6.9360 | Time: 35969.35ms
+
+--- Gender Transfer Examples ---
+Original (M): I had a great time talking with folks and listening to their concerns at our town hall forum in Belv...
+Generated (W):  great.I great great great and great Beach issues a great great greatth had great great great great with great a lot a greatI had with great great great great a great.I home great a saw greatn aboutI a great and issues about great great great great. atII great a greatI withI great a great a time timev Cincinnati. had had great a time great
+--------------------------------------------------------------------------------
+Original (W): Emily Levine gave a talk about cognitive science, comedy, entertainment, humor, philosophy, science,...
+Generated (M):  science gave gave humor, a a,,, talk, science talk,,, humor talk, Levine science a talk talk,, gave,, humor, out,, a, gave talk, a,,,, They,, humor a, music talk,,,, humor B science, talk, science, technologyko,,,,, rail,,,,,,
+--------------------------------------------------------------------------------
+Original (W): The beer bong is the superior beer-consuming american invention
+Generated (M):  the the H the the the the the- is the the H- the the the is H the the the the H the-ahaentan the theaha helping H the the the- is the the the the the the the His theil the is the the the is the the the the Haha club the the the H- the theaha.com chaha H the the H
+--------------------------------------------------------------------------------
+step 13441 | loss: 3.670019 | lr: 1.0305e-05 | dt: 181.02ms
+step 13491 | loss: 3.500442 | lr: 1.0305e-05 | dt: 140.35ms
+step 13541 | loss: 3.690350 | lr: 1.0305e-05 | dt: 155.25ms
+step 13591 | loss: 3.528459 | lr: 1.0305e-05 | dt: 147.73ms
+
+Epoch 71/100
+Train Loss: 3.5783 | Val Loss: 6.9335 | Time: 36280.12ms
+
+--- Gender Transfer Examples ---
+Original (M): I updated my profile...this picture was a mountain biking adventure. There was a tornado a month bef...
+Generated (W): . was was a! It was was a there. there was l was there back. was was was and was got was l a there from thought was had was a though was was It. It aI stop my there was. my was there. It little was l would a was the though Tri a was... through a stop a l was Id there was awesome there Id a a a
+--------------------------------------------------------------------------------
+Original (M): Jesus, as a ex-Jerseyite, your flair is disgusting.
+Generated (W): What are history a which,....What,, history a is the,,. awesome a a is well read a, and a a.., country,,..,, a Id,,. about. state a.Che Id as,. a. But a, your,, your.,.., a as,,,,, a
+--------------------------------------------------------------------------------
+Original (W): Thats a nice hate comment you got there. If only you were smart enough to elaborate it with and logi...
+Generated (M):  you got got They a youI you. and got and you with to with got and you just. and way If with If to away and a If got with having and If If If to you. you and. you with If If just a you and you just with If cant If If got and had you a you you with you and to had you had you you their had to with
+--------------------------------------------------------------------------------
+step 13633 | loss: 3.514927 | lr: 9.6773e-06 | dt: 178.65ms
+step 13683 | loss: 3.674958 | lr: 9.6773e-06 | dt: 154.15ms
+step 13733 | loss: 3.510839 | lr: 9.6773e-06 | dt: 153.50ms
+step 13783 | loss: 3.525913 | lr: 9.6773e-06 | dt: 148.15ms
+
+Epoch 72/100
+Train Loss: 3.5730 | Val Loss: 6.9415 | Time: 36199.22ms
+
+--- Gender Transfer Examples ---
+Original (W): Hiya lady! Thanks for the follow back! You have a wicked awesome picture! Aaaand... What is pocaterr...
+Generated (M):  pp the!! the!! great!! Thanks!...ra! awesome! awesome! the! awesome!!! for!! scene! the!! scene! No park! for! Thanks!!! Thanks!!!!! the! a for a the a!! awesome!!ISTER the!ra!! a awesome follow! through! scene! awesome a the
+--------------------------------------------------------------------------------
+Original (W): For the first time EVER, I tried jogging a little OUTSIDE. I mixed walking briskly with jogging. I w...
+Generated (M): , first Its the I little man :) I I literally it first little I man man I man I. man I little little man man little man man first I bit the And first because the never to love the man man she I little I I a, man I way little little a man the little way man I to first first I little far to I a man I first man, man literally
+--------------------------------------------------------------------------------
+Original (W): After I said it, I thought about it working either way, but Ill accept my public shame if necessary,...
+Generated (M):  I way way and it I, way I I way, want I. I,,, way way way about got I,., I way, I I, I I I it way way I My glad way, way,. to I it I I I it, I I way but I it I I and I I,, way I I Ily, far Ill way,
+--------------------------------------------------------------------------------
+step 13825 | loss: 3.508600 | lr: 9.0644e-06 | dt: 190.91ms
+step 13875 | loss: 3.545232 | lr: 9.0644e-06 | dt: 154.38ms
+step 13925 | loss: 3.668803 | lr: 9.0644e-06 | dt: 147.22ms
+step 13975 | loss: 3.602256 | lr: 9.0644e-06 | dt: 152.81ms
+
+Epoch 73/100
+Train Loss: 3.5726 | Val Loss: 6.9521 | Time: 36207.27ms
+
+--- Gender Transfer Examples ---
+Original (W): I'm proud to be number 499
+Generated (M):  proud proud'm proud proud proud'mI proud proudI'm be'm honored proud'm'm proud'm proud is be'm'mI to proud'm proud proud'm proud proud'm'm proud proud proud'm be to. proud proud'm'mI'm to'mI proud proud'm proud be'm'm proud proud'mI be'm be proud proudI to proudI'm proud proud proud'm'm'm
+--------------------------------------------------------------------------------
+Original (M): had a nice breakfast today...life cereal and a big cup of orange juice!! a nice way to start the day...
+Generated (W):  way way way a nice way way way way way way way of way way way the way way way way way day big way way way way way way day way to way home guys day guys way way to way a way nice big way the home way day way today nice way day the way home home way way day way a a day the!! a way!! way way a way way way to
+--------------------------------------------------------------------------------
+Original (W): Theres a big fireworks show at the Rose Bowl on the 4th. Thats American, I guess.
+Generated (M):  the for the That of the the theres the the the American. theres the American less theres the, the a the The the the I. the on the the. theres the out,. on like possible on theres I.,res. within the. the Thatres a American on That on a the. the the Thatres.. the big That the. the
+--------------------------------------------------------------------------------
+step 14017 | loss: 3.549913 | lr: 8.4672e-06 | dt: 191.06ms
+step 14067 | loss: 3.685874 | lr: 8.4672e-06 | dt: 151.60ms
+step 14117 | loss: 3.459743 | lr: 8.4672e-06 | dt: 155.88ms
+step 14167 | loss: 3.509262 | lr: 8.4672e-06 | dt: 148.73ms
+
+Epoch 74/100
+Train Loss: 3.5697 | Val Loss: 6.9500 | Time: 36207.14ms
+
+--- Gender Transfer Examples ---
+Original (W): Hanging with the leading ladies on opening night at the US Open Tennis Championships.
+Generated (M):  speaking the the night the the and the the speaking at.. the the the the on' the' at night to the the Dream.. for the the the the the with the night with the on at the on at on the the at' with with thec the with the on speaking Dream at at with with. with the on to at at with Dream on with the at the on
+--------------------------------------------------------------------------------
+Original (W): Ugh. Today's workout is called on account of this stupid headache that has been crushing my brain fo...
+Generated (M):  lol of day'm far of'm of'm'm a'm it'm'm't'm all to can'm I'm I my far I'm'm'm'm'm a'm of'm'm'm'm'm'm a a I before'm'm can I'm'm'm'm'm'm, way way'm to'm!'m'm? I'm'm way'm'm'm I'm'm a'm'm'm
+--------------------------------------------------------------------------------
+Original (W): Pam Warhurst gave a talk about agriculture, botany, community, food, garden, green, sustainability
+Generated (M): ,,, life environment, environment,,,,, gave,, about, a a, gave,,,,,,, gave,,,,,,, sustainability, about,, food,Daniel,,,,, a community talk gave about talk,, medicine,, environment,,,,,,,, gave community a,,,, about,,
+--------------------------------------------------------------------------------
+step 14209 | loss: 3.600348 | lr: 7.8863e-06 | dt: 194.24ms
+step 14259 | loss: 3.633531 | lr: 7.8863e-06 | dt: 148.93ms
+step 14309 | loss: 3.496582 | lr: 7.8863e-06 | dt: 147.42ms
+step 14359 | loss: 3.643506 | lr: 7.8863e-06 | dt: 149.00ms
+
+Epoch 75/100
+Train Loss: 3.5662 | Val Loss: 6.9514 | Time: 36255.62ms
+
+--- Gender Transfer Examples ---
+Original (M): BJ Miller gave a talk about death, global issues, health, health care, life, medicine
+Generated (W):  gave,, a, a medicine about Africa gave about, medicine medicine about,, medicine care issues care about about about issues,,,,,, about, gave about social,, a, global,, care, technology issues,,,,, a medicine gave,, gave,,, about health medicine talk issues issues about talkB a health medicine,, about about,,
+--------------------------------------------------------------------------------
+Original (M): Thanks for the follow
+Generated (W):  for theThanks the the for follow the the follow the the the the the the follow the the the followThanks theThanks the the the the the follow theThanks theThanks the the for the the theThanks the the follow the follow the the the followThanks the follow follow the the the the the the forThanks the the theThanks the followThanksThanks the the follow for theThanks the the the
+--------------------------------------------------------------------------------
+Original (M): Sad to learn of the passing of Harper Lee, author of "To Kill a Mockingbird". Her voice was among th...
+Generated (W):  a. meman a youJune and it the a. the number to it A theun a A. A of V learn the A thez the a the A of photoac a the A the A world A of the of A photo photoJ me to mostm it a to A the photo photo the A a and of the A a learn the the A " really A a
+--------------------------------------------------------------------------------
+step 14401 | loss: 3.518230 | lr: 7.3223e-06 | dt: 186.97ms
+step 14451 | loss: 3.605342 | lr: 7.3223e-06 | dt: 147.66ms
+step 14501 | loss: 3.716661 | lr: 7.3223e-06 | dt: 147.89ms
+step 14551 | loss: 3.547151 | lr: 7.3223e-06 | dt: 154.18ms
+
+Epoch 76/100
+Train Loss: 3.5672 | Val Loss: 6.9576 | Time: 35888.92ms
+
+--- Gender Transfer Examples ---
+Original (W): It was great to see students from Old Vail Middle School taking an interest in government. Thanks fo...
+Generated (M):  greatLooking great great great forward seeThank great! our great great great our great to and to great from for great! to # to greatIt for great great great! for V forward forward for Bl for great and for for great the great to great our great our great great to stop forward. to from greatG to great great great great great great great about great great great forward! # #
+--------------------------------------------------------------------------------
+Original (M): #99countymeetings FremontCounty26ppl. Lots of Mo River flood issue discussed. Problem of Corps/FEmA ...
+Generated (W):  of....... for for of. of. for.. of. for ofl ofhome ofR of ofpro#... of.res..The THIS of of. of of store... of. of ofTA.oc children of.. isBC.. for ofcom of. of of of.. of....
+--------------------------------------------------------------------------------
+Original (W): Thanks for the follow, following back :)
+Generated (M):  follow following followingThanksThanks the back follow the follow the the :) for follow back back the for back the follow for following follow, back back back the for follow the following back following for follow the back follow back the back follow back follow the following follow backThanks for the follow back the following following back :) back following the following for following back following follow the for following back back the :) following back
+--------------------------------------------------------------------------------
+step 14593 | loss: 3.658333 | lr: 6.7758e-06 | dt: 189.61ms
+step 14643 | loss: 3.582894 | lr: 6.7758e-06 | dt: 147.88ms
+step 14693 | loss: 3.549702 | lr: 6.7758e-06 | dt: 149.82ms
+step 14743 | loss: 3.480800 | lr: 6.7758e-06 | dt: 145.31ms
+
+Epoch 77/100
+Train Loss: 3.5607 | Val Loss: 6.9653 | Time: 36220.20ms
+
+--- Gender Transfer Examples ---
+Original (W): New Magi trailer and release date for September 11th!
+Generated (M):  and with for and and focus! for for 11! and for for! and and for for and for!i and and for feel for and for for and for!! for and for for and for and! and and and and! for for.! Luc for and and for and and and for for for for!on and! for for and! and for for for for and and
+--------------------------------------------------------------------------------
+Original (W): Varvara upsets Schiavone 36 63 86 to reach 4R of Major for the 1st time !!!! what a match, what a ba...
+Generated (M): vvvbyvvvvv av av anv,vvvvvvvvv avvvvvvvvv avvvvvvvvvvvvvvvvv,vvv!!!!v straight thev avvvvvvv the, whatvvvvvv
+--------------------------------------------------------------------------------
+Original (M): Thanks for the follow man.
+Generated (W):  man theThanks man man the follow man man the man man man the the the man follow man man man the for. man for the the man manThanks man the man the manThanks the the man the man the the. the the. man the for man man manThanks man the. the for man man the manThanks the the. followThanks man man man follow for man, the the
+--------------------------------------------------------------------------------
+step 14785 | loss: 3.597232 | lr: 6.2472e-06 | dt: 190.05ms
+step 14835 | loss: 3.656765 | lr: 6.2472e-06 | dt: 150.42ms
+step 14885 | loss: 3.504434 | lr: 6.2472e-06 | dt: 151.40ms
+step 14935 | loss: 3.543370 | lr: 6.2472e-06 | dt: 146.37ms
+
+Epoch 78/100
+Train Loss: 3.5601 | Val Loss: 6.9651 | Time: 36314.45ms
+
+--- Gender Transfer Examples ---
+Original (W): I feel great today after my intense workout. I'm already down 2.5 pounds since I started a week ago ...
+Generated (M): 'm'm'm'm I'm'm'm'm'm today'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm great'm'm'm'm'm.'m'm'm'm'm'm'm'm'm'm'mI'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm'm
+--------------------------------------------------------------------------------
+Original (W): APRIL 1st Meet the Blacks! April fools on the black family's #Purge!
+Generated (M): !R!R!ILR to the!!ILRRILRR andR!!R!RR theILR #!RR the!!! #RR!R! hosting!RR!!ratsAPR!RR!ILR theRrats!! onRRRR and!.!! the!st!IL theR
+--------------------------------------------------------------------------------
+Original (M): John Underkoffler gave a talk about computers, design, film, interface design, invention, technology...
+Generated (W):  about,, design,,,,, design design,, talk, about, creativity talk, design, technology,, gave design,,, design, technology design, a about, design,,,, environment,, gave,, visual,, design design, design,, interface, design, design, Google, economics, design,, talk technology creativity design designizations, technology
+--------------------------------------------------------------------------------
+step 14977 | loss: 3.588339 | lr: 5.7372e-06 | dt: 186.49ms
+step 15027 | loss: 3.438665 | lr: 5.7372e-06 | dt: 150.89ms
+step 15077 | loss: 3.614283 | lr: 5.7372e-06 | dt: 149.44ms
+step 15127 | loss: 3.456115 | lr: 5.7372e-06 | dt: 149.86ms
+
+Epoch 79/100
+Train Loss: 3.5591 | Val Loss: 6.9732 | Time: 36289.04ms
+
+--- Gender Transfer Examples ---
+Original (M): My office just met @FAAEInfo while I voted against the #GOP cuts to the arts. Great things with arts...
+Generated (W):  while. at. the. at morning to possible @ the #30 with the. the while before. the. the andTV. with with the. with I the. the with. the. #. to with the work the 4 here with toeng at also. the. the to the the the the and the theET with the the the with the the in. the is morning
+--------------------------------------------------------------------------------
+Original (M): Ronny Edry gave a talk about Iran, Middle East, design, global issues, peace
+Generated (W):  design, talk gave,,, talk talk,,on,,, a, talk, issues issues about,, talk Ed,, talk,,,,, design,, design issues gave issues about, issues issues about,,,,,, about,, talk about, a,, talk design talk a global about issues,ny,,, gave issues gave,,,
+--------------------------------------------------------------------------------
+Original (W): remind me what the pci-e slot is and what kind of damage to look for.
+Generated (M):  to what of what me programs what you what what for for. for to what. to what of me. what what world for what what days of wasting in what of to what what of what for what what and staff what voting what what what the what what what what what what what of what the for what to what and 6 to what for programs what the and to what what to thank to
+--------------------------------------------------------------------------------
+step 15169 | loss: 3.417850 | lr: 5.2461e-06 | dt: 197.98ms
+step 15219 | loss: 3.484178 | lr: 5.2461e-06 | dt: 145.05ms
+step 15269 | loss: 3.465169 | lr: 5.2461e-06 | dt: 148.16ms
+step 15319 | loss: 3.505039 | lr: 5.2461e-06 | dt: 148.90ms
+
+Epoch 80/100
+Train Loss: 3.5563 | Val Loss: 6.9702 | Time: 35876.06ms
+
+--- Gender Transfer Examples ---
+Original (W): Will the President inspire Americans to be all they can be or engage in 'shame and blame' pitting on...
+Generated (M):  be first this this or first first first all can first first be first and first the the all first be candidates first the be the first be ya group can and the firstans first the first or or part first first the the the, the first first the the the be be first they be. the all[ all the or first first all be be and way first be. be be first can
+--------------------------------------------------------------------------------
+Original (M): Holiday gift ideas: "Unicorn Poop" cookies. Fun to make, even if you're not a unicorn! Mmmm... I can...
+Generated (W):  "g're not'reSg" "'re"'re,," " ", ass""g... a form you "'regg themg you" Fromg want now"" Y From" dad'reg ",ic're're.,'re.'re"'re now now,,! everyone dad"'re them.g. is,'re're...,
+--------------------------------------------------------------------------------
+Original (W): Today, the Republican Leadership owned up to the radical reality of their conference: the most devas...
+Generated (M):  of the have the the the held the have of of to: have of of the have the the of of: 2014 on The the care the the project the the of ' to of, ' the the to for: Pol the the past: have have the: the the of the of, to://, ' to the have of the the have: the the of the of's ' '
+--------------------------------------------------------------------------------
+step 15361 | loss: 3.595901 | lr: 4.7746e-06 | dt: 186.37ms
+step 15411 | loss: 3.565301 | lr: 4.7746e-06 | dt: 150.99ms
+step 15461 | loss: 3.548098 | lr: 4.7746e-06 | dt: 145.37ms
+step 15511 | loss: 3.433046 | lr: 4.7746e-06 | dt: 151.89ms
+
+Epoch 81/100
+Train Loss: 3.5560 | Val Loss: 6.9699 | Time: 36079.60ms
+
+--- Gender Transfer Examples ---
+Original (W): Watch NOW!!! Back to Back episodes of our amazing show!!!
+Generated (M): !!!!!!!!!!!! here take to! helping!!!!!!!!!! more of!!!!!!!!! James!!! well!!!!!! more amazing!!! Reserve ourAll!!!!!!!!!!!!!!!!!!! buy!!! veterans!!!! well to buy!!!!!!!!!!!!!!!!!!!!!!!!!!! Have!!! helping!!! of!!!!!!!!! our!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! to!!!!!!! of
+--------------------------------------------------------------------------------
+Original (M): I hate that PP!! Where is your pretty face? ;-)
+Generated (W): !!II!! is!! isI!! yourI un your!! your!! is yourI!! yourI!!I your your that really pretty!!I your!!!!!! your that yourI is it isI answer Just your.!!!!!! is your!!I your yourI!!!!!!!III another your your before it prettyI your your prettyI your your your that your your
+--------------------------------------------------------------------------------
+Original (W): That wont be until October will it?
+Generated (M):  be beuration be be be will be be be be be will be be be be be will will it will be be be will be be be be inOh be be be be. be. will be until be will be be be be be be be will be be be be be be j. be will will be be be be like be be be will be. be that be be will
+--------------------------------------------------------------------------------
+step 15553 | loss: 3.514679 | lr: 4.3230e-06 | dt: 196.89ms
+step 15603 | loss: 3.543276 | lr: 4.3230e-06 | dt: 148.78ms
+step 15653 | loss: 3.540124 | lr: 4.3230e-06 | dt: 159.36ms
+step 15703 | loss: 3.598860 | lr: 4.3230e-06 | dt: 152.03ms
+
+Epoch 82/100
+Train Loss: 3.5549 | Val Loss: 6.9857 | Time: 36365.26ms
+
+--- Gender Transfer Examples ---
+Original (W): Tali Sharot gave a talk about brain, culture, neuroscience, psychology, science
+Generated (M):  talk neuroscience, aT,T,,,ot,,,,,, a, science, a, gave, business,, science,, science gave, about a,,, about, about, talk, talk, talk,,,,,, about,T about talk science,,,,, a, about science,, science gave a,,,, talk
+--------------------------------------------------------------------------------
+Original (W): Elizabeth Gilbert gave a talk about arts, creativity, culture, entertainment, poetry, work, writing
+Generated (M):  arts,, creativity, entertainment, work,, entertainment,, creativity writing a about poetry poetry entertainment a work writing poetry culture, writing work, arts gave talk arts, poetry work arts poetry,, culture, arts, poetry,, a poetry, poetry a creativity arts culture creativity, poetry gave work, a, arts, arts creativity,, poetry, gave creativity work creativity work gave talk talk
+--------------------------------------------------------------------------------
+Original (M): So FG% alone is kinda vague I guess?
+Generated (W):  is? is?? that? And is you???c is%? is?R I is? isIs? I I I? p!% is? money is?% And?ion I is? you And is And% that? are could ; I is is! is is is? is And I I I I is alone% And is!? is And And
+--------------------------------------------------------------------------------
+step 15745 | loss: 3.682425 | lr: 3.8918e-06 | dt: 193.87ms
+step 15795 | loss: 3.548610 | lr: 3.8918e-06 | dt: 144.66ms
+step 15845 | loss: 3.551511 | lr: 3.8918e-06 | dt: 147.87ms
+step 15895 | loss: 3.465448 | lr: 3.8918e-06 | dt: 151.09ms
+
+Epoch 83/100
+Train Loss: 3.5526 | Val Loss: 6.9816 | Time: 36335.52ms
+
+--- Gender Transfer Examples ---
+Original (W): How sweet it is! Big 12 Champions! What a way to leave the Conference. SEC watch out
+Generated (M):  Big! the! Champions What! way a Big What a What Champions the the! Champions a!! Conference Big! 12 Champions Champions! Champions Champions! What way way Champions Big Big sweet you to Champions to Champions! way! Big. Big Champions What! Champions Big Big What!! the Champions Big! Champions 12 Big!! Champions! Big What 12 What the the!! Champions 12
+--------------------------------------------------------------------------------
+Original (W): So, Im guessing youre an ass guy?
+Generated (M): SoSorererereSoreSoreSoWhatreSorereSocrerererereSoreSoSorereSorere anrere?cre ancre feelingSore feelingSore?re? feeling?rerererere?SorerecrerererereSoSoreSocrerererererere
+--------------------------------------------------------------------------------
+Original (W): Green Party Media Release: May Demands Public Inquiry into Future of Strategic Resource - Latest Chi...
+Generated (M): ,:, of noon -T' in -'T: in busy into busy ins MA.: - THANK Dem of - - of: of of in' happy.. Dem: busy.K Seany of Amazing inT in MiamiTishT busy Hall:'So in' some:' Congressman'ish Congressman Dem busy in Dem' Miami in - 14 busy busy and
+--------------------------------------------------------------------------------
+step 15937 | loss: 3.564729 | lr: 3.4814e-06 | dt: 186.83ms
+step 15987 | loss: 3.629072 | lr: 3.4814e-06 | dt: 140.00ms
+step 16037 | loss: 3.663432 | lr: 3.4814e-06 | dt: 148.76ms
+step 16087 | loss: 3.671693 | lr: 3.4814e-06 | dt: 143.84ms
+
+Epoch 84/100
+Train Loss: 3.5505 | Val Loss: 6.9877 | Time: 35959.75ms
+
+--- Gender Transfer Examples ---
+Original (M): Thanks for the follow. Loving your posts (not to mention pics). Keep it up!
+Generated (W):  the to Keep your the to! the. Keep!. your your the the to the up ( the Keep Keep ( it the Keep to / the Keep the to. the ( to up the the the to Keep Keep Keep it your Keep. to to the to your. up ( Great Party ( your your the the your. the the follow to! to the the Keep your). / Keep
+--------------------------------------------------------------------------------
+Original (W): Making some fluffy new friends at last night's Pet Night on Capitol Hill hosted by the Animal Health...
+Generated (M): . # the last in at # with at.. new. from last last on St on summit on lastth # on last on can the at new. last the #, #.. the the can # last himaud # last role H Portland R the commercials # the last the H North new at # summit John the # last can can the. on on in night # # the
+--------------------------------------------------------------------------------
+Original (M): My team and I drew up a #AZ06MarchMadness bracket. We're cheering for constituent services to go to ...
+Generated (W): . the.!. the to! tocom..am More/New. to. in to:// We will the to game. PST a. to for the.'s a. the is the to Itam: theamam!! thead Light.. is to. to It the. http. for # to. for/. for We the compared. for! to
+--------------------------------------------------------------------------------
+step 16129 | loss: 3.659279 | lr: 3.0923e-06 | dt: 183.84ms
+step 16179 | loss: 3.556320 | lr: 3.0923e-06 | dt: 155.76ms
+step 16229 | loss: 3.535326 | lr: 3.0923e-06 | dt: 153.61ms
+step 16279 | loss: 3.522120 | lr: 3.0923e-06 | dt: 151.29ms
+
+Epoch 85/100
+Train Loss: 3.5498 | Val Loss: 6.9896 | Time: 36241.47ms
+
+--- Gender Transfer Examples ---
+Original (M): Ubisoft have access to stats like k/d and selection rates for operators over the entire player base....
+Generated (W):  to to tos like the, you like like what need taxes to, to andby like the housing taxes the,, parties thez like to court to you to. like to. you to like ' for forgot to like the courtkeys. to got some like the. like likez look sand like, likez to to the like look ', '. like ' to to like
+--------------------------------------------------------------------------------
+Original (M): "The art within the Odd Thomas series sets the reader on a journey; it illustrates nuances of mood i...
+Generated (W): - the" his"-- of- of the, of of of the N of the. of the,'s of a of a of of F of of of, of the, of of of. ofing a of the the, the", of. of a N, of of. the of of of Nwe of Ncom of of"-'s N of N" of
+--------------------------------------------------------------------------------
+Original (W): Oh my humor gland needs coffee to work properly, I just woke up. Now I get to drive to the airport D...
+Generated (M):  work time to work my up work work to,, up up work work, time up I up work work work I to, time work I work work work time get to just to just work up work work to up I up, I this, work is to is the the work I to the back, get work time the up time up up, up to to I up to, work
+--------------------------------------------------------------------------------
+step 16321 | loss: 3.704375 | lr: 2.7248e-06 | dt: 189.14ms
+step 16371 | loss: 3.549703 | lr: 2.7248e-06 | dt: 155.27ms
+step 16421 | loss: 3.553614 | lr: 2.7248e-06 | dt: 154.32ms
+step 16471 | loss: 3.460397 | lr: 2.7248e-06 | dt: 155.40ms
+
+Epoch 86/100
+Train Loss: 3.5497 | Val Loss: 6.9927 | Time: 36289.99ms
+
+--- Gender Transfer Examples ---
+Original (M): Hey thanks a lot for following back! Keep up the awesomeness! You're an inspiration!
+Generated (W):  the the! the the the a the! thanks! the! the the! month the thankses the the thees! thanks the!es!!!! thanks the the!!! girl thankses! thanks! the the! You a girl the You for thankses thanks for You You YouThanks following getting! Many fores!es for! You!! for thanks! for
+--------------------------------------------------------------------------------
+Original (M): I know the stats are +1 but how much did the weapo damage increase by?
+Generated (W):  but the know know how know know know but but did? know the but the know the how the but the know how the know? the know theI know the did it know know know the know but know how know the did theI know but know but the? she did the how how but the know but the know but know? know the but know butI know but know knowI
+--------------------------------------------------------------------------------
+Original (M): Pres. Obama is a campaigner in chief and a very good one
+Generated (W):  a a a a a a. a a a a a and in a a very a very. in a a good a a a a in a a a in and a a.. a a a a. a a. a very a a. a a very a a a a one a a.. a a a very a a very. a very a a a very a and
+--------------------------------------------------------------------------------
+step 16513 | loss: 3.536024 | lr: 2.3793e-06 | dt: 192.11ms
+step 16563 | loss: 3.643226 | lr: 2.3793e-06 | dt: 149.91ms
+step 16613 | loss: 3.490847 | lr: 2.3793e-06 | dt: 148.14ms
+step 16663 | loss: 3.441839 | lr: 2.3793e-06 | dt: 152.73ms
+
+Epoch 87/100
+Train Loss: 3.5478 | Val Loss: 6.9910 | Time: 36161.84ms
+
+--- Gender Transfer Examples ---
+Original (W): Retrouvez moi ce soir 20h45 sur MCS - Ma Chaine Sport pour parler du WTA Finals Singapore Trs bon mo...
+Generated (M): TTTTTTTTT withTTTTTTTTTTT withTTTTTTTTTTTTTTTT moreTTTTTTT withTTTTTTTTTTT withTTTTTTTTTTTTTTTTTTTT
+--------------------------------------------------------------------------------
+Original (W): Cynthia Schneider gave a talk about culture, entertainment, global issues, poetry, politics
+Generated (M):  a,,, a gave a,, about,, about about about gave entertainment about,C,, a, development, gave, issues,,,,, issues issues,,,,,,,,,,C,, arts,,, talk Schneider,,,, gave,, entertainment, a, Schneider,, issues, issues,,, about, a,
+--------------------------------------------------------------------------------
+Original (M): Aubrey de Grey gave a talk about aging, biotech, disease, engineering, future, health care, science,...
+Generated (W): , a a talk future,, about, disease future future,,, disease gave,,,,,,, a, about, disease, talk,,,,,, about,, talk talk talk,,, engineering business,,,,,,,,,, gave talkR a, a, a,,, disease a, sex, disease about a,,
+--------------------------------------------------------------------------------
+step 16705 | loss: 3.403014 | lr: 2.0561e-06 | dt: 189.41ms
+step 16755 | loss: 3.482891 | lr: 2.0561e-06 | dt: 152.30ms
+step 16805 | loss: 3.561748 | lr: 2.0561e-06 | dt: 147.56ms
+step 16855 | loss: 3.583009 | lr: 2.0561e-06 | dt: 153.50ms
+
+Epoch 88/100
+Train Loss: 3.5453 | Val Loss: 6.9916 | Time: 36220.30ms
+
+--- Gender Transfer Examples ---
+Original (M): http://www.theatermania.com/new-jersey-theater/news/04-2013/updated-chaplin-star-rob-mcclure-will-jo...
+Generated (W): ..-deadcom.//newsnewsnews.2015newsnewsnews.hcom.com./news2015.com: https.newswp..news-the-/-newscomcom.comnews..2015.-comnewscom.DCnews.2015news---://./.news./com---2015news.-com
+--------------------------------------------------------------------------------
+Original (M): Isnt Rothman the reason why Galactus was a giant space cloud?
+Generated (W): ? a? in the the50 the the the the a a the the the the a recently the the the the a? a? the the a a the50 the 3? a the the50?? the the a??-50 a? a the? the the? the? in was the50 350 a the a the a the?man? 3 the50 a the
+--------------------------------------------------------------------------------
+Original (W): Following the indictments of a contractor for allegedly faking tests of the strength of concrete use...
+Generated (M):  a of the the the of of a of the a, in the opportunity the the a for the of of the of in, of the of, on the the the the the of the of a the the the the of of of f the the the, the the. a of of the the the in the the the of the of of of the a the of a the the of the
+--------------------------------------------------------------------------------
+step 16897 | loss: 3.503321 | lr: 1.7556e-06 | dt: 186.89ms
+step 16947 | loss: 3.610534 | lr: 1.7556e-06 | dt: 146.97ms
+step 16997 | loss: 3.717052 | lr: 1.7556e-06 | dt: 152.67ms
+step 17047 | loss: 3.529452 | lr: 1.7556e-06 | dt: 153.29ms
+
+Epoch 89/100
+Train Loss: 3.5461 | Val Loss: 6.9906 | Time: 36033.71ms
+
+--- Gender Transfer Examples ---
+Original (W): Like the determination (and the pp of course!) thanks for the follow, followed back! :)
+Generated (M): ). the the thanks thanks thanks thanks thanks the! thanks thanks thanks the the thanks thanks thanks thanks thanks, thanks thanks course thanks thanks thanks thanks thanks thanks thanks thanks the for thanks the I the thanks the I the thanks the the thanks thanks thanks thanks the the thanks thanks the back thanks thanks the thanks thanks thanks thanks, the thanks thanks thanks thanks ( thanks thanks thanks for thanks the back course thanks thanks
+--------------------------------------------------------------------------------
+Original (M): See you are new here. Good luck and thanks for the follow!!!
+Generated (W):  the the and follow are and follow follow follow follow are new follow follow follow for followass follow follow follow follow follow for, luck follow follow the follow and the follow, follow for follow follow the the the the the and follow are follow are full follow. follow for for the are. the follow follow follow follow follow are the for follow the the follow throughout for the you. amazing follow.,
+--------------------------------------------------------------------------------
+Original (W): Jill Bolte Taylor gave a talk about biology, brain, consciousness, global issues, illness, science
+Generated (M):  issues about issues,, brain,,, science brain talk, issues science,, issues biology about,,,, global, biology issues,, about science,, a illness,, brain,,, biology issues, science talk,,, a issues brain,,,, talk,, a, talk global, about,,, issues,,, a, issues about,,
+--------------------------------------------------------------------------------
+step 17089 | loss: 3.658401 | lr: 1.4780e-06 | dt: 187.02ms
+step 17139 | loss: 3.543952 | lr: 1.4780e-06 | dt: 147.12ms
+step 17189 | loss: 3.670012 | lr: 1.4780e-06 | dt: 147.96ms
+step 17239 | loss: 3.455016 | lr: 1.4780e-06 | dt: 152.22ms
+
+Epoch 90/100
+Train Loss: 3.5454 | Val Loss: 6.9930 | Time: 35810.50ms
+
+--- Gender Transfer Examples ---
+Original (W): Getting ready to testify before an Energy and Commerce Subcommtte about my anti-spoofing bill that w...
+Generated (M):  toing on andat ago and about about -ing and and and to and and and on to on aboutinging oning and to and and about on on to on andt.ard and my on tot and andt and on oninging. m to to and myt on and about and and on on and andt and on and about on and Capitol abouting to
+--------------------------------------------------------------------------------
+Original (W): Girl, let me tell you-he is a 21 year old Marine that could feasibly be an extra in Magic Mike, lol....
+Generated (M): , to lol to happy 4 to lol like lol happy a much like in to to aI w me do one a like you ya feltd! in me again... I to, like me... is again one a! in. a me like in to so?... let to to to to let to haven like one gave I it has happy ya in! me to, like like a
+--------------------------------------------------------------------------------
+Original (M): got out of the blizzard and is en route to DC.
+Generated (W):  sign and to Operation and is of and and. of of of of of is of of getting and. the the of and and is of and. of the of and of of the. of.. of and the and and the I of of and the the is. of of of the the and of of and of the of the of and staff of of of of the of and and
+--------------------------------------------------------------------------------
+step 17281 | loss: 3.558329 | lr: 1.2236e-06 | dt: 183.97ms
+step 17331 | loss: 3.477596 | lr: 1.2236e-06 | dt: 148.09ms
+step 17381 | loss: 3.565224 | lr: 1.2236e-06 | dt: 146.02ms
+step 17431 | loss: 3.575294 | lr: 1.2236e-06 | dt: 154.55ms
+
+Epoch 91/100
+Train Loss: 3.5440 | Val Loss: 6.9977 | Time: 36138.66ms
+
+--- Gender Transfer Examples ---
+Original (M): I just want to let you know Im almost in your exact situation except Im a guy and little older. That...
+Generated (W):  I like know you * you is to and the.. there. like the you I way new you I your out I like to know you youI you know fit you feel in a you. like way dont way. you I know in like knowI I a you a you I like your you the the I you. the you I know you guy I know a love posted. you
+--------------------------------------------------------------------------------
+Original (M): pashaBiceps takes some amphetamine or something as well. It sucks, but its true.
+Generated (W):  its 2 its its. its.. its. itsti well THE, but. its... well but It.. its its its. its. well its,. its its the B B or,.ah its.. well its or state its its its its its. its its its maybe its its... its its. its its B.,,...
+--------------------------------------------------------------------------------
+Original (M): See you in September Santa Rosa..##followme #vincentmward @vincentmward Www.vincentmward.com
+Generated (W): mmmmm @m Bemvin @mm/mmmmcentjmwardgcentm.mwardmm @m @cent.vinmwardcentmmmcentmcentmmmm yoummmmvin in yoummm youcentm youmcentmm #mcent youm.m.wardvinm
+--------------------------------------------------------------------------------
+step 17473 | loss: 3.460362 | lr: 9.9266e-07 | dt: 186.76ms
+step 17523 | loss: 3.656289 | lr: 9.9266e-07 | dt: 148.86ms
+step 17573 | loss: 3.668484 | lr: 9.9266e-07 | dt: 154.62ms
+step 17623 | loss: 3.593274 | lr: 9.9266e-07 | dt: 146.53ms
+
+Epoch 92/100
+Train Loss: 3.5444 | Val Loss: 7.0017 | Time: 36162.53ms
+
+--- Gender Transfer Examples ---
+Original (M): Thanks for being the first person to join my new group! I hope it helps you find someone to work out...
+Generated (W):  work to to it work with it. work work to work to work work'll work work first you work the work work work work to you work work work to. work with work to work first to work I all to with it with work with to to if't work to work is work to work and with to work to with with to to work work work work to with if to work to
+--------------------------------------------------------------------------------
+Original (W): Tune in to Fox News in a few minutes (11:45 a.m. MDT)I'm joining Megyn Kelly live at the RNC!
+Generated (M):  a bit at the. in ( in. a a. in. to'm'm.'m the.'m thenI.'mI'm'mI in'll in ( EST. literally a. in a'm a to so a in a'm a EST inT in. a in'm less'm in in a'm ('m Sun a theI'm a the the!. amT'm
+--------------------------------------------------------------------------------
+Original (W): Thanks for the follow! Following back!! Congratulations on your weightloss and amazing kudos for bei...
+Generated (M):  for!!!!! for the for the!!!! the the fan!! amazing love Keep!!! and!!! all!! and the your!!!! the!!!!!! for your!! follow the your the your! your all for the a!!!!! your the follow follow and the all your for the torr follow the your the great to to the!! for!! and the the your Great the for the and!!!
+--------------------------------------------------------------------------------
+step 17665 | loss: 3.658567 | lr: 7.8542e-07 | dt: 190.98ms
+step 17715 | loss: 3.556538 | lr: 7.8542e-07 | dt: 153.88ms
+step 17765 | loss: 3.443514 | lr: 7.8542e-07 | dt: 154.27ms
+step 17815 | loss: 3.442318 | lr: 7.8542e-07 | dt: 148.43ms
+
+Epoch 93/100
+Train Loss: 3.5438 | Val Loss: 6.9954 | Time: 36221.22ms
+
+--- Gender Transfer Examples ---
+Original (W): !!!!! What do I do??
+Generated (M):  What think do do?? What What do do do What What What do What What What doing What think What do What What What What do do What do think do What do do?? What What do What What What What What What do do do What do What What do What do do What think do What do do I What What What What What What do What do do What to do What What do
+--------------------------------------------------------------------------------
+Original (M): Suzanne and I would like to wish you and yours a very merry Christmas.
+Generated (W):  very very very very very very very very very very very very very very and very very very very very very very very very very very very very very very very very very very very very very very very very very and very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very
+--------------------------------------------------------------------------------
+Original (M): Jonathan Haidt gave a talk about brain, culture, evolution, global issues, morality, politics, psych...
+Generated (W): , gave,,, issues, talk,,,,,,,,,, culture,,, psychology,,,Michael,, global,,, psychology,,, talk, a,,ley,,, talk gave about,,, about,,,,, talk a, a, about,,, talk, a evolution,,, gave gave,,,
+--------------------------------------------------------------------------------
+step 17857 | loss: 3.629775 | lr: 6.0208e-07 | dt: 192.67ms
+step 17907 | loss: 3.476296 | lr: 6.0208e-07 | dt: 154.44ms
+step 17957 | loss: 3.478237 | lr: 6.0208e-07 | dt: 142.60ms
+step 18007 | loss: 3.626929 | lr: 6.0208e-07 | dt: 143.37ms
+
+Epoch 94/100
+Train Loss: 3.5421 | Val Loss: 6.9990 | Time: 36103.63ms
+
+--- Gender Transfer Examples ---
+Original (W): It's National Birth Defects Prevention Month! Help the Maternity Care Caucus share tips for healthy ...
+Generated (M):  National opportunity honored honored glad National National National the honored glad. honored's theID's the honored opportunity M National National protect opportunity National. share class country National just's This. the National opportunity National endorsement the. the enough's National the M glad. opportunity have for the for share. Thank opportunity National the National inspired middle inspired National This! National honored National! honored. National. middle. National
+--------------------------------------------------------------------------------
+Original (M): By the time six mens World Cups had been played, no team had a record even approaching the USWNTs.
+Generated (W):  had the had solution been that, a... the class the a much had win gear the the, the the been the the been the a the the a the such since, the. a I pleasure the a, been the had been, had and the been, announced a had the a little,, a great the the the, had the a had O the a the been the been
+--------------------------------------------------------------------------------
+Original (M): just joined the Ice Cream group!
+Generated (W):  the the! Ice! - the the the the Ice Ice the thejust Ice the Ice! the!, the the Ice Ice the Ice the the the the Ice the! the the the Ice Ice Ice Ice! the! the Ice the Ice! Ice Ice the Ice the hard joined!! the Ice the Ice Ice the Ice the Ice Ice Ice the the Ice the!! the Ice the
+--------------------------------------------------------------------------------
+step 18049 | loss: 3.391676 | lr: 4.4282e-07 | dt: 180.95ms
+step 18099 | loss: 3.555766 | lr: 4.4282e-07 | dt: 150.87ms
+step 18149 | loss: 3.637742 | lr: 4.4282e-07 | dt: 143.92ms
+step 18199 | loss: 3.563534 | lr: 4.4282e-07 | dt: 143.41ms
+
+Epoch 95/100
+Train Loss: 3.5420 | Val Loss: 6.9995 | Time: 36059.44ms
+
+--- Gender Transfer Examples ---
+Original (M): Spike Lee, lol. He gets upset quite easily, I actually mistake him for a female sometimes... Check h...
+Generated (W):  a, at, He in He he, for., he.,, he a he,. he,,,. for. He He he He, for, he he,,., a college, a, he,, He can he He money at.,,...,,,, he, He,. a he,, He, He a,
+--------------------------------------------------------------------------------
+Original (W): put the bill against your fingernail. and rub the bill really hard on paper (with your fingernail ma...
+Generated (M): , before its the the the on the with the thef youDid the the like the the hard on do you you on care on youont it the. the on to the go. it forget a the the on the price the it on it then your the your the the the. on it you to you on the on Keep the your the quietly. you you your you 9 you it
+--------------------------------------------------------------------------------
+Original (M): Watching "I am the Face of MS" video once a week reminds me that there are so many of us out there l...
+Generated (W):  of done the there of. there is there there the there there of of there" there. of of there. of there of there there " there of there of there . there. of there there of of there there it of there there there. there there there there. there there of of of there of. there in of, there there of once thereThe of there there of of there
+--------------------------------------------------------------------------------
+step 18241 | loss: 3.500476 | lr: 3.0779e-07 | dt: 187.03ms
+step 18291 | loss: 3.540138 | lr: 3.0779e-07 | dt: 345.28ms
+step 18341 | loss: 3.549053 | lr: 3.0779e-07 | dt: 149.35ms
+step 18391 | loss: 3.609323 | lr: 3.0779e-07 | dt: 148.44ms
+
+Epoch 96/100
+Train Loss: 3.5435 | Val Loss: 6.9976 | Time: 36149.80ms
+
+--- Gender Transfer Examples ---
+Original (W): I did a bezel reduction mod to see if I could get used to playing on dual monitors. I eventually got...
+Generated (M): . down < and < < it I to up I.I up walk it. < < to < < to before> < < and up < to < it < to < < to got < < < to < now < I up < < <an up to <. < < downlink < < < < < my to: < < < < to to. a < < <
+--------------------------------------------------------------------------------
+Original (M): I wasnt planning to go anywhere. An open door is an inviting sight.
+Generated (W): .I The to One really.am tont back to isam. an to..I to really.. wasimam to was.nt never. to to.amR.Int thoucomnt. is.nt is to..am. to is. never. an.ddIR. an to open.. reallyntIcomI really is..
+--------------------------------------------------------------------------------
+Original (W): My god, this woman has take minions to a whole new level.
+Generated (M):  take take and to heart to., new take to, this. to Mac. to has this from their to a to to Mayor, to this to this. a, has to, to, this to their a to this to a to has has take new,,,. to, to, this, a to.ing,, to and, this heart take a has to to
+--------------------------------------------------------------------------------
+step 18433 | loss: 3.519671 | lr: 1.9713e-07 | dt: 191.15ms
+step 18483 | loss: 3.576257 | lr: 1.9713e-07 | dt: 151.01ms
+step 18533 | loss: 3.546006 | lr: 1.9713e-07 | dt: 151.47ms
+step 18583 | loss: 3.550043 | lr: 1.9713e-07 | dt: 149.26ms
+
+Epoch 97/100
+Train Loss: 3.5430 | Val Loss: 6.9929 | Time: 36390.10ms
+
+--- Gender Transfer Examples ---
+Original (W): Today, the Republican Leadership owned up to the radical reality of their conference: the most devas...
+Generated (M): , the ' the's '. the this the. to the People for: the the: the of which of the ' of to which of to ofly. of the have of of Act of of project ' the the of of: of number the of the the: of of to of the the: ' project the of '. of most for of ' the ' the the the of
+--------------------------------------------------------------------------------
+Original (W): Busy day in Maine today ... VFW conference in Bangor, new business opening on Brunswick Air Station ...
+Generated (M):  day, in's in V R. ININ in, in IN guys in VE, on, V guys on for for V for day Vrd V V for on for in V in visit, on in in for in V V for and V in for IN in V day V3 day V's on V. V V in on day in in V in V in in in in
+--------------------------------------------------------------------------------
+Original (M): Hanes plain white tee. I swear a shit ton
+Generated (W): .. a.. a a I a a enough I enough.... I. a a..... We. I.. a a a........ two. brought. a a a I a.. a I. a a a.... a. We a. a. a. literally.. a a. literally
+--------------------------------------------------------------------------------
+step 18625 | loss: 3.650488 | lr: 1.1095e-07 | dt: 185.45ms
+step 18675 | loss: 3.593568 | lr: 1.1095e-07 | dt: 153.18ms
+step 18725 | loss: 3.502380 | lr: 1.1095e-07 | dt: 152.84ms
+step 18775 | loss: 3.559694 | lr: 1.1095e-07 | dt: 154.65ms
+
+Epoch 98/100
+Train Loss: 3.5415 | Val Loss: 6.9993 | Time: 36138.59ms
+
+--- Gender Transfer Examples ---
+Original (M): Ken Robinson gave a talk about children, creativity, culture, dance, education, parenting
+Generated (W): ,, creativity, a,,,, creativity about, children, creativity,,,,,, children,,, parenting, gave, a a,,, gave gave, talk children culture,,, creativity about, gave creativity children,,, creativity creativity,, children,, creativity,, talk and creativity about,,,, gave, a,, creativity, education about
+--------------------------------------------------------------------------------
+Original (W): She's soooo happy with her kite Feliz con su papalote :-)
+Generated (M):  I byiz sopapaizlopa so so! so withX happy my so with by happyiz!pasy well soteiz/ en weekend happy follow soiz so soanspa, withans happy happypa office months withte so so is so soiz 5- happyiz! enpa solo so so to, so withans happy with to all/es so
+--------------------------------------------------------------------------------
+Original (M): Joined Good Day LA this morning to talk about SeaWorld's decision to end it's Orca breeding program,...
+Generated (W): , to's to to to the the joined the,'s, and the to, our, the the the and. the, the's technology to's the have to to's the to the's. the. the,President's's the, the's to's to,'s's to the the and and the to to,.'s's's's's the the to and and to
+--------------------------------------------------------------------------------
+step 18817 | loss: 3.506111 | lr: 4.9332e-08 | dt: 180.27ms
+step 18867 | loss: 3.443424 | lr: 4.9332e-08 | dt: 151.31ms
+step 18917 | loss: 3.317358 | lr: 4.9332e-08 | dt: 146.93ms
+step 18967 | loss: 3.560080 | lr: 4.9332e-08 | dt: 148.52ms
+
+Epoch 99/100
+Train Loss: 3.5421 | Val Loss: 7.0020 | Time: 35999.12ms
+
+--- Gender Transfer Examples ---
+Original (M): Graham Hill gave a talk about consumerism, culture, design, happiness, media, simplicity
+Generated (W): , a,, about,, a, gave, about,,,, gave talk talk design, about,, talk, gave, a consumer talk,,,, gave talk,, gave,,, about,,, about, a,, gave,,,,, gave, talk consumer,, about,,, design,,,,,,, a, gave
+--------------------------------------------------------------------------------
+Original (W): I just wanted to say thank you to everyone for all the kind and supportive messages. Each one means ...
+Generated (M): - to so. all send to. all Thank to-. to// to/ the you to- to..- all-://-:// the see to to all see to for all- to. all all/com all-/ to. all to to-:// get all to all-)/ all to post. to :) all..As to- http all all://
+--------------------------------------------------------------------------------
+Original (M): Please join me in calling on Congressional leaders to pass the Cut, Cap and Balance Act. We must put...
+Generated (W):  to to on. in the the in for the for to and the the. on the in to We the the to in the in the the on 17 the to Security and on to the to the the pass the the the to the and the the the in while of. the the must a We of in the the in a in to in in to to the. and We the in the
+--------------------------------------------------------------------------------
+step 19009 | loss: 3.680998 | lr: 1.2336e-08 | dt: 177.56ms
+step 19059 | loss: 3.561717 | lr: 1.2336e-08 | dt: 153.72ms
+step 19109 | loss: 3.661152 | lr: 1.2336e-08 | dt: 150.25ms
+step 19159 | loss: 3.550089 | lr: 1.2336e-08 | dt: 153.31ms
+
+Epoch 100/100
+Train Loss: 3.5426 | Val Loss: 6.9994 | Time: 36201.29ms
+
+--- Gender Transfer Examples ---
+Original (M): When I was in the military, I don't know of anyone who would have been able to get away with how Hil...
+Generated (W): . of The I laws. have the all know the The must have the We the the We the the all, of of handled know the been all must subject the the of, of the handled the. of we, all of have I who the all must know the the handled handled with must know the There who allWhen in who of know get have of, be must women I. of
+--------------------------------------------------------------------------------
+Original (W): Jill Bolte Taylor gave a talk about biology, brain, consciousness, global issues, illness, science
+Generated (M):  a, a life gave, issues science issues issues,, a,, issues,ling, talk issues gave, a,, issues talk brain,, issues, issues,, a issues,, global a issues, about issues,, global, evolution global,,, Dug,,,, a a global,,,,,, brain gave issues,,,, global,,
+--------------------------------------------------------------------------------
+Original (W): As promised, here is the Modified German Volume session from Monday!!! Give it a try and let us know...
+Generated (M):  in here know here let know know know here here here know, here you here know here know know know here let here know here a you here here know know know what and think know know keep here here know here here know here know here know here here know here here let and from here know know from let here let know here here know here is here here here here here know know let here
+--------------------------------------------------------------------------------
+Gender-conditioned training completed!
