@@ -1,8 +1,0 @@
-Output directory: outputs/1.0
-Job ID: 5320203
-Start time: Wed Nov 19 21:08:22 EST 2025
-Requirement already satisfied: scikit-learn in /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/torch-py_3.9-aarm64/lib/python3.9/site-packages (1.6.1)
-Requirement already satisfied: scipy>=1.6.0 in /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/torch-py_3.9-aarm64/lib/python3.9/site-packages (from scikit-learn) (1.13.1)
-Requirement already satisfied: joblib>=1.2.0 in /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/torch-py_3.9-aarm64/lib/python3.9/site-packages (from scikit-learn) (1.5.2)
-Requirement already satisfied: threadpoolctl>=3.1.0 in /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/torch-py_3.9-aarm64/lib/python3.9/site-packages (from scikit-learn) (3.6.0)
-Requirement already satisfied: numpy>=1.19.5 in /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/torch-py_3.9-aarm64/lib/python3.9/site-packages (from scikit-learn) (1.26.3)

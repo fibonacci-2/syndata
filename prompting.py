@@ -16,15 +16,22 @@ def generate_female_samples(annotated_csv: str, num_samples: int, model: str, ap
         print("No female posts found in the dataset")
         return
     
-    # Get sample female posts for context
-    sample_posts = female_posts.head(5)['combined_text'].tolist()
+    # Get sample female posts for context    
+    sample_posts = female_posts.head(5)['text'].tolist()
+    print(f"Using {len(sample_posts)} female posts in prompt context")
     
-    # Configure OpenAI
-    openai.api_key = api_key
+    # Configure OpenAI client for v1.0+
+    client = openai.OpenAI(api_key=api_key)
     
     # Create prompt
     prompt = f"""
 Based on these examples of female-authored Arabic Reddit posts, generate {num_samples} new realistic posts in Egyptian Arabic or Saudi dialect.
+
+CONTEXT:
+- These are posts from r/CAIRO, r/Egypt, and r/SaudiArabia
+- Focus on female language patterns: use feminine pronouns (أنتي, هي), feminine verb endings, and topics relevant to women
+- Mix between Egyptian dialect (for Cairo/Egypt) and Saudi dialect (for SaudiArabia)
+- Make the posts natural, conversational, and authentic
 
 Example female posts:
 {chr(10).join([f'- {post[:200]}...' for post in sample_posts])}
@@ -38,7 +45,7 @@ Output only the generated posts, one per line, without numbers or formatting.
 """
     
     try:
-        response = openai.ChatCompletion.create(
+        response = client.chat.completions.create(
             model=model,
             messages=[
                 {"role": "system", "content": "You are an expert in Arabic language and social media content generation."},
