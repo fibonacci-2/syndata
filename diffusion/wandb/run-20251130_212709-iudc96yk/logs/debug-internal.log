@@ -1,0 +1,11 @@
+{"time":"2025-11-30T21:27:09.724734281-05:00","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-11-30T21:27:10.039397097-05:00","level":"INFO","msg":"stream: created new stream","id":"iudc96yk"}
+{"time":"2025-11-30T21:27:10.039509516-05:00","level":"INFO","msg":"handler: started","stream_id":"iudc96yk"}
+{"time":"2025-11-30T21:27:10.040512359-05:00","level":"INFO","msg":"stream: started","id":"iudc96yk"}
+{"time":"2025-11-30T21:27:10.040551966-05:00","level":"INFO","msg":"sender: started","stream_id":"iudc96yk"}
+{"time":"2025-11-30T21:27:10.040570251-05:00","level":"INFO","msg":"writer: started","stream_id":"iudc96yk"}
+{"time":"2025-11-30T21:28:44.468197125-05:00","level":"INFO","msg":"stream: closing","id":"iudc96yk"}
+{"time":"2025-11-30T21:28:44.737871983-05:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-30T21:28:44.884572343-05:00","level":"INFO","msg":"handler: closed","stream_id":"iudc96yk"}
+{"time":"2025-11-30T21:28:44.885534117-05:00","level":"INFO","msg":"sender: closed","stream_id":"iudc96yk"}
+{"time":"2025-11-30T21:28:44.885573463-05:00","level":"INFO","msg":"stream: closed","id":"iudc96yk"}

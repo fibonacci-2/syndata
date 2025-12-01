@@ -1,0 +1,246 @@
+### Training...
+cuda:0
+------------------------
+| grad_norm | 966      |
+| loss      | 26.2     |
+| loss_q0   | 26.5     |
+| loss_q1   | 26.3     |
+| loss_q2   | 25.8     |
+| loss_q3   | 26.2     |
+| mse       | 1.07     |
+| mse_q0    | 1.07     |
+| mse_q1    | 1.07     |
+| mse_q2    | 1.06     |
+| mse_q3    | 1.07     |
+| nll       | 25.1     |
+| nll_q0    | 25.4     |
+| nll_q1    | 25.2     |
+| nll_q2    | 24.7     |
+| nll_q3    | 25.1     |
+| samples   | 1.02e+03 |
+| step      | 0        |
+------------------------
+eval on validation set
+---------------------------
+| eval_loss    | 15.7     |
+| eval_loss_q0 | 14.4     |
+| eval_loss_q1 | 16.9     |
+| eval_loss_q2 | 15       |
+| eval_loss_q3 | 17.3     |
+| eval_mse     | 1.03     |
+| eval_mse_q0  | 1.03     |
+| eval_mse_q1  | 1.04     |
+| eval_mse_q2  | 1.03     |
+| eval_mse_q3  | 1.04     |
+| eval_nll     | 14.7     |
+| eval_nll_q0  | 13.4     |
+| eval_nll_q1  | 15.8     |
+| eval_nll_q2  | 14       |
+| eval_nll_q3  | 16.3     |
+---------------------------
+------------------------
+| grad_norm | 265      |
+| loss      | 9.05     |
+| loss_q0   | 8.81     |
+| loss_q1   | 9.18     |
+| loss_q2   | 8.74     |
+| loss_q3   | 9.35     |
+| mse       | 0.983    |
+| mse_q0    | 0.977    |
+| mse_q1    | 0.982    |
+| mse_q2    | 0.982    |
+| mse_q3    | 0.989    |
+| nll       | 8.06     |
+| nll_q0    | 7.83     |
+| nll_q1    | 8.2      |
+| nll_q2    | 7.76     |
+| nll_q3    | 8.36     |
+| samples   | 2.15e+04 |
+| step      | 20       |
+------------------------
+------------------------
+| grad_norm | 89.6     |
+| loss      | 5.46     |
+| loss_q0   | 5.07     |
+| loss_q1   | 5.43     |
+| loss_q2   | 5.49     |
+| loss_q3   | 5.84     |
+| mse       | 0.968    |
+| mse_q0    | 0.958    |
+| mse_q1    | 0.966    |
+| mse_q2    | 0.97     |
+| mse_q3    | 0.976    |
+| nll       | 4.49     |
+| nll_q0    | 4.12     |
+| nll_q1    | 4.46     |
+| nll_q2    | 4.52     |
+| nll_q3    | 4.87     |
+| samples   | 4.2e+04  |
+| step      | 40       |
+------------------------
+------------------------
+| grad_norm | 44.4     |
+| loss      | 4.23     |
+| loss_q0   | 4.14     |
+| loss_q1   | 4.12     |
+| loss_q2   | 4.38     |
+| loss_q3   | 4.3      |
+| mse       | 0.965    |
+| mse_q0    | 0.99     |
+| mse_q1    | 0.982    |
+| mse_q2    | 0.981    |
+| mse_q3    | 0.914    |
+| nll       | 3.27     |
+| nll_q0    | 3.15     |
+| nll_q1    | 3.13     |
+| nll_q2    | 3.4      |
+| nll_q3    | 3.38     |
+| samples   | 6.25e+04 |
+| step      | 60       |
+------------------------
+------------------------
+| grad_norm | 20.1     |
+| loss      | 3.68     |
+| loss_q0   | 3.53     |
+| loss_q1   | 3.66     |
+| loss_q2   | 3.78     |
+| loss_q3   | 3.7      |
+| mse       | 0.972    |
+| mse_q0    | 0.997    |
+| mse_q1    | 1.01     |
+| mse_q2    | 0.986    |
+| mse_q3    | 0.903    |
+| nll       | 2.71     |
+| nll_q0    | 2.54     |
+| nll_q1    | 2.65     |
+| nll_q2    | 2.8      |
+| nll_q3    | 2.8      |
+| samples   | 8.29e+04 |
+| step      | 80       |
+------------------------
+------------------------
+| grad_norm | 15.2     |
+| loss      | 3.29     |
+| loss_q0   | 3.41     |
+| loss_q1   | 3.26     |
+| loss_q2   | 3.19     |
+| loss_q3   | 3.29     |
+| mse       | 0.949    |
+| mse_q0    | 1        |
+| mse_q1    | 0.969    |
+| mse_q2    | 0.952    |
+| mse_q3    | 0.881    |
+| nll       | 2.34     |
+| nll_q0    | 2.41     |
+| nll_q1    | 2.29     |
+| nll_q2    | 2.24     |
+| nll_q3    | 2.41     |
+| samples   | 1.03e+05 |
+| step      | 100      |
+------------------------
+Traceback (most recent call last):
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+    ).run_loop()
+      ~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 177, in run_loop
+    batch, cond = next(self.data)
+                  ~~~~^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/text_datasets.py", line 62, in infinite_loader
+    yield from data_loader
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 732, in __next__
+    data = self._next_data()
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 788, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/text_datasets.py", line 199, in __getitem__
+    out_kwargs['input_mask'] = np.array(self.text_datasets['train'][idx]['input_mask'])
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/arrow_dataset.py", line 2867, in __getitem__
+    return self._getitem(key)
+           ~~~~~~~~~~~~~^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/arrow_dataset.py", line 2849, in _getitem
+    formatted_output = format_table(
+        pa_subtable, key, formatter=formatter, format_columns=format_columns, output_all_columns=output_all_columns
+    )
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 658, in format_table
+    return formatter(pa_table, query_type=query_type)
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 411, in __call__
+    return self.format_row(pa_table)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 460, in format_row
+    row = self.python_features_decoder.decode_row(row)
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 224, in decode_row
+    return self.features.decode_example(row, token_per_repo_id=self.token_per_repo_id) if self.features else row
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/features/features.py", line 2103, in decode_example
+    for column_name, (feature, value) in zip_dict(
+                                         ~~~~~~~~^
+        {key: value for key, value in self.items() if key in example}, example
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/utils/py_utils.py", line 335, in zip_dict
+    yield key, tuple(d[key] for d in dicts)
+               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/utils/py_utils.py", line 335, in <genexpr>
+    yield key, tuple(d[key] for d in dicts)
+                     ~^^^^^
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+[rank0]:     ).run_loop()
+[rank0]:       ~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 177, in run_loop
+[rank0]:     batch, cond = next(self.data)
+[rank0]:                   ~~~~^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/text_datasets.py", line 62, in infinite_loader
+[rank0]:     yield from data_loader
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 732, in __next__
+[rank0]:     data = self._next_data()
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 788, in _next_data
+[rank0]:     data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+[rank0]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank0]:             ~~~~~~~~~~~~^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/text_datasets.py", line 199, in __getitem__
+[rank0]:     out_kwargs['input_mask'] = np.array(self.text_datasets['train'][idx]['input_mask'])
+[rank0]:                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/arrow_dataset.py", line 2867, in __getitem__
+[rank0]:     return self._getitem(key)
+[rank0]:            ~~~~~~~~~~~~~^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/arrow_dataset.py", line 2849, in _getitem
+[rank0]:     formatted_output = format_table(
+[rank0]:         pa_subtable, key, formatter=formatter, format_columns=format_columns, output_all_columns=output_all_columns
+[rank0]:     )
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 658, in format_table
+[rank0]:     return formatter(pa_table, query_type=query_type)
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 411, in __call__
+[rank0]:     return self.format_row(pa_table)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 460, in format_row
+[rank0]:     row = self.python_features_decoder.decode_row(row)
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/formatting/formatting.py", line 224, in decode_row
+[rank0]:     return self.features.decode_example(row, token_per_repo_id=self.token_per_repo_id) if self.features else row
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/features/features.py", line 2103, in decode_example
+[rank0]:     for column_name, (feature, value) in zip_dict(
+[rank0]:                                          ~~~~~~~~^
+[rank0]:         {key: value for key, value in self.items() if key in example}, example
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:     )
+[rank0]:     ^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/utils/py_utils.py", line 335, in zip_dict
+[rank0]:     yield key, tuple(d[key] for d in dicts)
+[rank0]:                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/datasets/utils/py_utils.py", line 335, in <genexpr>
+[rank0]:     yield key, tuple(d[key] for d in dicts)
+[rank0]:                      ~^^^^^
+[rank0]: KeyboardInterrupt

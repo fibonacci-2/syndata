@@ -160,7 +160,7 @@ def get_corpus(data_args, seq_len, split='train', loaded_vocab=None):
     else:
         assert False, "invalid split for dataset"
 
-    with open(path, 'r') as f_reader:
+    with open(path, 'r', encoding='utf-8') as f_reader:
         for row in f_reader:
             sentence_lst['src'].append(json.loads(row)['src'].strip())
             sentence_lst['trg'].append(json.loads(row)['trg'].strip())

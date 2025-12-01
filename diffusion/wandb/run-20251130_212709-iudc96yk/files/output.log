@@ -1,0 +1,298 @@
+### Training...
+cuda:0
+------------------------
+| grad_norm | 693      |
+| loss      | 18.8     |
+| loss_q0   | 18.7     |
+| loss_q1   | 18.9     |
+| loss_q2   | 18.9     |
+| loss_q3   | 18.7     |
+| mse       | 1.03     |
+| mse_q0    | 1.03     |
+| mse_q1    | 1.03     |
+| mse_q2    | 1.03     |
+| mse_q3    | 1.03     |
+| nll       | 17.8     |
+| nll_q0    | 17.7     |
+| nll_q1    | 17.9     |
+| nll_q2    | 17.8     |
+| nll_q3    | 17.7     |
+| samples   | 512      |
+| step      | 0        |
+------------------------
+eval on validation set
+---------------------------
+| eval_loss    | 11.3     |
+| eval_loss_q0 | 11.4     |
+| eval_loss_q1 | 11       |
+| eval_loss_q2 | 11.6     |
+| eval_loss_q3 | 11.8     |
+| eval_mse     | 0.971    |
+| eval_mse_q0  | 0.976    |
+| eval_mse_q1  | 0.968    |
+| eval_mse_q2  | 0.974    |
+| eval_mse_q3  | 0.975    |
+| eval_nll     | 10.3     |
+| eval_nll_q0  | 10.4     |
+| eval_nll_q1  | 10.1     |
+| eval_nll_q2  | 10.6     |
+| eval_nll_q3  | 10.8     |
+---------------------------
+------------------------
+| grad_norm | 131      |
+| loss      | 4.71     |
+| loss_q0   | 4.62     |
+| loss_q1   | 4.91     |
+| loss_q2   | 4.82     |
+| loss_q3   | 4.5      |
+| mse       | 0.824    |
+| mse_q0    | 0.813    |
+| mse_q1    | 0.825    |
+| mse_q2    | 0.829    |
+| mse_q3    | 0.83     |
+| nll       | 3.88     |
+| nll_q0    | 3.81     |
+| nll_q1    | 4.09     |
+| nll_q2    | 3.99     |
+| nll_q3    | 3.67     |
+| samples   | 1.08e+04 |
+| step      | 20       |
+------------------------
+------------------------
+| grad_norm | 62.6     |
+| loss      | 2.64     |
+| loss_q0   | 2.5      |
+| loss_q1   | 2.55     |
+| loss_q2   | 2.63     |
+| loss_q3   | 2.86     |
+| mse       | 0.849    |
+| mse_q0    | 0.838    |
+| mse_q1    | 0.847    |
+| mse_q2    | 0.85     |
+| mse_q3    | 0.861    |
+| nll       | 1.79     |
+| nll_q0    | 1.67     |
+| nll_q1    | 1.7      |
+| nll_q2    | 1.78     |
+| nll_q3    | 2        |
+| samples   | 2.1e+04  |
+| step      | 40       |
+------------------------
+------------------------
+| grad_norm | 22       |
+| loss      | 2.23     |
+| loss_q0   | 2.22     |
+| loss_q1   | 2.17     |
+| loss_q2   | 2.14     |
+| loss_q3   | 2.37     |
+| mse       | 0.844    |
+| mse_q0    | 0.836    |
+| mse_q1    | 0.841    |
+| mse_q2    | 0.845    |
+| mse_q3    | 0.855    |
+| nll       | 1.39     |
+| nll_q0    | 1.39     |
+| nll_q1    | 1.33     |
+| nll_q2    | 1.29     |
+| nll_q3    | 1.52     |
+| samples   | 3.12e+04 |
+| step      | 60       |
+------------------------
+------------------------
+| grad_norm | 8.79     |
+| loss      | 2.05     |
+| loss_q0   | 1.94     |
+| loss_q1   | 1.94     |
+| loss_q2   | 2.05     |
+| loss_q3   | 2.23     |
+| mse       | 0.842    |
+| mse_q0    | 0.831    |
+| mse_q1    | 0.837    |
+| mse_q2    | 0.844    |
+| mse_q3    | 0.853    |
+| nll       | 1.21     |
+| nll_q0    | 1.11     |
+| nll_q1    | 1.11     |
+| nll_q2    | 1.21     |
+| nll_q3    | 1.37     |
+| samples   | 4.15e+04 |
+| step      | 80       |
+------------------------
+Traceback (most recent call last):
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+    ).run_loop()
+      ~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+    self.run_step(batch, cond)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 197, in run_step
+    self.forward_backward(batch, cond)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 258, in forward_backward
+    losses = compute_losses()
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 941, in training_losses
+    return super().training_losses(self._wrap_model(model), *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 196, in training_losses
+    return self.training_losses_seq2seq(model, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 619, in training_losses_seq2seq
+    model_output = model(x_t, self._scale_timesteps(t), **model_kwargs)
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 973, in __call__
+    return self.model(x, new_ts, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/parallel/distributed.py", line 1661, in forward
+    else self._run_ddp_forward(*inputs, **kwargs)
+         ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/parallel/distributed.py", line 1487, in _run_ddp_forward
+    return self.module(*inputs, **kwargs)  # type: ignore[index]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/transformer_model.py", line 149, in forward
+    input_trans_hidden_states = self.input_transformers(emb_inputs).last_hidden_state
+                                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py", line 650, in forward
+    layer_outputs = layer_module(
+        hidden_states,
+    ...<6 lines>...
+        cache_position=cache_position,
+    )
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+    return func(*args, **kwargs)
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py", line 588, in forward
+    layer_output = apply_chunking_to_forward(
+        self.feed_forward_chunk, self.chunk_size_feed_forward, self.seq_len_dim, attention_output
+    )
+  File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/pytorch_utils.py", line 226, in apply_chunking_to_forward
+    num_args_in_forward_chunk_fn = len(inspect.signature(forward_fn).parameters)
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/c1/apps/python3/3.13.3/lib/python3.13/inspect.py", line 3349, in signature
+    return Signature.from_callable(obj, follow_wrapped=follow_wrapped,
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                   globals=globals, locals=locals, eval_str=eval_str)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/c1/apps/python3/3.13.3/lib/python3.13/inspect.py", line 3072, in from_callable
+    return _signature_from_callable(obj, sigcls=cls,
+                                    follow_wrapper_chains=follow_wrapped,
+                                    globals=globals, locals=locals, eval_str=eval_str)
+  File "/c1/apps/python3/3.13.3/lib/python3.13/inspect.py", line 2491, in _signature_from_callable
+    _get_signature_of = functools.partial(_signature_from_callable,
+                                follow_wrapper_chains=follow_wrapper_chains,
+    ...<3 lines>...
+                                sigcls=sigcls,
+                                eval_str=eval_str)
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+[rank0]:     ).run_loop()
+[rank0]:       ~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+[rank0]:     self.run_step(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 197, in run_step
+[rank0]:     self.forward_backward(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 258, in forward_backward
+[rank0]:     losses = compute_losses()
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 941, in training_losses
+[rank0]:     return super().training_losses(self._wrap_model(model), *args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 196, in training_losses
+[rank0]:     return self.training_losses_seq2seq(model, *args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 619, in training_losses_seq2seq
+[rank0]:     model_output = model(x_t, self._scale_timesteps(t), **model_kwargs)
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 973, in __call__
+[rank0]:     return self.model(x, new_ts, **kwargs)
+[rank0]:            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/parallel/distributed.py", line 1661, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/parallel/distributed.py", line 1487, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/transformer_model.py", line 149, in forward
+[rank0]:     input_trans_hidden_states = self.input_transformers(emb_inputs).last_hidden_state
+[rank0]:                                 ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py", line 650, in forward
+[rank0]:     layer_outputs = layer_module(
+[rank0]:         hidden_states,
+[rank0]:     ...<6 lines>...
+[rank0]:         cache_position=cache_position,
+[rank0]:     )
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/modeling_layers.py", line 94, in __call__
+[rank0]:     return super().__call__(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py", line 588, in forward
+[rank0]:     layer_output = apply_chunking_to_forward(
+[rank0]:         self.feed_forward_chunk, self.chunk_size_feed_forward, self.seq_len_dim, attention_output
+[rank0]:     )
+[rank0]:   File "/SEAS/home/g21775526/.local/lib/python3.13/site-packages/transformers/pytorch_utils.py", line 226, in apply_chunking_to_forward
+[rank0]:     num_args_in_forward_chunk_fn = len(inspect.signature(forward_fn).parameters)
+[rank0]:                                        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+[rank0]:   File "/c1/apps/python3/3.13.3/lib/python3.13/inspect.py", line 3349, in signature
+[rank0]:     return Signature.from_callable(obj, follow_wrapped=follow_wrapped,
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:                                    globals=globals, locals=locals, eval_str=eval_str)
+[rank0]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/c1/apps/python3/3.13.3/lib/python3.13/inspect.py", line 3072, in from_callable
+[rank0]:     return _signature_from_callable(obj, sigcls=cls,
+[rank0]:                                     follow_wrapper_chains=follow_wrapped,
+[rank0]:                                     globals=globals, locals=locals, eval_str=eval_str)
+[rank0]:   File "/c1/apps/python3/3.13.3/lib/python3.13/inspect.py", line 2491, in _signature_from_callable
+[rank0]:     _get_signature_of = functools.partial(_signature_from_callable,
+[rank0]:                                 follow_wrapper_chains=follow_wrapper_chains,
+[rank0]:     ...<3 lines>...
+[rank0]:                                 sigcls=sigcls,
+[rank0]:                                 eval_str=eval_str)
+[rank0]: KeyboardInterrupt

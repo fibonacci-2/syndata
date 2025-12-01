@@ -1,0 +1,112 @@
+### Training...
+cuda:0
+------------------------
+| grad_norm | 795      |
+| loss      | 23.5     |
+| loss_q0   | 24.2     |
+| loss_q1   | 23.2     |
+| loss_q2   | 23.4     |
+| loss_q3   | 23       |
+| mse       | 1.27     |
+| mse_q0    | 1.27     |
+| mse_q1    | 1.27     |
+| mse_q2    | 1.27     |
+| mse_q3    | 1.27     |
+| nll       | 22.2     |
+| nll_q0    | 22.9     |
+| nll_q1    | 22       |
+| nll_q2    | 22.2     |
+| nll_q3    | 21.7     |
+| samples   | 512      |
+| step      | 0        |
+------------------------
+eval on validation set
+---------------------------
+| eval_loss    | 14.7     |
+| eval_loss_q0 | 15.1     |
+| eval_loss_q1 | 14.1     |
+| eval_loss_q2 | 14.6     |
+| eval_loss_q3 | 15.1     |
+| eval_mse     | 1.19     |
+| eval_mse_q0  | 1.19     |
+| eval_mse_q1  | 1.19     |
+| eval_mse_q2  | 1.18     |
+| eval_mse_q3  | 1.2      |
+| eval_nll     | 13.5     |
+| eval_nll_q0  | 13.9     |
+| eval_nll_q1  | 12.9     |
+| eval_nll_q2  | 13.4     |
+| eval_nll_q3  | 13.9     |
+---------------------------
+------------------------
+| grad_norm | 150      |
+| loss      | 5.1      |
+| loss_q0   | 5.23     |
+| loss_q1   | 5.32     |
+| loss_q2   | 5.04     |
+| loss_q3   | 4.9      |
+| mse       | 0.979    |
+| mse_q0    | 0.969    |
+| mse_q1    | 0.974    |
+| mse_q2    | 0.982    |
+| mse_q3    | 0.991    |
+| nll       | 4.12     |
+| nll_q0    | 4.26     |
+| nll_q1    | 4.34     |
+| nll_q2    | 4.06     |
+| nll_q3    | 3.91     |
+| samples   | 1.08e+04 |
+| step      | 20       |
+------------------------
+------------------------
+| grad_norm | 63.3     |
+| loss      | 2.76     |
+| loss_q0   | 2.65     |
+| loss_q1   | 2.61     |
+| loss_q2   | 2.8      |
+| loss_q3   | 3        |
+| mse       | 1.01     |
+| mse_q0    | 0.993    |
+| mse_q1    | 1        |
+| mse_q2    | 1.01     |
+| mse_q3    | 1.03     |
+| nll       | 1.76     |
+| nll_q0    | 1.66     |
+| nll_q1    | 1.61     |
+| nll_q2    | 1.79     |
+| nll_q3    | 1.97     |
+| samples   | 2.1e+04  |
+| step      | 40       |
+------------------------
+Traceback (most recent call last):
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+    ).run_loop()
+      ~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+    self.run_step(batch, cond)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 197, in run_step
+    self.forward_backward(batch, cond)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 238, in forward_backward
+    micro = batch[i : i + self.microbatch].to(dist_util.dev())
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+[rank0]:     ).run_loop()
+[rank0]:       ~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+[rank0]:     self.run_step(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 197, in run_step
+[rank0]:     self.forward_backward(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 238, in forward_backward
+[rank0]:     micro = batch[i : i + self.microbatch].to(dist_util.dev())
+[rank0]: KeyboardInterrupt

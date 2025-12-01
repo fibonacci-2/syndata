@@ -1,0 +1,24 @@
+2025-11-30 21:29:01,616 INFO    MainThread:3906357 [wandb_setup.py:_flush():80] Current SDK version is 0.23.0
+2025-11-30 21:29:01,617 INFO    MainThread:3906357 [wandb_setup.py:_flush():80] Configure stats pid to 3906357
+2025-11-30 21:29:01,617 INFO    MainThread:3906357 [wandb_setup.py:_flush():80] Loading settings from /SEAS/home/g21775526/.config/wandb/settings
+2025-11-30 21:29:01,617 INFO    MainThread:3906357 [wandb_setup.py:_flush():80] Loading settings from /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/wandb/settings
+2025-11-30 21:29:01,617 INFO    MainThread:3906357 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-11-30 21:29:01,617 INFO    MainThread:3906357 [wandb_init.py:setup_run_log_directory():713] Logging user logs to /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/wandb/run-20251130_212901-jnektft3/logs/debug.log
+2025-11-30 21:29:01,618 INFO    MainThread:3906357 [wandb_init.py:setup_run_log_directory():714] Logging internal logs to /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/wandb/run-20251130_212901-jnektft3/logs/debug-internal.log
+2025-11-30 21:29:01,618 INFO    MainThread:3906357 [wandb_init.py:init():840] calling init triggers
+2025-11-30 21:29:01,618 INFO    MainThread:3906357 [wandb_init.py:init():845] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-11-30 21:29:01,618 INFO    MainThread:3906357 [wandb_init.py:init():888] starting backend
+2025-11-30 21:29:01,910 INFO    MainThread:3906357 [wandb_init.py:init():891] sending inform_init request
+2025-11-30 21:29:01,927 INFO    MainThread:3906357 [wandb_init.py:init():899] backend started and connected
+2025-11-30 21:29:01,933 INFO    MainThread:3906357 [wandb_init.py:init():969] updated telemetry
+2025-11-30 21:29:01,946 INFO    MainThread:3906357 [wandb_init.py:init():993] communicating run to backend with 90.0 second timeout
+2025-11-30 21:29:02,411 INFO    MainThread:3906357 [wandb_init.py:init():1040] starting run threads in backend
+2025-11-30 21:29:02,655 INFO    MainThread:3906357 [wandb_run.py:_console_start():2504] atexit reg
+2025-11-30 21:29:02,655 INFO    MainThread:3906357 [wandb_run.py:_redirect():2352] redirect: wrap_raw
+2025-11-30 21:29:02,655 INFO    MainThread:3906357 [wandb_run.py:_redirect():2421] Wrapping output streams.
+2025-11-30 21:29:02,655 INFO    MainThread:3906357 [wandb_run.py:_redirect():2444] Redirects installed.
+2025-11-30 21:29:02,660 INFO    MainThread:3906357 [wandb_init.py:init():1080] run started, returning control to user process
+2025-11-30 21:29:02,660 INFO    MainThread:3906357 [wandb_run.py:_config_callback():1385] config_cb None None {'lr': 1e-05, 'batch_size': 128, 'microbatch': 32, 'learning_steps': 100000, 'log_interval': 20, 'save_interval': 1000, 'eval_interval': 1000, 'ema_rate': '0.9999', 'resume_checkpoint': 'none', 'schedule_sampler': 'lossaware', 'diffusion_steps': 1000, 'noise_schedule': 'sqrt', 'timestep_respacing': '', 'vocab': 'bert', 'use_plm_init': 'no', 'vocab_size': 64000, 'config_name': 'bert-base-uncased', 'notes': 'TPA20251130-21:28:49', 'data_dir': '/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/datasets/ARA', 'dataset': 'ARA', 'checkpoint_path': 'diffusion_models/diffuseq_ARA_h240_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251130-21:28:49', 'seq_len': 128, 'hidden_t_dim': 128, 'hidden_dim': 240, 'dropout': 0.1, 'use_fp16': False, 'fp16_scale_growth': 0.001, 'seed': 103, 'gradient_clipping': -1.0, 'weight_decay': 0.0, 'learn_sigma': False, 'use_kl': False, 'predict_xstart': True, 'rescale_timesteps': True, 'rescale_learned_sigmas': False, 'sigma_small': False, 'emb_scale_factor': 1.0}
+2025-11-30 21:34:40,033 INFO    wandb-AsyncioManager-main:3906357 [service_client.py:_forward_responses():80] Reached EOF.
+2025-11-30 21:34:40,034 INFO    wandb-AsyncioManager-main:3906357 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

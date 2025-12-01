@@ -7,9 +7,9 @@ import nltk
 nltk.download('punkt', quiet=True)
 
 def evaluate_files(hyp_file, ref_file):
-    with open(hyp_file, 'r') as f:
+    with open(hyp_file, 'r', encoding='utf-8') as f:
         hypotheses = [line.strip() for line in f]
-    with open(ref_file, 'r') as f:
+    with open(ref_file, 'r', encoding='utf-8') as f:
         references = [[line.strip()] for line in f]
     
     # ROUGE scores

@@ -1,0 +1,228 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            ack84a6r6frtj69y6aybyg277ep4q6sa:
+                args:
+                    - --checkpoint_path
+                    - diffusion_models/diffuseq_ARA_h512_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251130-20:38:28
+                    - --dataset
+                    - ARA
+                    - --data_dir
+                    - /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/datasets/ARA
+                    - --vocab
+                    - bert
+                    - --use_plm_init
+                    - "no"
+                    - --lr
+                    - "1e-05"
+                    - --batch_size
+                    - "256"
+                    - --microbatch
+                    - "64"
+                    - --diffusion_steps
+                    - "1000"
+                    - --noise_schedule
+                    - sqrt
+                    - --schedule_sampler
+                    - lossaware
+                    - --resume_checkpoint
+                    - none
+                    - --seq_len
+                    - "128"
+                    - --hidden_t_dim
+                    - "128"
+                    - --seed
+                    - "103"
+                    - --hidden_dim
+                    - "512"
+                    - --learning_steps
+                    - "100000"
+                    - --save_interval
+                    - "1000"
+                    - --config_name
+                    - bert-base-uncased
+                    - --notes
+                    - TPA20251130-20:38:28
+                codePath: diffusion/train.py
+                codePathLocal: train.py
+                cpu_count: 36
+                cpu_count_logical: 36
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "188317896704"
+                        used: "27992428544"
+                email: gosaadmakhal@gmail.com
+                executable: /c1/apps/python3/3.13.3/bin/python3
+                git:
+                    commit: 21150f8d84d6faedde65381fdff997a4a8f08abd
+                    remote: https://github.com/fibonacci-2/syndata.git
+                gpu: Tesla V100-SXM2-16GB
+                gpu_count: 4
+                gpu_nvidia:
+                    - architecture: Volta
+                      cudaCores: 5120
+                      memoryTotal: "17179869184"
+                      name: Tesla V100-SXM2-16GB
+                      uuid: GPU-2c792389-b9a3-1978-50d4-473a4549af99
+                    - architecture: Volta
+                      cudaCores: 5120
+                      memoryTotal: "17179869184"
+                      name: Tesla V100-SXM2-16GB
+                      uuid: GPU-2f370806-dd00-1b95-f5f7-3de7f6106304
+                    - architecture: Volta
+                      cudaCores: 5120
+                      memoryTotal: "17179869184"
+                      name: Tesla V100-SXM2-16GB
+                      uuid: GPU-d5507f21-9b50-2c5c-d246-05d6c4be5696
+                    - architecture: Volta
+                      cudaCores: 5120
+                      memoryTotal: "17179869184"
+                      name: Tesla V100-SXM2-16GB
+                      uuid: GPU-a652d991-2053-34b2-c224-66167c5028bc
+                host: gpu006
+                memory:
+                    total: "404286136320"
+                os: Linux-4.18.0-553.33.1.el8_10.x86_64-x86_64-with-glibc2.28
+                program: /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py
+                python: CPython 3.13.3
+                root: /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion
+                slurm:
+                    cluster_name: slurm_cluster
+                    conf: /etc/slurm/slurm.conf
+                    cpus_on_node: "36"
+                    export_env: NONE
+                    get_user_env: "1"
+                    gtids: "0"
+                    job_account: ziriklygrp
+                    job_cpus_per_node: "36"
+                    job_end_time: "1764637613"
+                    job_gid: "6017"
+                    job_id: "5354892"
+                    job_name: sys/dashboard/sys/bc_desktop/pegasus
+                    job_nodelist: gpu006
+                    job_num_nodes: "1"
+                    job_partition: large-gpu
+                    job_qos: normal
+                    job_start_time: "1764551213"
+                    job_uid: "665811"
+                    job_user: G21775526
+                    jobid: "5354892"
+                    localid: "0"
+                    nnodes: "1"
+                    nodeid: "0"
+                    nodelist: gpu006
+                    oom_kill_step: "0"
+                    prio_process: "0"
+                    procid: "0"
+                    submit_dir: /var/www/ood/apps/sys/dashboard
+                    submit_host: ood002
+                    task_pid: "3816866"
+                    tasks_per_node: "36"
+                    topology_addr: gpu006
+                    topology_addr_pattern: node
+                startedAt: "2025-12-01T01:38:41.491807Z"
+                writerId: ack84a6r6frtj69y6aybyg277ep4q6sa
+        m: []
+        python_version: 3.13.3
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 71
+            "2":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 71
+            "3":
+                - 13
+            "4": 3.13.3
+            "5": 0.23.0
+            "6": 4.57.3
+            "12": 0.23.0
+            "13": linux-x86_64
+batch_size:
+    value: 256
+checkpoint_path:
+    value: diffusion_models/diffuseq_ARA_h512_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251130-20:38:28
+config_name:
+    value: bert-base-uncased
+data_dir:
+    value: /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/datasets/ARA
+dataset:
+    value: ARA
+diffusion_steps:
+    value: 1000
+dropout:
+    value: 0.1
+ema_rate:
+    value: "0.9999"
+emb_scale_factor:
+    value: 1
+eval_interval:
+    value: 1000
+fp16_scale_growth:
+    value: 0.001
+gradient_clipping:
+    value: -1
+hidden_dim:
+    value: 512
+hidden_t_dim:
+    value: 128
+learn_sigma:
+    value: false
+learning_steps:
+    value: 100000
+log_interval:
+    value: 20
+lr:
+    value: 1e-05
+microbatch:
+    value: 64
+noise_schedule:
+    value: sqrt
+notes:
+    value: TPA20251130-20:38:28
+predict_xstart:
+    value: true
+rescale_learned_sigmas:
+    value: false
+rescale_timesteps:
+    value: true
+resume_checkpoint:
+    value: none
+save_interval:
+    value: 1000
+schedule_sampler:
+    value: lossaware
+seed:
+    value: 103
+seq_len:
+    value: 128
+sigma_small:
+    value: false
+timestep_respacing:
+    value: ""
+use_fp16:
+    value: false
+use_kl:
+    value: false
+use_plm_init:
+    value: "no"
+vocab:
+    value: bert
+vocab_size:
+    value: 64000
+weight_decay:
+    value: 0

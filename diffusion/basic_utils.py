@@ -17,7 +17,7 @@ class myTokenizer():
     ################################################
     def __init__(self, args):
         if args.vocab == 'bert':
-            tokenizer = AutoTokenizer.from_pretrained(args.config_name)
+            tokenizer = AutoTokenizer.from_pretrained("aubmindlab/bert-base-arabertv2")
             self.tokenizer = tokenizer
             self.sep_token_id = tokenizer.sep_token_id
             self.pad_token_id = tokenizer.pad_token_id
@@ -37,7 +37,7 @@ class myTokenizer():
             # save
             if int(os.environ['LOCAL_RANK']) == 0:
                 path_save_vocab = f'{args.checkpoint_path}/vocab.json'
-                with open(path_save_vocab, 'w') as f:
+                with open(path_save_vocab, 'w', encoding='utf-8') as f:
                     json.dump(vocab_dict, f)
                 
         self.vocab_size = len(self.tokenizer)
@@ -104,7 +104,7 @@ def load_defaults_config():
     """
     Load defaults for training args.
     """
-    with open('diffuseq/config.json', 'r') as f:
+    with open('diffuseq/config.json', 'r', encoding='utf-8') as f:
         return json.load(f)
 
 

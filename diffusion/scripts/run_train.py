@@ -76,7 +76,7 @@ if __name__ == '__main__':
     COMMANDLINE += " " + args.app
 
     if int(os.environ['LOCAL_RANK']) == 0:
-        with open(os.path.join(Model_FILE, 'saved_bash.sh'), 'w') as f:
+        with open(os.path.join(Model_FILE, 'saved_bash.sh'), 'w', encoding='utf-8') as f:
             print(COMMANDLINE, file=f)
 
     print(COMMANDLINE)

@@ -199,7 +199,7 @@ def main():
             word_lst_source.append(tokenizer.decode_token(seq[:len_x]))
             word_lst_ref.append(tokenizer.decode_token(seq[len_x:]))
 
-        fout = open(out_path, 'a')
+        fout = open(out_path, 'a', encoding='utf-8')
         for (recov, ref, src) in zip(word_lst_recover, word_lst_ref, word_lst_source):
             print(json.dumps({"recover": recov, "reference": ref, "source": src}), file=fout)
         fout.close()

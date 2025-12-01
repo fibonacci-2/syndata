@@ -11,14 +11,14 @@ import json
 #f=open('../generation_outputs/diffuseq_SBR_h128_lr1e-05_t1000_sqrt_lossaware_seed103_SBR20221208-18:04:16/ema_0.9999_050000.pt.samples/seed132_step0.json')
 #f=open('../generation_outputs/diffuseq_VEM_h128_lr1e-05_t1000_sqrt_lossaware_seed103_VEM20221209-17:17:49/ema_0.9999_036000.pt.samples/seed132_step0.json')
 #f=open('../generation_outputs/diffuseq_PFB_h128_lr1e-05_t1000_sqrt_lossaware_seed103_PFB20221210-20:02:51/ema_0.9999_050000.pt.samples/seed132_step0.json')
-f=open('../generation_outputs/diffuseq_TPA_h128_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251124-11:47:45/ema_0.9999_086000.pt.samples/seed132_step0.json')
+f=open('../generation_outputs/diffuseq_ARA_h128_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251129-20:03:41/ema_0.9999_044000.pt.samples/seed132_step0.json', encoding='utf-8')
 
 lines = f.readlines()
 """
 for i in range(1,4):
     for j in range(5,6):
-        g1 = open('../hyp'+str(i)+str(j)+'.txt','w+')
-        g2 = open('../ref'+str(i)+str(j)+'.txt','w+')
+        g1 = open('../hyp'+str(i)+str(j)+'.txt','w+', encoding='utf-8')
+        g2 = open('../ref'+str(i)+str(j)+'.txt','w+', encoding='utf-8')
         for line in lines:
             d = json.loads(line)
             if d['source'][6] == str(i) and d['source'][8] == str(j):
@@ -29,8 +29,8 @@ for i in range(1,4):
 """
 """
 for i in range(0,13):
-    g1 = open('../hyp'+str(i)+'.txt','w+')
-    g2 = open('../ref'+str(i)+'.txt','w+')
+    g1 = open('../hyp'+str(i)+'.txt','w+', encoding='utf-8')
+    g2 = open('../ref'+str(i)+'.txt','w+', encoding='utf-8')
 
     for line in lines:
         d = json.loads(line)
@@ -41,8 +41,8 @@ for i in range(0,13):
     g2.close()
 """
 
-g1 = open('../hyp.txt','w+')
-g2 = open('../ref.txt','w+')
+g1 = open('../hyp.txt','w+', encoding='utf-8')
+g2 = open('../ref.txt','w+', encoding='utf-8')
 
 for line in lines:
     d = json.loads(line)

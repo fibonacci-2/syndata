@@ -1,0 +1,380 @@
+### Training...
+cuda:0
+------------------------
+| grad_norm | 833      |
+| loss      | 18.9     |
+| loss_q0   | 18.8     |
+| loss_q1   | 18.8     |
+| loss_q2   | 19.1     |
+| loss_q3   | 18.9     |
+| mse       | 1.19     |
+| mse_q0    | 1.2      |
+| mse_q1    | 1.19     |
+| mse_q2    | 1.19     |
+| mse_q3    | 1.2      |
+| nll       | 17.7     |
+| nll_q0    | 17.6     |
+| nll_q1    | 17.6     |
+| nll_q2    | 17.9     |
+| nll_q3    | 17.7     |
+| samples   | 512      |
+| step      | 0        |
+------------------------
+eval on validation set
+---------------------------
+| eval_loss    | 9.98     |
+| eval_loss_q0 | 9.79     |
+| eval_loss_q1 | 9.41     |
+| eval_loss_q2 | 10.4     |
+| eval_loss_q3 | 10.6     |
+| eval_mse     | 1.13     |
+| eval_mse_q0  | 1.12     |
+| eval_mse_q1  | 1.13     |
+| eval_mse_q2  | 1.13     |
+| eval_mse_q3  | 1.14     |
+| eval_nll     | 8.84     |
+| eval_nll_q0  | 8.66     |
+| eval_nll_q1  | 8.27     |
+| eval_nll_q2  | 9.23     |
+| eval_nll_q3  | 9.5      |
+---------------------------
+------------------------
+| grad_norm | 150      |
+| loss      | 4.72     |
+| loss_q0   | 4.7      |
+| loss_q1   | 4.62     |
+| loss_q2   | 4.66     |
+| loss_q3   | 4.88     |
+| mse       | 0.995    |
+| mse_q0    | 0.983    |
+| mse_q1    | 0.992    |
+| mse_q2    | 0.999    |
+| mse_q3    | 1.01     |
+| nll       | 3.72     |
+| nll_q0    | 3.72     |
+| nll_q1    | 3.63     |
+| nll_q2    | 3.66     |
+| nll_q3    | 3.87     |
+| samples   | 1.08e+04 |
+| step      | 20       |
+------------------------
+------------------------
+| grad_norm | 50.1     |
+| loss      | 2.75     |
+| loss_q0   | 2.75     |
+| loss_q1   | 2.69     |
+| loss_q2   | 2.7      |
+| loss_q3   | 2.88     |
+| mse       | 1.01     |
+| mse_q0    | 1        |
+| mse_q1    | 1.01     |
+| mse_q2    | 1.02     |
+| mse_q3    | 1.03     |
+| nll       | 1.74     |
+| nll_q0    | 1.75     |
+| nll_q1    | 1.68     |
+| nll_q2    | 1.68     |
+| nll_q3    | 1.85     |
+| samples   | 2.1e+04  |
+| step      | 40       |
+------------------------
+------------------------
+| grad_norm | 17.3     |
+| loss      | 2.36     |
+| loss_q0   | 2.22     |
+| loss_q1   | 2.36     |
+| loss_q2   | 2.37     |
+| loss_q3   | 2.46     |
+| mse       | 1.01     |
+| mse_q0    | 0.999    |
+| mse_q1    | 1.01     |
+| mse_q2    | 1.01     |
+| mse_q3    | 1.03     |
+| nll       | 1.35     |
+| nll_q0    | 1.22     |
+| nll_q1    | 1.35     |
+| nll_q2    | 1.36     |
+| nll_q3    | 1.43     |
+| samples   | 3.12e+04 |
+| step      | 60       |
+------------------------
+------------------------
+| grad_norm | 11.2     |
+| loss      | 2.18     |
+| loss_q0   | 2.05     |
+| loss_q1   | 2.14     |
+| loss_q2   | 2.16     |
+| loss_q3   | 2.33     |
+| mse       | 1.01     |
+| mse_q0    | 0.999    |
+| mse_q1    | 1.01     |
+| mse_q2    | 1.01     |
+| mse_q3    | 1.02     |
+| nll       | 1.17     |
+| nll_q0    | 1.05     |
+| nll_q1    | 1.13     |
+| nll_q2    | 1.15     |
+| nll_q3    | 1.31     |
+| samples   | 4.15e+04 |
+| step      | 80       |
+------------------------
+------------------------
+| grad_norm | 6.98     |
+| loss      | 2.09     |
+| loss_q0   | 2.02     |
+| loss_q1   | 2        |
+| loss_q2   | 2.14     |
+| loss_q3   | 2.16     |
+| mse       | 1.01     |
+| mse_q0    | 1.01     |
+| mse_q1    | 1.02     |
+| mse_q2    | 1.01     |
+| mse_q3    | 1        |
+| nll       | 1.07     |
+| nll_q0    | 1.01     |
+| nll_q1    | 0.987    |
+| nll_q2    | 1.12     |
+| nll_q3    | 1.16     |
+| samples   | 5.17e+04 |
+| step      | 100      |
+------------------------
+------------------------
+| grad_norm | 6.48     |
+| loss      | 2.02     |
+| loss_q0   | 2.01     |
+| loss_q1   | 2.08     |
+| loss_q2   | 1.94     |
+| loss_q3   | 2.08     |
+| mse       | 1.01     |
+| mse_q0    | 1.04     |
+| mse_q1    | 1.05     |
+| mse_q2    | 0.98     |
+| mse_q3    | 0.97     |
+| nll       | 1.01     |
+| nll_q0    | 0.968    |
+| nll_q1    | 1.03     |
+| nll_q2    | 0.958    |
+| nll_q3    | 1.11     |
+| samples   | 6.2e+04  |
+| step      | 120      |
+------------------------
+------------------------
+| grad_norm | 5.13     |
+| loss      | 1.99     |
+| loss_q0   | 1.9      |
+| loss_q1   | 2.04     |
+| loss_q2   | 1.98     |
+| loss_q3   | 2.01     |
+| mse       | 1        |
+| mse_q0    | 1.03     |
+| mse_q1    | 1.02     |
+| mse_q2    | 0.995    |
+| mse_q3    | 0.969    |
+| nll       | 0.985    |
+| nll_q0    | 0.872    |
+| nll_q1    | 1.02     |
+| nll_q2    | 0.981    |
+| nll_q3    | 1.04     |
+| samples   | 7.22e+04 |
+| step      | 140      |
+------------------------
+------------------------
+| grad_norm | 4.62     |
+| loss      | 1.9      |
+| loss_q0   | 1.82     |
+| loss_q1   | 1.96     |
+| loss_q2   | 1.93     |
+| loss_q3   | 1.91     |
+| mse       | 0.983    |
+| mse_q0    | 1        |
+| mse_q1    | 1        |
+| mse_q2    | 0.985    |
+| mse_q3    | 0.951    |
+| nll       | 0.919    |
+| nll_q0    | 0.818    |
+| nll_q1    | 0.955    |
+| nll_q2    | 0.947    |
+| nll_q3    | 0.959    |
+| samples   | 8.24e+04 |
+| step      | 160      |
+------------------------
+------------------------
+| grad_norm | 5.5      |
+| loss      | 1.88     |
+| loss_q0   | 1.85     |
+| loss_q1   | 1.86     |
+| loss_q2   | 1.82     |
+| loss_q3   | 1.94     |
+| mse       | 0.966    |
+| mse_q0    | 0.981    |
+| mse_q1    | 0.991    |
+| mse_q2    | 0.959    |
+| mse_q3    | 0.935    |
+| nll       | 0.909    |
+| nll_q0    | 0.87     |
+| nll_q1    | 0.873    |
+| nll_q2    | 0.865    |
+| nll_q3    | 1.01     |
+| samples   | 9.27e+04 |
+| step      | 180      |
+------------------------
+------------------------
+| grad_norm | 4.96     |
+| loss      | 1.83     |
+| loss_q0   | 1.87     |
+| loss_q1   | 1.77     |
+| loss_q2   | 1.75     |
+| loss_q3   | 1.9      |
+| mse       | 0.952    |
+| mse_q0    | 0.981    |
+| mse_q1    | 0.97     |
+| mse_q2    | 0.937    |
+| mse_q3    | 0.923    |
+| nll       | 0.873    |
+| nll_q0    | 0.888    |
+| nll_q1    | 0.804    |
+| nll_q2    | 0.817    |
+| nll_q3    | 0.976    |
+| samples   | 1.03e+05 |
+| step      | 200      |
+------------------------
+------------------------
+| grad_norm | 4.93     |
+| loss      | 1.78     |
+| loss_q0   | 1.8      |
+| loss_q1   | 1.82     |
+| loss_q2   | 1.73     |
+| loss_q3   | 1.78     |
+| mse       | 0.938    |
+| mse_q0    | 0.948    |
+| mse_q1    | 0.976    |
+| mse_q2    | 0.948    |
+| mse_q3    | 0.886    |
+| nll       | 0.846    |
+| nll_q0    | 0.857    |
+| nll_q1    | 0.849    |
+| nll_q2    | 0.782    |
+| nll_q3    | 0.893    |
+| samples   | 1.13e+05 |
+| step      | 220      |
+------------------------
+------------------------
+| grad_norm | 4.79     |
+| loss      | 1.73     |
+| loss_q0   | 1.66     |
+| loss_q1   | 1.73     |
+| loss_q2   | 1.72     |
+| loss_q3   | 1.78     |
+| mse       | 0.898    |
+| mse_q0    | 0.907    |
+| mse_q1    | 0.923    |
+| mse_q2    | 0.915    |
+| mse_q3    | 0.851    |
+| nll       | 0.828    |
+| nll_q0    | 0.749    |
+| nll_q1    | 0.807    |
+| nll_q2    | 0.809    |
+| nll_q3    | 0.929    |
+| samples   | 1.23e+05 |
+| step      | 240      |
+------------------------
+------------------------
+| grad_norm | 4.81     |
+| loss      | 1.68     |
+| loss_q0   | 1.64     |
+| loss_q1   | 1.68     |
+| loss_q2   | 1.69     |
+| loss_q3   | 1.7      |
+| mse       | 0.867    |
+| mse_q0    | 0.898    |
+| mse_q1    | 0.892    |
+| mse_q2    | 0.879    |
+| mse_q3    | 0.811    |
+| nll       | 0.809    |
+| nll_q0    | 0.74     |
+| nll_q1    | 0.787    |
+| nll_q2    | 0.807    |
+| nll_q3    | 0.889    |
+| samples   | 1.34e+05 |
+| step      | 260      |
+------------------------
+------------------------
+| grad_norm | 5.59     |
+| loss      | 1.63     |
+| loss_q0   | 1.63     |
+| loss_q1   | 1.56     |
+| loss_q2   | 1.62     |
+| loss_q3   | 1.67     |
+| mse       | 0.837    |
+| mse_q0    | 0.862    |
+| mse_q1    | 0.855    |
+| mse_q2    | 0.852    |
+| mse_q3    | 0.792    |
+| nll       | 0.794    |
+| nll_q0    | 0.767    |
+| nll_q1    | 0.708    |
+| nll_q2    | 0.769    |
+| nll_q3    | 0.88     |
+| samples   | 1.44e+05 |
+| step      | 280      |
+------------------------
+------------------------
+| grad_norm | 6.04     |
+| loss      | 1.54     |
+| loss_q0   | 1.5      |
+| loss_q1   | 1.57     |
+| loss_q2   | 1.58     |
+| loss_q3   | 1.54     |
+| mse       | 0.786    |
+| mse_q0    | 0.796    |
+| mse_q1    | 0.807    |
+| mse_q2    | 0.815    |
+| mse_q3    | 0.739    |
+| nll       | 0.758    |
+| nll_q0    | 0.703    |
+| nll_q1    | 0.766    |
+| nll_q2    | 0.76     |
+| nll_q3    | 0.801    |
+| samples   | 1.54e+05 |
+| step      | 300      |
+------------------------
+Traceback (most recent call last):
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+    ).run_loop()
+      ~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+    self.run_step(batch, cond)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 201, in run_step
+    self.optimize_normal()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 312, in optimize_normal
+    self._log_grad_norm()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 326, in _log_grad_norm
+    sqsum += (p.grad ** 2).sum().item()
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+[rank0]:     ).run_loop()
+[rank0]:       ~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+[rank0]:     self.run_step(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 201, in run_step
+[rank0]:     self.optimize_normal()
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 312, in optimize_normal
+[rank0]:     self._log_grad_norm()
+[rank0]:     ~~~~~~~~~~~~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 326, in _log_grad_norm
+[rank0]:     sqsum += (p.grad ** 2).sum().item()
+[rank0]:              ~~~~~~~~~~~~~~~~~~~~~~~~^^
+[rank0]: KeyboardInterrupt

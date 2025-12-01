@@ -79,7 +79,7 @@ if __name__ == '__main__':
 
     files = sorted(glob.glob(f"{args.folder}/*json"))
     sample_num = 0
-    with open(files[0], 'r') as f:
+    with open(files[0], 'r', encoding='utf-8') as f:
         for row in f:
             sample_num += 1
 
@@ -104,7 +104,7 @@ if __name__ == '__main__':
         avg_len = []
         dist1 = []
 
-        with open(path, 'r') as f:
+        with open(path, 'r', encoding='utf-8') as f:
             cnt = 0
             for row in f:
 

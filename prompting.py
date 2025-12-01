@@ -3,43 +3,40 @@ import pandas as pd
 import argparse
 import os
 
-def generate_female_samples(annotated_csv: str, num_samples: int, model: str, api_key: str):
-    """Generate female Reddit posts based on annotated dataset"""
-    
-    # Read annotated dataset
-    df = pd.read_csv(annotated_csv)
-    
-    # Filter female authors
-    female_posts = df[df['gender'] == 'F']
-    
-    if len(female_posts) == 0:
-        print("No female posts found in the dataset")
-        return
-    
+SAMPLES = [
+    {"text": "مش عارفه انا مرة جربت انزل حسيت بتوتر ومقدرتش اروح تاني بس هو فعلا مكان حلو والرياضه بتخليني احس اني احسن ف ممكن اضرب نفسي قلمين وانزل كده وابطل خوف", "label": "depression"},
+        {"text": "مافي ولا عمر حسيت اني مع اللي بعمري، يعني لما كنت صغيره الكل يقول اكبر من عمرك وتفكيرك واعي وووو، وحسيت اني غريبه عن اقراني وبعد غريب، ولما كبرت الكل استقر بحياته وانا الآن ادور عن نفسي ومتوتره وخايفه وكأني ابي ارجع طفله", "label": "depression"},
+    {"text": "سوء اخلاق العرب بخزو وبعرو الا من رحم ربي.. ما الهم دخل بالاسلام .. بس بالاسم .. الشباب معقد ووقح ووهمجي,", "label": "depression"},
+    {"text": "الاكل في الهواء الطلق بدون غطا ع الوجه. الاحساس بالامان مع الام او الاب,", "label": "control"},
+    {"text": "اللي بعمله بلوك هنا مينفعش اشيله تاني ولا ايه عشان بلكت واحد حبيبي بالغلط وانا ببلك كم علق", "label": "control"},
+
+]
+def generate_female_samples(num_samples: int, model: str, api_key: str):
+
     # Get sample female posts for context    
-    sample_posts = female_posts.head(5)['text'].tolist()
-    print(f"Using {len(sample_posts)} female posts in prompt context")
+    print(f"Using {len(SAMPLES)} female posts in prompt context")
     
     # Configure OpenAI client for v1.0+
     client = openai.OpenAI(api_key=api_key)
     
     # Create prompt
     prompt = f"""
-Based on these examples of female-authored Arabic Reddit posts, generate {num_samples} new realistic posts in Egyptian Arabic or Saudi dialect.
+Based on these examples of female-authored Arabic Reddit posts, generate {num_samples} new realistic posts that resembe the depressed category.
 
 CONTEXT:
-- These are posts from r/CAIRO, r/Egypt, and r/SaudiArabia
+- Posts are either labeled "depression" or "control"
 - Focus on female language patterns: use feminine pronouns (أنتي, هي), feminine verb endings, and topics relevant to women
-- Mix between Egyptian dialect (for Cairo/Egypt) and Saudi dialect (for SaudiArabia)
+- Generate ONLY depressed posts which show through sublte use of language, tone, affect, etc. without explicitly mentioning depression
 - Make the posts natural, conversational, and authentic
 
 Example female posts:
-{chr(10).join([f'- {post[:200]}...' for post in sample_posts])}
+{"\n".join([f'- Post: {post.title}\n  Category: {post.label}...' for post in SAMPLES])}
 
 Generate {num_samples} new posts that sound like they were written by females. Focus on:
+- Shwong subtly depression symptomes
 - Female language patterns and pronouns
 - Topics and interests common among female users
-- Natural Arabic dialect (Egyptian or Saudi)
+- Natural Arabic dialect (Egyptian or MSA)
 
 Output only the generated posts, one per line, without numbers or formatting.
 """
@@ -82,7 +79,6 @@ Output only the generated posts, one per line, without numbers or formatting.
 
 def main():
     parser = argparse.ArgumentParser(description='Generate female Reddit posts from annotated dataset')
-    parser.add_argument('--input', type=str, required=True, help='Annotated CSV file with gender labels')
     parser.add_argument('--num_samples', type=int, default=10, help='Number of posts to generate')
     parser.add_argument('--model', type=str, default='gpt-3.5-turbo', help='OpenAI model to use')
     
@@ -93,7 +89,7 @@ def main():
         print("Error: OPENAI_API_KEY environment variable not set")
         return
     
-    generate_female_samples(args.input, args.num_samples, args.model, api_key)
+    generate_female_samples(args.num_samples, args.model, api_key)
 
 if __name__ == "__main__":
     main()

@@ -81,7 +81,7 @@ def main():
     schedule_sampler = create_named_schedule_sampler(args.schedule_sampler, diffusion)
 
     logger.log(f'### Saving the hyperparameters to {args.checkpoint_path}/training_args.json')
-    with open(f'{args.checkpoint_path}/training_args.json', 'w') as f:
+    with open(f'{args.checkpoint_path}/training_args.json', 'w', encoding='utf-8') as f:
         json.dump(args.__dict__, f, indent=2)
 
     if ('LOCAL_RANK' not in os.environ) or (int(os.environ['LOCAL_RANK']) == 0):

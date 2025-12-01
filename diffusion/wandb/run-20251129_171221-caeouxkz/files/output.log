@@ -1,0 +1,196 @@
+### Training...
+cuda:0
+------------------------
+| grad_norm | 408      |
+| loss      | 14.7     |
+| loss_q0   | 14.9     |
+| loss_q1   | 14.9     |
+| loss_q2   | 14.5     |
+| loss_q3   | 14.6     |
+| mse       | 0.929    |
+| mse_q0    | 0.932    |
+| mse_q1    | 0.928    |
+| mse_q2    | 0.928    |
+| mse_q3    | 0.929    |
+| nll       | 13.8     |
+| nll_q0    | 14       |
+| nll_q1    | 14       |
+| nll_q2    | 13.6     |
+| nll_q3    | 13.6     |
+| samples   | 512      |
+| step      | 0        |
+------------------------
+eval on validation set
+---------------------------
+| eval_loss    | 10.5     |
+| eval_loss_q0 | 10.5     |
+| eval_loss_q1 | 10.6     |
+| eval_loss_q2 | 10.5     |
+| eval_loss_q3 | 10.4     |
+| eval_mse     | 0.883    |
+| eval_mse_q0  | 0.88     |
+| eval_mse_q1  | 0.886    |
+| eval_mse_q2  | 0.888    |
+| eval_mse_q3  | 0.88     |
+| eval_nll     | 9.6      |
+| eval_nll_q0  | 9.61     |
+| eval_nll_q1  | 9.67     |
+| eval_nll_q2  | 9.64     |
+| eval_nll_q3  | 9.51     |
+---------------------------
+------------------------
+| grad_norm | 132      |
+| loss      | 5.5      |
+| loss_q0   | 5.39     |
+| loss_q1   | 5.46     |
+| loss_q2   | 5.52     |
+| loss_q3   | 5.65     |
+| mse       | 0.782    |
+| mse_q0    | 0.779    |
+| mse_q1    | 0.781    |
+| mse_q2    | 0.78     |
+| mse_q3    | 0.787    |
+| nll       | 4.72     |
+| nll_q0    | 4.61     |
+| nll_q1    | 4.68     |
+| nll_q2    | 4.74     |
+| nll_q3    | 4.87     |
+| samples   | 1.08e+04 |
+| step      | 20       |
+------------------------
+------------------------
+| grad_norm | 28.5     |
+| loss      | 3.74     |
+| loss_q0   | 3.5      |
+| loss_q1   | 3.65     |
+| loss_q2   | 3.8      |
+| loss_q3   | 3.95     |
+| mse       | 0.743    |
+| mse_q0    | 0.732    |
+| mse_q1    | 0.74     |
+| mse_q2    | 0.746    |
+| mse_q3    | 0.755    |
+| nll       | 2.99     |
+| nll_q0    | 2.77     |
+| nll_q1    | 2.91     |
+| nll_q2    | 3.05     |
+| nll_q3    | 3.2      |
+| samples   | 2.1e+04  |
+| step      | 40       |
+------------------------
+------------------------
+| grad_norm | 13.1     |
+| loss      | 3.31     |
+| loss_q0   | 3.05     |
+| loss_q1   | 3.23     |
+| loss_q2   | 3.37     |
+| loss_q3   | 3.58     |
+| mse       | 0.73     |
+| mse_q0    | 0.716    |
+| mse_q1    | 0.728    |
+| mse_q2    | 0.734    |
+| mse_q3    | 0.743    |
+| nll       | 2.58     |
+| nll_q0    | 2.33     |
+| nll_q1    | 2.51     |
+| nll_q2    | 2.64     |
+| nll_q3    | 2.83     |
+| samples   | 3.12e+04 |
+| step      | 60       |
+------------------------
+------------------------
+| grad_norm | 8.66     |
+| loss      | 3.08     |
+| loss_q0   | 2.98     |
+| loss_q1   | 3.03     |
+| loss_q2   | 3.11     |
+| loss_q3   | 3.18     |
+| mse       | 0.715    |
+| mse_q0    | 0.745    |
+| mse_q1    | 0.732    |
+| mse_q2    | 0.712    |
+| mse_q3    | 0.677    |
+| nll       | 2.36     |
+| nll_q0    | 2.23     |
+| nll_q1    | 2.29     |
+| nll_q2    | 2.39     |
+| nll_q3    | 2.5      |
+| samples   | 4.15e+04 |
+| step      | 80       |
+------------------------
+Traceback (most recent call last):
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+    ).run_loop()
+      ~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+    self.run_step(batch, cond)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 197, in run_step
+    self.forward_backward(batch, cond)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 258, in forward_backward
+    losses = compute_losses()
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 941, in training_losses
+    return super().training_losses(self._wrap_model(model), *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 196, in training_losses
+    return self.training_losses_seq2seq(model, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 623, in training_losses_seq2seq
+    model_out_x_start = self._x0_helper(model_output, x_t, t)['pred_xstart'] # predicted_xstart = model_output
+                        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 570, in _x0_helper
+    pred_prev, _, _ = self.q_posterior_mean_variance(
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        x_start=pred_xstart, x_t=x, t=t
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 269, in q_posterior_mean_variance
+    _extract_into_tensor(self.posterior_mean_coef1, t, x_t.shape) * x_start
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 843, in _extract_into_tensor
+    res = th.from_numpy(arr).to(device=timesteps.device)[timesteps].float()
+          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+[rank0]:     ).run_loop()
+[rank0]:       ~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+[rank0]:     self.run_step(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 197, in run_step
+[rank0]:     self.forward_backward(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 258, in forward_backward
+[rank0]:     losses = compute_losses()
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 941, in training_losses
+[rank0]:     return super().training_losses(self._wrap_model(model), *args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 196, in training_losses
+[rank0]:     return self.training_losses_seq2seq(model, *args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 623, in training_losses_seq2seq
+[rank0]:     model_out_x_start = self._x0_helper(model_output, x_t, t)['pred_xstart'] # predicted_xstart = model_output
+[rank0]:                         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 570, in _x0_helper
+[rank0]:     pred_prev, _, _ = self.q_posterior_mean_variance(
+[rank0]:                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank0]:         x_start=pred_xstart, x_t=x, t=t
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:     )
+[rank0]:     ^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 269, in q_posterior_mean_variance
+[rank0]:     _extract_into_tensor(self.posterior_mean_coef1, t, x_t.shape) * x_start
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffuseq/gaussian_diffusion.py", line 843, in _extract_into_tensor
+[rank0]:     res = th.from_numpy(arr).to(device=timesteps.device)[timesteps].float()
+[rank0]:           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: KeyboardInterrupt

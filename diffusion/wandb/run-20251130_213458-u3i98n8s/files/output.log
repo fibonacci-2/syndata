@@ -1,0 +1,80 @@
+### Training...
+cuda:0
+------------------------
+| grad_norm | 800      |
+| loss      | 17.1     |
+| loss_q0   | 16.6     |
+| loss_q1   | 17       |
+| loss_q2   | 17.2     |
+| loss_q3   | 17.5     |
+| mse       | 1.05     |
+| mse_q0    | 1.04     |
+| mse_q1    | 1.05     |
+| mse_q2    | 1.05     |
+| mse_q3    | 1.05     |
+| nll       | 16.1     |
+| nll_q0    | 15.6     |
+| nll_q1    | 15.9     |
+| nll_q2    | 16.2     |
+| nll_q3    | 16.5     |
+| samples   | 512      |
+| step      | 0        |
+------------------------
+eval on validation set
+---------------------------
+| eval_loss    | 8.53     |
+| eval_loss_q0 | 8.13     |
+| eval_loss_q1 | 7.87     |
+| eval_loss_q2 | 8.73     |
+| eval_loss_q3 | 9.28     |
+| eval_mse     | 0.983    |
+| eval_mse_q0  | 0.98     |
+| eval_mse_q1  | 0.976    |
+| eval_mse_q2  | 0.988    |
+| eval_mse_q3  | 0.988    |
+| eval_nll     | 7.55     |
+| eval_nll_q0  | 7.15     |
+| eval_nll_q1  | 6.9      |
+| eval_nll_q2  | 7.75     |
+| eval_nll_q3  | 8.29     |
+---------------------------
+Traceback (most recent call last):
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+    ).run_loop()
+      ~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+    self.run_step(batch, cond)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 201, in run_step
+    self.optimize_normal()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 312, in optimize_normal
+    self._log_grad_norm()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 326, in _log_grad_norm
+    sqsum += (p.grad ** 2).sum().item()
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 119, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train.py", line 116, in main
+[rank0]:     ).run_loop()
+[rank0]:       ~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 178, in run_loop
+[rank0]:     self.run_step(batch, cond)
+[rank0]:     ~~~~~~~~~~~~~^^^^^^^^^^^^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 201, in run_step
+[rank0]:     self.optimize_normal()
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 312, in optimize_normal
+[rank0]:     self._log_grad_norm()
+[rank0]:     ~~~~~~~~~~~~~~~~~~~^^
+[rank0]:   File "/gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/train_util.py", line 326, in _log_grad_norm
+[rank0]:     sqsum += (p.grad ** 2).sum().item()
+[rank0]:              ~~~~~~~~~~~~~~~~~~~~~~~~^^
+[rank0]: KeyboardInterrupt

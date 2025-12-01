@@ -1,0 +1,11 @@
+{"time":"2025-11-30T21:29:01.933880293-05:00","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-11-30T21:29:02.178818844-05:00","level":"INFO","msg":"stream: created new stream","id":"jnektft3"}
+{"time":"2025-11-30T21:29:02.179053203-05:00","level":"INFO","msg":"handler: started","stream_id":"jnektft3"}
+{"time":"2025-11-30T21:29:02.18023675-05:00","level":"INFO","msg":"stream: started","id":"jnektft3"}
+{"time":"2025-11-30T21:29:02.180271641-05:00","level":"INFO","msg":"writer: started","stream_id":"jnektft3"}
+{"time":"2025-11-30T21:29:02.180323285-05:00","level":"INFO","msg":"sender: started","stream_id":"jnektft3"}
+{"time":"2025-11-30T21:34:40.033045845-05:00","level":"INFO","msg":"stream: closing","id":"jnektft3"}
+{"time":"2025-11-30T21:34:40.296716466-05:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-30T21:34:40.415116244-05:00","level":"INFO","msg":"handler: closed","stream_id":"jnektft3"}
+{"time":"2025-11-30T21:34:40.415715608-05:00","level":"INFO","msg":"sender: closed","stream_id":"jnektft3"}
+{"time":"2025-11-30T21:34:40.415760969-05:00","level":"INFO","msg":"stream: closed","id":"jnektft3"}
