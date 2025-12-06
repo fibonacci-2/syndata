@@ -4,3 +4,4 @@
 {"time":"2025-11-30T21:38:46.88756633-05:00","level":"INFO","msg":"stream: started","id":"649qkdv4"}
 {"time":"2025-11-30T21:38:46.887597639-05:00","level":"INFO","msg":"writer: started","stream_id":"649qkdv4"}
 {"time":"2025-11-30T21:38:46.887648328-05:00","level":"INFO","msg":"sender: started","stream_id":"649qkdv4"}
+{"time":"2025-12-01T16:04:33.300235284-05:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}

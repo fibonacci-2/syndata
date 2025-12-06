@@ -11,7 +11,7 @@ import json
 #f=open('../generation_outputs/diffuseq_SBR_h128_lr1e-05_t1000_sqrt_lossaware_seed103_SBR20221208-18:04:16/ema_0.9999_050000.pt.samples/seed132_step0.json')
 #f=open('../generation_outputs/diffuseq_VEM_h128_lr1e-05_t1000_sqrt_lossaware_seed103_VEM20221209-17:17:49/ema_0.9999_036000.pt.samples/seed132_step0.json')
 #f=open('../generation_outputs/diffuseq_PFB_h128_lr1e-05_t1000_sqrt_lossaware_seed103_PFB20221210-20:02:51/ema_0.9999_050000.pt.samples/seed132_step0.json')
-f=open('../generation_outputs/diffuseq_ARA_h128_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251129-20:03:41/ema_0.9999_044000.pt.samples/seed132_step0.json', encoding='utf-8')
+f=open('../generation_outputs/diffuseq_ARA_h768_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251130-21:38:33/ema_0.9999_040000.pt.samples/seed132_step0.json', encoding='utf-8')
 
 lines = f.readlines()
 """

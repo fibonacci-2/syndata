@@ -15,7 +15,7 @@
 
 
 python3 -u run_decode.py \
---model_dir /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffusion_models/diffuseq_ARA_h128_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251129-20:03:41 \
+--model_dir /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/diffusion_models/diffuseq_ARA_h768_lr1e-05_t1000_sqrt_lossaware_seed103_TPA20251130-21:38:33 \
 --seed 132 \
 --split test \
 --pattern ema_0.9999_0

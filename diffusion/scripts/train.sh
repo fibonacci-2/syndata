@@ -18,14 +18,12 @@ python3 -m torch.distributed.launch --nproc_per_node=4 --master_port=12258 --use
 --save_interval 1000 \
 --seed 103 \
 --noise_schedule sqrt \
---hidden_dim 768 \
---bsz 128 \
---microbatch 32 \
---dataset ARA \
---data_dir /gpfs/automountdir/gpfs/homes/SEAS/home/g21775526/code/syndata/diffusion/datasets/ARA \
+--hidden_dim 128 \
+--bsz 1024 \
+--microbatch 256 \
+--dataset MTFC \
+--data_dir ~/DiffuSeq/datasets/MTFC \
 --vocab bert \
---seq_len 128 \
+--seq_len 64 \
 --schedule_sampler lossaware \
---notes TPA
-#--model_path diffusion_models/diffuseq_TFU_h768_lr0.0001_t1000_sqrt_lossaware_seed102_TFU20221130-16:15:47/ema_0.9999_029000.pt
-
+--notes MTFC
