@@ -88,6 +88,10 @@ class TransformerNetModel(nn.Module):
             del temp_bert.pooler
 
         elif init_pretrained == 'no':
+# before creating BertEncoder(config)
+            if not hasattr(config, "_attn_implementation") or config._attn_implementation is None:
+    # "eager" is the safest default; you could also try "sdpa" if supported
+                config._attn_implementation = "eager"
             self.input_transformers = BertEncoder(config)
 
             self.register_buffer("position_ids", torch.arange(config.max_position_embeddings).expand((1, -1)))
